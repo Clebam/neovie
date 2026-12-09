@@ -1,13 +1,13 @@
 :root {
-  --primary: #3d5d91;
-  --primary-dark: #2a4470;
-  --primary-soft: #dde6f6;
+  --primary: #005eb8;
+  --primary-dark: #00468c;
+  --primary-soft: #d6e3ff;
   --surface: #f8f9ff;
   --card: #ffffff;
   --muted: #e7e8ee;
   --text: #1a1c22;
   --text-soft: #4a4f5c;
-  --ok: #2e6b30;
+  --ok: #126c49;
   --warn: #8a4b00;
   --warn-soft: #fde3c7;
   --error: #b3261e;
@@ -44,11 +44,9 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--primary); outli
 }
 .site-header .wrap { display: flex; align-items: center; justify-content: space-between; min-height: 64px; gap: 16px; }
 .brand { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 1.25rem; color: var(--text); text-decoration: none; }
-.brand-mark {
-  width: 34px; height: 34px; border-radius: 10px;
-  background: var(--primary); color: #fff;
-  display: grid; place-items: center; font-size: 1.1rem;
-}
+.brand-mark { width: 34px; height: 34px; border-radius: 10px; display: block; }
+.brand-wordmark { height: 36px; width: auto; display: block; }
+.hero-wordmark { height: clamp(72px, 10vw, 104px); width: auto; display: block; }
 .site-nav { display: flex; gap: 20px; flex-wrap: wrap; }
 .site-nav a { text-decoration: none; color: var(--text-soft); font-weight: 600; font-size: 1rem; }
 .site-nav a[aria-current="page"] { color: var(--primary); }
@@ -183,7 +181,7 @@ blockquote.quote {
   box-shadow: 0 12px 32px rgba(29, 34, 48, 0.18); display: flex; flex-direction: column; gap: 4px;
 }
 .notif-head { display: flex; align-items: center; gap: 8px; font-size: 0.85rem; color: var(--text-soft); margin-bottom: 4px; }
-.notif-head .brand-mark { width: 22px; height: 22px; border-radius: 6px; font-size: 0.75rem; }
+.notif-head .brand-mark { width: 22px; height: 22px; border-radius: 6px; }
 .notif strong { font-size: 1.05rem; }
 .notif span { color: var(--text-soft); }
 .notif-actions { display: flex; gap: 28px; margin-top: 10px; }
