@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Néovie · développée avec une IA : retour d'expérience</title>
+  <meta name="description" content="Comment l'application Néovie a été conçue et développée en trois jours avec une IA (Claude Code) : rôles, méthode, garde-fous, tests et limites.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">N</span>Néovie</a>
+      <nav class="site-nav" aria-label="Pages">
+        <a href="index.html">L'application</a>
+        <a href="developpement-ia.html" aria-current="page">Développée avec une IA</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap" style="grid-template-columns: 1fr;">
+        <div>
+          <p class="eyebrow">Retour d'expérience</p>
+          <h1>Une application de santé développée avec une IA</h1>
+          <p class="lead">Néovie a été conçue et écrite en trois jours, du 7 au 9 décembre 2026, par une personne et une IA : <strong>Claude</strong>, d'Anthropic, utilisé dans l'outil <strong>Claude Code</strong>. Cette page raconte comment le travail a été partagé, les méthodes retenues pour que le résultat soit fiable, et ce qui a moins bien marché.</p>
+          <div class="stats">
+            <div class="stat"><b>3 jours</b><span>de la première ligne à une application complète</span></div>
+            <div class="stat"><b>100+</b><span>étapes enregistrées (commits), toutes relues</span></div>
+            <div class="stat"><b>247</b><span>tests automatisés, tous au vert</span></div>
+            <div class="stat"><b>23</b><span>anomalies trouvées par une passe de test, 19 corrigées le jour même</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="alt" aria-labelledby="roles">
+      <div class="wrap">
+        <h2 id="roles">Qui fait quoi</h2>
+        <p class="section-intro">L'IA écrit l'essentiel du code, mais ne décide pas seule de ce qui compte : le besoin, les choix et la validation restent humains.</p>
+        <div class="two-col">
+          <div class="card">
+            <h3>La personne</h3>
+            <ul>
+              <li>Exprime le besoin réel, au quotidien, d'un patient greffé.</li>
+              <li>Tranche chaque décision : ce qui est affiché, les mots employés, les délais, ce qui doit rester privé.</li>
+              <li>Choisit entre plusieurs maquettes avant tout écran codé.</li>
+              <li>Vérifie l'application sur l'émulateur, puis sur son téléphone.</li>
+              <li>Autorise chaque action qui sort de l'ordinateur (publication, envoi).</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>L'IA</h3>
+            <ul>
+              <li>Cherche et lit des sources avant de proposer : documentation officielle, notices, recommandations d'accessibilité.</li>
+              <li>Propose des options numérotées avec une recommandation, puis applique le choix retenu.</li>
+              <li>Écrit le code, les tests, les maquettes et la documentation.</li>
+              <li>Teste l'application elle-même sur un émulateur Android et classe ce qu'elle trouve.</li>
+              <li>Tient un journal des décisions et une mémoire d'un jour à l'autre.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="deroule">
+      <div class="wrap">
+        <h2 id="deroule">Le déroulé</h2>
+        <ol class="timeline">
+          <li>
+            <h3>Jour 1 · les fondations et les rappels</h3>
+            <p>Installation d'un environnement isolé dans le dossier du projet, base de données chiffrée, modèle centré sur la « prise » (un horaire qui regroupe plusieurs médicaments), rappels à l'heure exacte vérifiés téléphone verrouillé et après redémarrage.</p>
+          </li>
+          <li>
+            <h3>Jour 2 · le suivi médical et la sauvegarde</h3>
+            <p>Analyses et constantes avec unités au choix et courbes, rendez-vous, sauvegarde chiffrée par mot de passe. Puis un nettoyage complet : code en anglais, textes de l'interface en français, règles de code tirées de cinq sources officielles.</p>
+          </li>
+          <li>
+            <h3>Jour 3 · l'interface, les tests et les corrections</h3>
+            <p>Refonte de chaque écran à partir de maquettes comparées, recherche sur la conduite à tenir en cas d'oubli, protocole de test complet, une passe de test, puis correction de 19 anomalies.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="alt" aria-labelledby="approches">
+      <div class="wrap">
+        <h2 id="approches">Les approches retenues</h2>
+        <p class="section-intro">Ce qui a permis d'avancer vite sans perdre le contrôle.</p>
+        <div class="cards">
+          <div class="card">
+            <div class="icon" aria-hidden="true">📋</div>
+            <h3>Un plan vivant</h3>
+            <p>Un seul document tient l'objectif, les décisions numérotées, la feuille de route et les questions ouvertes. Chaque décision y est écrite avec sa date : on ne redébat pas ce qui est tranché.</p>
+          </div>
+          <div class="card">
+            <div class="icon" aria-hidden="true">🔎</div>
+            <h3>Des sources avant les choix</h3>
+            <p>Avant une décision sensible, l'IA lit des sources et cite ce qu'elle a vraiment lu : documentation à jour de chaque bibliothèque, notices de médicaments pour les retards de prise, règles d'accessibilité pour l'interface, une quinzaine de références pour les tests.</p>
+          </div>
+          <div class="card">
+            <div class="icon" aria-hidden="true">🎨</div>
+            <h3>Des maquettes avant le code</h3>
+            <p>21 maquettes ont été produites et comparées côte à côte. Seule la variante choisie est codée, ce qui évite de refaire des écrans entiers.</p>
+          </div>
+          <div class="card">
+            <div class="icon" aria-hidden="true">⚕️</div>
+            <h3>Des garde-fous santé écrits noir sur blanc</h3>
+            <p>Aucun calcul ni conseil de dose, seuils saisis par l'utilisateur, renvoi systématique vers l'équipe de greffe. Ces règles font partie des consignes données à l'IA et sont vérifiées pendant les tests.</p>
+          </div>
+          <div class="card">
+            <div class="icon" aria-hidden="true">🔒</div>
+            <h3>La vie privée dès la conception</h3>
+            <p>Données uniquement sur le téléphone, base chiffrée, clé protégée par Android, aucune permission internet, sauvegarde automatique d'Android désactivée, notifications sans nom de médicament.</p>
+          </div>
+          <div class="card">
+            <div class="icon" aria-hidden="true">🧩</div>
+            <h3>Plusieurs agents, chacun son rôle</h3>
+            <p>Pour les tâches longues, l'IA délègue à des sous-agents qui travaillent en parallèle : un modèle plus économe pour la recherche et l'inventaire, un modèle plus puissant pour écrire et corriger le code. Elle vérifie ensuite leur travail elle-même.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="tests">
+      <div class="wrap">
+        <h2 id="tests">Tester une application de santé</h2>
+        <p class="section-intro">Le protocole de test a été construit à partir de sources reconnues : guides Android, OWASP pour la sécurité mobile, tests exploratoires par sessions, normes des logiciels de santé (IEC 62366, IEC 62304) prises comme inspiration. Il combine quatre niveaux :</p>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Niveau</th><th>Qui</th><th>Ce qu'il vérifie</th></tr></thead>
+            <tbody>
+              <tr><td>Tests automatisés</td><td>IA, à chaque changement</td><td>Règles métier et valeurs limites : paliers de retard, fin de stock, changement d'heure, minuit, migrations de la base.</td></tr>
+              <tr><td>Session exploratoire</td><td>IA, sur émulateur Android</td><td>Ce que les tests ne voient pas : vraies notifications, permissions refusées, rotation, appli tuée en pleine saisie, police agrandie, mise en veille.</td></tr>
+              <tr><td>Sécurité et données</td><td>IA</td><td>Base illisible sans la clé, rien de sensible dans les journaux, aucun accès réseau, aucune donnée en clair.</td></tr>
+              <tr><td>Tests manuels</td><td>La personne, sur son téléphone</td><td>Lisibilité réelle, sonnerie écran verrouillé, batterie, compréhension des messages.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>Chaque anomalie est classée par gravité, la plus haute étant « une prise perdue, doublée ou affichée fausse ». La première passe en a trouvé 23. Quelques exemples :</p>
+        <ul>
+          <li>la semaine précédant le passage à l'heure d'hiver, la programmation des rappels s'arrêtait en erreur ;</li>
+          <li>un rappel reporté, téléphone en veille, ne sonnait que deux secondes ;</li>
+          <li>avec une police agrandie, les onglets se coupaient au milieu des mots ;</li>
+          <li>une température de 400 °C était acceptée sans question.</li>
+        </ul>
+        <p>Les tests automatisés et la session exploratoire n'ont trouvé <strong>presque aucune anomalie en commun</strong> : les deux sont nécessaires.</p>
+      </div>
+    </section>
+
+    <section class="alt" aria-labelledby="bilan">
+      <div class="wrap">
+        <h2 id="bilan">Ce qu'on en retient</h2>
+        <div class="two-col">
+          <div class="card">
+            <h3>Ce qui a bien marché</h3>
+            <ul class="check">
+              <li>La vitesse : une application complète en trois jours, avec ses tests.</li>
+              <li>Des décisions mieux informées, grâce aux sources lues avant de choisir.</li>
+              <li>Les choix présentés en options numérotées : il suffit de répondre « 1 et 3 ».</li>
+              <li>Une IA qui teste et trouve ses propres erreurs, y compris des cas rares (heure d'été, minuit).</li>
+              <li>Un historique complet : chaque étape et chaque décision sont tracées.</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>Les limites</h3>
+            <ul class="cross">
+              <li>L'IA se trompe aussi : pendant les tests, elle a effacé deux fois les données de test de l'émulateur à cause d'une sauvegarde mal vérifiée. La procédure a été corrigée et la leçon enregistrée.</li>
+              <li>Une IA ne remplace pas l'essai sur un vrai téléphone : veille, batterie et sonnerie réelles restent à vérifier à la main.</li>
+              <li>Le jugement sur ce qui est juste pour un patient reste humain : vocabulaire, ton, ce qu'on montre ou non.</li>
+              <li>Ce n'est pas un dispositif médical certifié ; aucune promesse de ce type n'est faite.</li>
+            </ul>
+          </div>
+        </div>
+        <p style="margin-top: 32px;">La suite : essai sur le téléphone, export PDF pour le néphrologue, relecture complète des textes, puis publication.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>Néovie · projet personnel</span>
+      <a href="index.html">← Découvrir l'application</a>
+    </div>
+  </footer>
+</body>
+</html>
