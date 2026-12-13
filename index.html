@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Néovie · suivi au quotidien après une greffe</title>
-  <meta name="description" content="Néovie : application Android de suivi après une greffe de rein. Rappels de prises, stock de médicaments, analyses et constantes, rendez-vous. Données 100 % sur le téléphone, chiffrées.">
+  <meta name="description" content="Néovie : application Android pour le suivi au quotidien après une greffe : rappels de médicaments, stock, rendez-vous, résultats et fiche d'urgence. Données 100 % sur le téléphone, chiffrées.">
   <link rel="icon" href="img/logo.svg" type="image/svg+xml">
   <link rel="icon" href="img/favicon-32.png" sizes="32x32" type="image/png">
   <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
@@ -25,197 +25,390 @@
     <section class="hero">
       <div class="wrap">
         <div>
-          <p class="eyebrow">Application Android · suivi post-greffe</p>
+          <p class="eyebrow">Application Android · après une greffe</p>
           <h1><img class="hero-wordmark" src="img/wordmark.svg" alt="Néovie" width="240" height="90"></h1>
           <p class="slogan">« Tant de jours à vivre, chaque jour à suivre »</p>
-          <p class="lead">Néovie aide à suivre son traitement après une greffe de rein : rappels de prises, stock de médicaments, analyses, constantes et rendez-vous. Elle est née du besoin d'un patient greffé du rein, pour son propre suivi au quotidien.</p>
+          <p class="lead">Votre carnet de suivi après une greffe, dans votre poche. Néovie vous rappelle vos médicaments, veille sur votre stock et garde vos résultats et vos rendez-vous au même endroit. Vous gardez l'esprit libre, et votre équipe médicale reste votre interlocuteur.</p>
+          <p>Elle est née du besoin d'un patient greffé du rein, pour son propre suivi. C'est l'usage testé aujourd'hui ; elle propose aussi des mesures adaptées au foie, au cœur, au poumon et au pancréas.</p>
           <div class="actions">
-            <a class="btn btn-primary" href="#fonctionnalites">Voir les fonctionnalités</a>
+            <a class="btn btn-primary" href="#fonctionnalites">Ce qu'elle vous apporte</a>
             <a class="btn btn-ghost" href="developpement-ia.html">Comment elle a été faite</a>
           </div>
         </div>
         <figure class="phone">
-          <img src="img/aujourdhui.webp" alt="Écran Aujourd'hui : prochain rendez-vous, prise du matin validée à 08:04, prise du soir à prendre à 20:00 avec le bouton Valider la prise." width="540" height="1200">
+          <img src="img/aujourdhui.webp" alt="Écran Aujourd'hui : prochain rendez-vous, médicaments du matin validés à 08:04, médicaments du soir à prendre à 20:00 avec le bouton « J'ai pris mes médicaments »." width="540" height="1200">
         </figure>
-      </div>
-    </section>
-
-    <section class="alt" aria-labelledby="principes">
-      <div class="wrap">
-        <h2 id="principes">Quatre principes</h2>
-        <p class="section-intro">Une application de santé personnelle doit d'abord être sûre, discrète et facile à lire. Ces règles ont guidé chaque écran.</p>
-        <div class="cards">
-          <div class="card">
-            <div class="icon" aria-hidden="true">🔒</div>
-            <h3>Vos données restent chez vous</h3>
-            <p>Aucun compte, aucun serveur, aucun accès internet. Tout est enregistré sur le téléphone, dans une base chiffrée dont la clé est protégée par Android.</p>
-          </div>
-          <div class="card">
-            <div class="icon" aria-hidden="true">⚕️</div>
-            <h3>Jamais de conseil de dose</h3>
-            <p>L'application rappelle ce que vous avez saisi, d'après votre ordonnance. En cas d'oubli, elle renvoie vers les consignes de votre équipe médicale référente.</p>
-          </div>
-          <div class="card">
-            <div class="icon" aria-hidden="true">👁️</div>
-            <h3>Lisible par tous</h3>
-            <p>Contrastes renforcés, grandes cibles tactiles, mode grand texte, couleurs toujours doublées d'une icône et d'un mot. Pensée aussi pour les personnes peu à l'aise avec le téléphone.</p>
-          </div>
-          <div class="card">
-            <div class="icon" aria-hidden="true">🤫</div>
-            <h3>Discrète</h3>
-            <p>Les notifications ne montrent ni nom de médicament ni dose (« Prise de 08:00 ») : rien de personnel sur l'écran verrouillé.</p>
-          </div>
-        </div>
       </div>
     </section>
 
     <section id="fonctionnalites" aria-labelledby="fonctionnalites-titre">
       <div class="wrap">
-        <h2 id="fonctionnalites-titre">Fonctionnalités</h2>
-        <p class="section-intro">Les captures utilisent des données fictives.</p>
+        <h2 id="fonctionnalites-titre">Ce que Néovie change au quotidien</h2>
+        <p class="section-intro">Les captures sont celles de l'application, avec des données fictives.</p>
 
-        <div class="feature">
-          <div class="feature-text">
-            <span class="tag">Aujourd'hui</span>
-            <h3>La journée en un coup d'œil</h3>
-            <p>Les prises du jour sont rangées sur une frise. La prise à faire est mise en avant, avec un bouton pour la valider en un geste.</p>
-            <ul>
-              <li>Statut toujours écrit en clair : « À prendre à 20:00 », « Prise validée à 08:04 ».</li>
-              <li>Prochain rendez-vous en haut de l'écran.</li>
-              <li>Une prise oubliée la veille ? Un bandeau propose de la régulariser : prise ou non, et à quelle heure.</li>
-              <li>Navigation jour par jour pour revoir l'historique.</li>
-            </ul>
-          </div>
-          <div class="feature-shots">
-            <figure class="phone small"><img src="img/aujourdhui.webp" alt="Écran Aujourd'hui avec la frise des prises." loading="lazy" width="540" height="1200"></figure>
-          </div>
-        </div>
-
-        <div class="feature reverse">
-          <div class="feature-text">
+        <div class="story-block">
+          <div class="story">
             <span class="tag">Rappels</span>
-            <h3>Des rappels qui arrivent à l'heure</h3>
-            <p>Un rappel par prise, à l'heure exacte, même téléphone en veille ou après un redémarrage. Trois niveaux au choix, pour tout le traitement ou prise par prise :</p>
-            <ul>
-              <li><strong>Notification simple</strong> à l'heure de la prise ;</li>
-              <li><strong>Notification avec relance</strong> toutes les 5 minutes tant que la prise n'est pas validée ;</li>
-              <li><strong>Alarme insistante</strong> en plein écran, comme un réveil, jusqu'à « Pris » ou « Reporter ».</li>
-            </ul>
-            <p>Les boutons « Pris » et « Reporter 15 min » sont dans la notification.</p>
+            <h3>Ne plus oublier vos médicaments</h3>
+            <p class="bigline">À 20:00, votre téléphone vous le rappelle. Vous n'avez plus à y penser.</p>
+            <p class="sub">Voilà ce qui se passe, chaque soir.</p>
           </div>
-          <div class="feature-shots">
-            <div class="notif" role="img" aria-label="Exemple de notification : Néovie, Prise de 20:00, Ouvrez Néovie pour la valider, boutons Pris et Reporter 15 min.">
-              <div class="notif-head"><img class="brand-mark" src="img/logo.svg" alt="" aria-hidden="true"> Néovie · maintenant</div>
-              <strong>Prise de 20:00</strong>
-              <span>Ouvrez Néovie pour la valider.</span>
-              <div class="notif-actions"><span>Pris</span><span>Reporter 15 min</span></div>
+          <div class="steps">
+            <div class="step">
+              <div class="num">1</div>
+              <h4>Votre téléphone vous prévient</h4>
+              <p>À l'heure exacte, même en veille. Discret ou insistant comme un réveil : vous choisissez.</p>
+              <div class="notif" role="img" aria-label="Notification : Néovie, Prise de 20:00, Ouvrez Néovie pour la valider, boutons Voir, Pris et Reporter 15 min.">
+                <div class="notif-head"><img class="brand-mark" src="img/logo.svg" alt="" aria-hidden="true"> Néovie · maintenant</div>
+                <strong>Prise de 20:00</strong>
+                <span>Ouvrez Néovie pour la valider.</span>
+                <div class="notif-actions"><span>Voir</span><span>Pris</span><span>Reporter 15 min</span></div>
+              </div>
+            </div>
+            <div class="step">
+              <div class="num">2</div>
+              <h4>Vous voyez quoi prendre</h4>
+              <p>Le médicament, la dose, et combien de comprimés sortir de la boîte.</p>
+              <img class="zoom" src="img/soir-avant.webp" alt="Carte Soir : Myfortic 720 mg, 2 comprimés de 360 mg, à prendre à 20:00, bouton J'ai pris mes médicaments." loading="lazy" width="720" height="466">
+            </div>
+            <div class="step">
+              <div class="num">3</div>
+              <h4>Un geste, et c'est noté</h4>
+              <p>Un appui sur « J'ai pris mes médicaments », ou « Pris » dans la notification.</p>
+              <img class="zoom" src="img/soir-apres.webp" alt="Carte Soir validée à 20:01." loading="lazy" width="720" height="466">
+            </div>
+          </div>
+          <div class="result">
+            <div class="result-head"><span class="result-tag">Résultat</span><h4>Votre journée est à jour, et votre historique aussi</h4><p>Plus de « est-ce que je l'ai pris ? » : c'est écrit, avec l'heure.</p></div>
+            <div class="result-shots">
+              <figure class="phone small"><img src="img/resultat-jour.webp" alt="Aujourd'hui : matin validé à 08:04, soir validé à 20:01." loading="lazy" width="540" height="1200"><figcaption>Toute la journée validée</figcaption></figure>
+              <figure class="phone small"><img src="img/resultat-historique.webp" alt="Historique de décembre : 15 jours sur 16 sans souci, 1 retard." loading="lazy" width="540" height="1200"><figcaption>Le mois d'un coup d'œil</figcaption></figure>
+            </div>
+          </div>
+          <p class="more">Une prise de médicaments oubliée la veille ? Néovie vous propose de la noter, pour que votre historique reste juste.</p>
+        </div>
+
+        <div class="story-block">
+          <div class="story">
+            <span class="tag">Oublis</span>
+            <h3>Savoir quoi faire en cas d'oubli</h3>
+            <p class="bigline">La consigne de votre équipe, au moment où vous en avez besoin.</p>
+            <p class="sub">Plus besoin de chercher la notice au mauvais moment.</p>
+          </div>
+          <div class="steps">
+            <div class="step">
+              <div class="num">1</div>
+              <h4>Vous recopiez une fois la consigne</h4>
+              <p>Le protocole remis par votre équipe, tel qu'il est écrit.</p>
+              <img class="zoom" src="img/oubli-protocole.webp" alt="Protocole en cas d'oubli : « Ne jamais doubler la dose suivante. En cas de doute, appeler le service de transplantation. »" loading="lazy" width="720" height="333">
+            </div>
+            <div class="step">
+              <div class="num">2</div>
+              <h4>Un retard ? Néovie vous le signale</h4>
+              <p>L'heure est passée : la carte l'indique, et la consigne s'affiche quand vous validez.</p>
+              <img class="zoom" src="img/oubli-retard.webp" alt="Carte Soir : Myfortic 720 mg, en retard de 1 h 15, bouton J'ai pris mes médicaments." loading="lazy" width="720" height="544">
+            </div>
+            <div class="step">
+              <div class="num">3</div>
+              <h4>La consigne et le numéro de votre équipe</h4>
+              <p>Votre protocole s'affiche, avec un bouton pour appeler votre équipe.</p>
+              <img class="zoom" src="img/oubli-appel.webp" alt="Votre protocole : « Ne jamais doubler la dose suivante. » Transplantation rénale, 01 23 45 67 00 en dehors des heures, bouton Appeler." loading="lazy" width="720" height="513">
+            </div>
+          </div>
+          <div class="result">
+            <div class="result-head"><span class="result-tag">Résultat</span><h4>Vous savez quoi faire, sans chercher</h4><p>La bonne consigne, celle de votre équipe, à portée de main.</p></div>
+            <div class="result-shots">
+              <figure class="phone small"><img src="img/oubli-alerte.webp" alt="Message Prise en retard : Myfortic pris à 21:15 (1 h 15 de retard), la consigne générale, votre protocole et le bouton Appeler." loading="lazy" width="540" height="1200"><figcaption>Le bon réflexe, au bon moment</figcaption></figure>
+            </div>
+          </div>
+          <p class="more">Les délais se règlent avec votre équipe. Néovie ne vous dira jamais quelle dose prendre.</p>
+        </div>
+
+        <div class="story-block">
+          <div class="story">
+            <span class="tag">Traitement</span>
+            <h3>Votre traitement saisi en quelques minutes</h3>
+            <p class="bigline">Le nom écrit sur la boîte suffit. Vous relisez, c'est prêt.</p>
+            <p class="sub">Vous pouvez aussi photographier l'ordonnance. Ensuite, Néovie calcule combien de comprimés sortir de chaque boîte.</p>
+          </div>
+          <div class="steps">
+            <div class="step">
+              <div class="num">1</div>
+              <h4>Vous tapez le nom, ou scannez la boîte</h4>
+              <p>Les noms et dosages viennent de la base publique des médicaments.</p>
+              <img class="zoom" src="img/saisie-nom.webp" alt="Quel médicament ? Recherche « Envarsus » avec la suggestion Envarsus (tacrolimus) et le bouton Scanner la boîte." loading="lazy" width="720" height="673">
+            </div>
+            <div class="step">
+              <div class="num">2</div>
+              <h4>Vous cochez vos boîtes</h4>
+              <p>Celles de votre ordonnance, telles qu'elles sont.</p>
+              <img class="zoom" src="img/saisie-choix.webp" alt="Quelles boîtes d'Envarsus avez-vous ? Comprimés de 1 mg cochés." loading="lazy" width="720" height="647">
+            </div>
+            <div class="step">
+              <div class="num">3</div>
+              <h4>Vous vérifiez</h4>
+              <p>Rien n'est enregistré sans votre accord.</p>
+              <img class="zoom" src="img/saisie-verifier.webp" alt="Tout est juste ? Envarsus (tacrolimus), comprimés de 1 mg, boîte de 30 ouverte le 16/12/2026." loading="lazy" width="720" height="423">
+            </div>
+          </div>
+          <div class="result">
+            <div class="result-head"><span class="result-tag">Résultat</span><h4>Votre traitement est prêt, relu par vous</h4><p>La lecture se fait sur le téléphone : rien n'est envoyé.</p></div>
+            <div class="result-shots">
+              <figure class="phone small"><img src="img/medicaments.webp" alt="Traitement, Médicaments : Advagraf, Bactrim, Cortancyl et Myfortic avec leurs moments et « Stock jusqu'au »." loading="lazy" width="540" height="1200"><figcaption>Tous vos médicaments</figcaption></figure>
             </div>
           </div>
         </div>
 
-        <div class="feature">
-          <div class="feature-text">
-            <span class="tag">Retards et oublis</span>
-            <h3>Que faire si j'ai oublié ?</h3>
-            <p>Quand une prise n'est pas validée, l'application l'indique par paliers, avec des délais à régler avec votre équipe :</p>
-            <div class="tiers">
-              <div class="tier ok"><strong>À l'heure</strong>jusqu'à 30 min</div>
-              <div class="tier late"><strong>En retard</strong>de 30 min à 2 h</div>
-              <div class="tier very"><strong>Retard important</strong>« Vérifiez la consigne de votre équipe »</div>
-              <div class="tier missed"><strong>Prise manquée</strong>« Ne la prenez pas sans l'avis de votre équipe »</div>
-            </div>
-            <p>Le protocole remis par votre équipe s'affiche au bon moment, avec un bouton pour l'appeler : numéro de jour ou de garde selon l'heure.</p>
-          </div>
-          <div class="feature-shots">
-            <figure class="phone small"><img src="img/oubli.webp" alt="Réglage En cas d'oubli : exemple de frise des délais et protocole de l'équipe." loading="lazy" width="540" height="1200"></figure>
-          </div>
-        </div>
-
-        <div class="feature reverse">
-          <div class="feature-text">
-            <span class="tag">Médicaments</span>
-            <h3>Saisir un médicament en trois questions</h3>
-            <p>« Quel médicament ? », « Quelles boîtes avez-vous ? », « Tout est juste ? ». Les noms et dosages proposés viennent de la base publique des médicaments ; un dosage inhabituel demande une confirmation.</p>
-            <ul>
-              <li>Plusieurs boîtes par médicament (ex. gélules de 5 mg et de 1 mg).</li>
-              <li>Chaque prise est détaillée boîte par boîte : « 1 × 5 mg + 2 × 1 mg ».</li>
-              <li>Arrêter, fusionner ou supprimer un médicament sans perdre l'historique.</li>
-            </ul>
-          </div>
-          <div class="feature-shots">
-            <figure class="phone small"><img src="img/saisie-recherche.webp" alt="Saisie d'un médicament : recherche par nom avec suggestions." loading="lazy" width="540" height="1200"></figure>
-            <figure class="phone small"><img src="img/saisie-boites.webp" alt="Saisie d'un médicament : choix des boîtes et nombre de comprimés." loading="lazy" width="540" height="1200"></figure>
-          </div>
-        </div>
-
-        <div class="feature">
-          <div class="feature-text">
+        <div class="story-block">
+          <div class="story">
             <span class="tag">Stock</span>
-            <h3>Ne jamais manquer de médicament</h3>
-            <p>À partir de la date d'ouverture de chaque boîte et des prises prévues, Néovie estime la fin du stock.</p>
-            <ul>
-              <li>Un rappel conseille un passage en pharmacie, 7 jours avant la fin par défaut (réglable).</li>
-              <li>Toutes les boîtes à renouveler sont regroupées sur un même passage.</li>
-              <li>Le calendrier du stock montre aujourd'hui, le jour conseillé et les fins de boîte.</li>
-              <li>Un bouton appelle votre pharmacie habituelle.</li>
-            </ul>
+            <h3>Ne jamais tomber en panne de médicaments</h3>
+            <p class="bigline">Néovie vous dit quand passer à la pharmacie, avant qu'il ne soit trop tard.</p>
+            <p class="sub">Plus de boîte vide découverte un dimanche soir.</p>
           </div>
-          <div class="feature-shots">
-            <figure class="phone small"><img src="img/fiche.webp" alt="Fiche d'un médicament : boîte ouverte le 23/11, reste environ 14 gélules, fin estimée le 22/12." loading="lazy" width="540" height="1200"></figure>
-            <figure class="phone small"><img src="img/calendrier.webp" alt="Calendrier du stock : aujourd'hui, pharmacie conseillée et fin d'une boîte." loading="lazy" width="540" height="1200"></figure>
+          <div class="steps">
+            <div class="step">
+              <div class="num">1</div>
+              <h4>Chaque boîte est suivie</h4>
+              <p>Ce qu'il reste, et la date de fin estimée.</p>
+              <img class="zoom" src="img/stock-boite.webp" alt="Gélules de 5 mg : ouverte le 30/11/2026, reste environ 14 gélules, fin estimée le 29/12/2026." loading="lazy" width="720" height="393">
+            </div>
+            <div class="step">
+              <div class="num">2</div>
+              <h4>7 jours avant, une notification</h4>
+              <p>Toutes les boîtes à renouveler sont regroupées sur un même passage.</p>
+              <div class="notif" role="img" aria-label="Notification : Néovie, Passage en pharmacie : 2 boîtes à renouveler. Première fin de stock estimée : mardi 29/12/2026. Pensez à l'ordonnance et récupérez tout au même passage.">
+                <div class="notif-head"><img class="brand-mark" src="img/logo.svg" alt="" aria-hidden="true"> Néovie · maintenant</div>
+                <strong>Passage en pharmacie : 2 boîtes à renouveler</strong>
+                <span>Première fin de stock estimée : mardi 29/12/2026. Pensez à l'ordonnance et récupérez tout au même passage.</span>
+              </div>
+            </div>
+            <div class="step">
+              <div class="num">3</div>
+              <h4>De retour, un geste</h4>
+              <p>« J'ai récupéré ou ouvert une boîte » : votre stock est à jour.</p>
+              <img class="zoom" src="img/stock-retour.webp" alt="J'ai récupéré ou ouvert une boîte : nombre de boîtes 1, 30 unités par boîte." loading="lazy" width="720" height="596">
+            </div>
+          </div>
+          <div class="result">
+            <div class="result-head"><span class="result-tag">Résultat</span><h4>Le bon jour pour la pharmacie, d'un coup d'œil</h4><p>Le calendrier du stock montre le passage conseillé et la fin de chaque boîte.</p></div>
+            <div class="result-shots">
+              <figure class="phone small"><img src="img/calendrier.webp" alt="Calendrier du stock : aujourd'hui, pharmacie conseillée le 22/12 et fin d'une boîte le 29/12." loading="lazy" width="540" height="1200"><figcaption>Le calendrier du stock</figcaption></figure>
+            </div>
           </div>
         </div>
 
-        <div class="feature reverse">
-          <div class="feature-text">
-            <span class="tag">Prises</span>
-            <h3>Ma journée type</h3>
-            <p>Les prises sont organisées par moment de la journée : un horaire, des jours, et les médicaments à prendre ensemble. Une nouvelle prise se crée une question à la fois.</p>
+        <div class="story-block">
+          <div class="story">
+            <span class="tag">Organisation</span>
+            <h3>Toujours savoir quoi prendre, et quand</h3>
+            <p class="bigline">Tout votre traitement tient sur deux écrans.</p>
+            <p class="sub">Même quand il change d'un jour à l'autre.</p>
           </div>
-          <div class="feature-shots">
-            <figure class="phone small"><img src="img/prises.webp" alt="Ma journée type : prise du matin à 08:00 et du soir à 20:00 avec leurs médicaments." loading="lazy" width="540" height="1200"></figure>
+          <div class="steps">
+            <div class="step">
+              <div class="num">1</div>
+              <h4>Tous les rythmes</h4>
+              <p>Tous les jours, certains jours de la semaine, un jour sur deux, ou « si besoin ».</p>
+              <img class="zoom" src="img/planning-rythme.webp" alt="Bactrim 400 mg à 08:00, les jours impairs." loading="lazy" width="720" height="180">
+            </div>
+            <div class="step">
+              <div class="num">2</div>
+              <h4>Les plans dégressifs, palier par palier</h4>
+              <p>Par exemple la cortisone : chaque palier avec sa date.</p>
+              <img class="zoom" src="img/planning-paliers.webp" alt="Cortancyl : 15 mg, puis 10 mg le 26/12, puis 5 mg le 09/01." loading="lazy" width="720" height="240">
+            </div>
+            <div class="step">
+              <div class="num">3</div>
+              <h4>Par jour, par semaine ou sur 30 jours</h4>
+              <p>Vous choisissez la vue qui vous parle.</p>
+              <img class="zoom" src="img/planning-vues.webp" alt="Planning de la semaine du 16/12/2026 au 22/12/2026, Matin : Advagraf 5 mg tous les jours." loading="lazy" width="720" height="440">
+            </div>
+          </div>
+          <div class="result">
+            <div class="result-head"><span class="result-tag">Résultat</span><h4>Votre traitement, clair d'un coup d'œil</h4><p>Pratique pour le vérifier avec l'ordonnance, ou le montrer à un proche.</p></div>
+            <div class="result-shots">
+              <figure class="phone small"><img src="img/planning-semaine.webp" alt="Planning de la semaine : Matin et Soir, chaque médicament avec sa dose jour par jour." loading="lazy" width="540" height="1200"><figcaption>La semaine</figcaption></figure>
+              <figure class="phone small"><img src="img/planning-30j.webp" alt="Planning sur 30 jours : Advagraf et Myfortic tous les jours, Cortancyl en plan dégressif, Bactrim les jours impairs." loading="lazy" width="540" height="1200"><figcaption>Le mois à venir</figcaption></figure>
+            </div>
           </div>
         </div>
 
-        <div class="feature">
-          <div class="feature-text">
+        <div class="story-block">
+          <div class="story">
             <span class="tag">Suivi</span>
-            <h3>Analyses, constantes et rendez-vous</h3>
-            <p>Un modèle « Rein » prêt à l'emploi (créatinine, DFG, tension, poids, température, diurèse, boissons), modifiable à volonté.</p>
-            <ul>
-              <li>Dernière valeur, tendance et courbe pour chaque paramètre.</li>
-              <li>Zones saisies par vous, d'après votre équipe : « Dans votre zone ».</li>
-              <li>Diurèse et boissons en totaux sur 24 h, avec votre objectif.</li>
-              <li>Unités au choix (µmol/L ou mg/dL…), valeur inhabituelle signalée.</li>
-              <li>Rendez-vous avec rappels ; après une prise de sang, l'application propose de saisir les résultats.</li>
-            </ul>
+            <h3>Voir l'évolution de vos résultats</h3>
+            <p class="bigline">Vos chiffres, leur tendance, et la zone donnée par votre équipe.</p>
+            <p class="sub">Les mesures sont proposées selon votre greffe, et vous les adaptez à votre suivi.</p>
           </div>
-          <div class="feature-shots">
-            <figure class="phone small"><img src="img/suivi-analyses.webp" alt="Onglet Suivi, analyses : créatinine et DFG avec tendance et zone." loading="lazy" width="540" height="1200"></figure>
-            <figure class="phone small"><img src="img/suivi-constantes.webp" alt="Onglet Suivi, constantes : tension, poids, température, diurèse et boissons sur 24 h." loading="lazy" width="540" height="1200"></figure>
-            <figure class="phone small"><img src="img/creatinine.webp" alt="Courbe de la créatinine sur plusieurs semaines." loading="lazy" width="540" height="1200"></figure>
+          <div class="steps">
+            <div class="step">
+              <div class="num">1</div>
+              <h4>Les mesures de votre greffe</h4>
+              <p>Tension, poids, température : la dernière valeur et sa tendance.</p>
+              <img class="zoom" src="img/suivi-mesures.webp" alt="Tension 127/79, poids 70,8 kg, température 36,6 °C, chacun avec sa courbe." loading="lazy" width="720" height="680">
+            </div>
+            <div class="step">
+              <div class="num">2</div>
+              <h4>« Dans votre zone », d'un coup d'œil</h4>
+              <p>Les zones viennent de votre équipe.</p>
+              <img class="zoom" src="img/suivi-zone.webp" alt="Créatinine 131 µmol/L, dans votre zone, -5 depuis le 09/12/2026." loading="lazy" width="720" height="253">
+            </div>
+            <div class="step">
+              <div class="num">3</div>
+              <h4>Diurèse et boissons sur 24 h</h4>
+              <p>En totaux, avec votre objectif.</p>
+              <img class="zoom" src="img/suivi-diurese.webp" alt="Diurèse sur 24 h : 2,15 L, boissons sur la même période : 2,4 L." loading="lazy" width="720" height="287">
+            </div>
+          </div>
+          <div class="result">
+            <div class="result-head"><span class="result-tag">Résultat</span><h4>De quoi en parler facilement en consultation</h4><p>Chaque mesure a sa courbe et son historique.</p></div>
+            <div class="result-shots">
+              <figure class="phone small"><img src="img/creatinine.webp" alt="Créatinine : courbe de 182 à 131 µmol/L depuis le 11/11, et la liste des valeurs." loading="lazy" width="540" height="1200"><figcaption>L'évolution de la créatinine</figcaption></figure>
+            </div>
           </div>
         </div>
 
-        <div class="feature reverse">
-          <div class="feature-text">
-            <span class="tag">Sauvegarde</span>
-            <h3>Une sauvegarde chiffrée, quand vous voulez</h3>
-            <p>Comme rien ne quitte le téléphone, vous exportez vous-même une sauvegarde protégée par un mot de passe et la gardez où vous voulez (Drive, mail, ordinateur). Elle se restaure sur un nouveau téléphone.</p>
+        <div class="story-block">
+          <div class="story">
+            <span class="tag">Rendez-vous</span>
+            <h3>Ne manquer aucun rendez-vous</h3>
+            <p class="bigline">Néovie vous les rappelle à l'avance, et vous dit dans combien de jours.</p>
+            <p class="sub">Consultations, prises de sang, examens.</p>
           </div>
-          <div class="feature-shots">
-            <figure class="phone small"><img src="img/reglages.webp" alt="Écran Réglages : rappels des prises, en cas d'oubli, médicaments et pharmacie, suivi, équipe médicale référente, affichage, sauvegarde." loading="lazy" width="540" height="1200"></figure>
+          <div class="steps">
+            <div class="step">
+              <div class="num">1</div>
+              <h4>Vous photographiez la convocation</h4>
+              <p>Date, heure et lieu sont proposés, à relire. Ou vous le saisissez.</p>
+              <img class="zoom" src="img/rdv-nouveau.webp" alt="Nouveau rendez-vous : Saisir, ou Scanner une convocation, la lecture se fait sur votre téléphone, rien n'est envoyé, Prendre une photo." loading="lazy" width="720" height="547">
+            </div>
+            <div class="step">
+              <div class="num">2</div>
+              <h4>À l'avance, une notification</h4>
+              <p>Aux moments que vous choisissez.</p>
+              <div class="notif" role="img" aria-label="Notification : Néovie, Rendez-vous lun. 21/12/2026 07:30, Ouvrez Néovie pour les détails.">
+                <div class="notif-head"><img class="brand-mark" src="img/logo.svg" alt="" aria-hidden="true"> Néovie · maintenant</div>
+                <strong>Rendez-vous lun. 21/12/2026 07:30</strong>
+                <span>Ouvrez Néovie pour les détails.</span>
+              </div>
+            </div>
+            <div class="step">
+              <div class="num">3</div>
+              <h4>Après une prise de sang</h4>
+              <p>Néovie vous propose de noter vos résultats.</p>
+              <img class="zoom" src="img/rdv-resultats.webp" alt="Résultats à saisir : prise de sang du mar. 15/12/2026 07:30, boutons Saisir et Ignorer." loading="lazy" width="720" height="227">
+            </div>
+          </div>
+          <div class="result">
+            <div class="result-head"><span class="result-tag">Résultat</span><h4>Tous vos rendez-vous au même endroit</h4><p>Avec le lieu, l'heure, et dans combien de jours.</p></div>
+            <div class="result-shots">
+              <figure class="phone small"><img src="img/rendez-vous.webp" alt="Rendez-vous de décembre : prise de sang le 21 dans 5 jours, consultation de transplantation le 22." loading="lazy" width="540" height="1200"><figcaption>Vos prochains rendez-vous</figcaption></figure>
+            </div>
+          </div>
+        </div>
+
+        <div class="story-block">
+          <div class="story">
+            <span class="tag">Urgence</span>
+            <h3>Être prêt en cas d'urgence</h3>
+            <p class="bigline">Tout ce que les secours doivent savoir, sur un seul écran.</p>
+            <p class="sub">À montrer à un médecin qui ne vous connaît pas.</p>
+          </div>
+          <div class="steps">
+            <div class="step">
+              <div class="num">1</div>
+              <h4>Votre greffe et votre traitement</h4>
+              <p>Le traitement en cours est toujours à jour.</p>
+              <img class="zoom" src="img/urgence-haut.webp" alt="Greffe de rein depuis le 03/09/2026, et le traitement actuel." loading="lazy" width="720" height="530">
+            </div>
+            <div class="step">
+              <div class="num">2</div>
+              <h4>Les bonnes personnes à appeler</h4>
+              <p>La personne à prévenir et votre équipe, jour et nuit.</p>
+              <img class="zoom" src="img/urgence-contacts.webp" alt="Personne à prévenir, équipe médicale référente et numéro de nuit et de week-end, chacun avec un bouton d'appel." loading="lazy" width="720" height="447">
+            </div>
+            <div class="step">
+              <div class="num">3</div>
+              <h4>Lisible même téléphone verrouillé</h4>
+              <p>Néovie vous aide à remplir les informations médicales d'Android.</p>
+              <img class="zoom" src="img/urgence-android.webp" alt="Remplir les infos médicales d'Android : les secours les lisent sans déverrouiller le téléphone, bouton Ouvrir Android." loading="lazy" width="720" height="293">
+            </div>
+          </div>
+          <div class="result">
+            <div class="result-head"><span class="result-tag">Résultat</span><h4>L'essentiel sur un seul écran</h4><p>Votre greffe, votre traitement, vos allergies et vos contacts.</p></div>
+            <div class="result-shots">
+              <figure class="phone small"><img src="img/urgence.webp" alt="En cas d'urgence : greffe depuis le 03/09/2026, traitement actuel, allergies, groupe sanguin, personne à prévenir et équipe médicale." loading="lazy" width="540" height="1200"><figcaption>Votre fiche d'urgence</figcaption></figure>
+            </div>
+          </div>
+          <p class="more">En cas d'urgence, suivez les consignes de votre équipe médicale.</p>
+        </div>
+
+        <div class="story-block">
+          <div class="story">
+            <span class="tag">Premiers pas</span>
+            <h3>Bien accompagné dès le premier jour</h3>
+            <p class="bigline">Quelques pages pour découvrir, puis une mise en place à votre rythme.</p>
+          </div>
+          <div class="steps">
+            <div class="step">
+              <div class="num">1</div>
+              <h4>Un accueil simple</h4>
+              <p>Ce que fait Néovie, en une phrase.</p>
+              <img class="zoom" src="img/accueil-zoom.webp" alt="Accueil : « Néovie vous aide à suivre votre traitement après votre greffe, jour après jour. »" loading="lazy" width="720" height="453">
+            </div>
+            <div class="step">
+              <div class="num">2</div>
+              <h4>De vrais extraits des écrans</h4>
+              <p>Quelques pages présentent ce qui vous attend.</p>
+              <img class="zoom" src="img/presentation-zoom.webp" alt="Page de présentation « Des rappels pour ne plus oublier », avec un exemple de notification." loading="lazy" width="720" height="693">
+            </div>
+            <div class="step">
+              <div class="num">3</div>
+              <h4>Une mise en place guidée</h4>
+              <p>Quelques questions, environ 2 minutes. Tout reste modifiable ensuite.</p>
+              <img class="zoom" src="img/mise-en-place.webp" alt="« Maintenant, préparons Néovie pour vous. Quelques questions, environ 2 minutes. Tout reste modifiable ensuite. »" loading="lazy" width="720" height="480">
+            </div>
           </div>
         </div>
       </div>
     </section>
 
-    <section class="alt" aria-labelledby="etat">
+    <section class="alt" aria-labelledby="principes">
+      <div class="wrap">
+        <h2 id="principes">Pensée pour vous rassurer</h2>
+        <p class="section-intro">Une application de santé doit d'abord être sûre, discrète et facile à lire. Ces règles ont guidé chaque écran.</p>
+        <div class="cards">
+          <div class="card">
+            <div class="icon" aria-hidden="true">🔒</div>
+            <h3>Vos données restent chez vous</h3>
+            <p>Aucun compte, aucun serveur : Néovie n'a même pas accès à internet. Tout est chiffré sur votre téléphone, et vos sauvegardes sont protégées par un mot de passe. Les photos scannées sont effacées après lecture.</p>
+          </div>
+          <div class="card">
+            <div class="icon" aria-hidden="true">⚕️</div>
+            <h3>Votre équipe reste votre interlocuteur</h3>
+            <p>Néovie rappelle ce que vous avez saisi d'après votre ordonnance. Elle ne donne jamais de conseil de dose : en cas de doute, elle vous renvoie vers les consignes de votre équipe.</p>
+          </div>
+          <div class="card">
+            <div class="icon" aria-hidden="true">👁️</div>
+            <h3>Lisible par tous</h3>
+            <p>Contrastes renforcés, grands boutons, mode grand texte, couleurs toujours accompagnées d'une icône et d'un mot. Pensée aussi pour les personnes peu à l'aise avec le téléphone.</p>
+          </div>
+          <div class="card">
+            <div class="icon" aria-hidden="true">🤫</div>
+            <h3>Discrète</h3>
+            <p>Les notifications n'affichent ni nom de médicament ni dose (« Prise de 08:00 ») : rien de personnel sur l'écran verrouillé.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="etat">
       <div class="wrap">
         <div class="notice">
           <h2 id="etat">À savoir</h2>
-          <p><strong>Néovie ne remplace pas l'avis de votre équipe médicale.</strong> Ce n'est pas un dispositif médical : elle ne calcule aucune dose et ne donne aucun conseil de traitement.</p>
-          <p>Elle est en cours de développement, pour Android, en français, et n'est pas encore publiée sur le Play Store. Les prochaines étapes : essai sur un vrai téléphone, export PDF pour le néphrologue, puis publication.</p>
+          <p><strong>Néovie ne remplace pas l'avis de votre équipe médicale.</strong> Ce n'est pas un dispositif médical : elle ne calcule aucune dose et ne donne aucun conseil de traitement. En cas d'urgence, appelez le 15 ou le 112.</p>
+          <p>Elle est en cours de développement, pour Android, en français, et n'est pas encore publiée sur le Play Store. Elle est utilisée au quotidien après une greffe de rein, et chaque retour est corrigé au fil de l'eau. Avant toute publication : une relecture complète du code et de la sécurité, et une vérification juridique.</p>
         </div>
       </div>
     </section>
