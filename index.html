@@ -1,0 +1,646 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Néovie · suivi au quotidien après une greffe</title>
+  <meta name="description" content="Néovie : application Android pour le suivi au quotidien après une greffe : rappels de médicaments, stock, rendez-vous, résultats et fiche d'urgence. Données 100 % sur le téléphone, chiffrées.">
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+  <link rel="icon" href="img/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html"><img class="brand-wordmark" src="img/wordmark.svg" alt="Néovie" width="96" height="36"></a>
+      <nav class="site-nav" aria-label="Pages">
+        <a href="index.html" aria-current="page">L'application</a>
+        <a href="developpement-ia.html">Développée avec une IA</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap">
+        <div>
+          <p class="eyebrow">Application Android · après une greffe</p>
+          <h1><img class="hero-wordmark" src="img/wordmark.svg" alt="Néovie" width="240" height="90"></h1>
+          <p class="slogan">« Tant de jours à vivre, chaque jour à suivre »</p>
+          <p class="lead">Votre carnet de suivi après une greffe, dans votre poche. Néovie vous rappelle vos médicaments, veille sur votre stock, prépare vos passages en pharmacie et garde vos résultats et vos rendez-vous au même endroit. Vous gardez l'esprit libre, et votre équipe médicale reste votre interlocuteur.</p>
+          <p>Elle est pensée d'abord pour la greffe de rein, et propose aussi des mesures adaptées au foie, au cœur, au poumon et au pancréas.</p>
+          <div class="actions">
+            <a class="btn btn-primary" href="#fonctionnalites">Ce qu'elle vous apporte</a>
+            <a class="btn btn-ghost" href="developpement-ia.html">Comment elle a été faite</a>
+          </div>
+        </div>
+        <figure class="phone">
+          <img src="img/p-aujourdhui.webp" alt="Écran Aujourd'hui : pharmacie possible dès le 17/12, prochain rendez-vous, médicaments du matin validés à 08:04, médicaments du soir à prendre à 20:00 avec le bouton « J'ai pris mes médicaments »." width="540" height="1200">
+        </figure>
+      </div>
+    </section>
+
+    <section id="fonctionnalites" aria-labelledby="fonctionnalites-titre">
+      <div class="wrap">
+        <h2 id="fonctionnalites-titre">Ce que Néovie change au quotidien</h2>
+        <p class="section-intro">Les captures sont celles de l'application, avec des données fictives.</p>
+
+        <div class="story-block" id="rappels">
+          <div class="story">
+            <svg class="topic-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4.93 19.2Q4.46 19.2 4.13 18.87Q3.8 18.54 3.8 18.07Q3.8 17.59 4.13 17.26Q4.46 16.93 4.93 16.93H5.72V10.13Q5.72 7.98 7.01 6.29Q8.29 4.6 10.36 4.09V3.43Q10.36 2.75 10.84 2.27Q11.32 1.8 12 1.8Q12.68 1.8 13.16 2.27Q13.64 2.75 13.64 3.43V4.09Q15.72 4.6 17 6.29Q18.28 7.97 18.28 10.13V16.93H19.07Q19.54 16.93 19.87 17.26Q20.2 17.59 20.2 18.07Q20.2 18.54 19.87 18.87Q19.54 19.2 19.07 19.2ZM16 10.13V16.93H8V10.13Q8 8.48 9.18 7.31Q10.35 6.13 12 6.13Q13.65 6.13 14.82 7.31Q16 8.48 16 10.13ZM12.01 22.27Q11.15 22.27 10.54 21.66Q9.93 21.06 9.93 20.2H14.07Q14.07 21.06 13.47 21.66Q12.86 22.27 12.01 22.27ZM8 16.93H16V10.13Q16 8.48 14.82 7.31Q13.65 6.13 12 6.13Q10.35 6.13 9.18 7.31Q8 8.48 8 10.13Z"/></svg>
+            <h3>Rappels</h3>
+            <p class="hook">Ne plus oublier vos médicaments</p>
+            <p class="bigline">À 20:00, votre téléphone vous le rappelle. Vous n'avez plus à y penser.</p>
+            <p class="sub">Voilà ce qui se passe, chaque soir.</p>
+          </div>
+          <div class="steps">
+            <div class="step">
+              <div class="num">1</div>
+              <h4>Votre téléphone vous prévient</h4>
+              <p>À l'heure exacte, même en veille. La notification revient tant que vous n'avez pas validé.</p>
+              <div class="notif" role="img" aria-label="Notification : Néovie, Prise de médicaments de 20:00. Ouvrez Néovie pour la valider. Boutons Voir, Pris, Reporter 15 min.">
+                <div class="notif-head"><img class="brand-mark" src="img/logo.svg" alt="" aria-hidden="true"> Néovie · maintenant</div>
+                <strong>Prise de médicaments de 20:00</strong>
+                <span>Ouvrez Néovie pour la valider.</span>
+                <div class="notif-actions"><span>Voir</span><span>Pris</span><span>Reporter 15 min</span></div>
+              </div>
+            </div>
+            <div class="step">
+              <div class="num">2</div>
+              <h4>Vous voyez quoi prendre</h4>
+              <p>Le médicament, la dose, et combien de gélules ou de comprimés sortir de la boîte.</p>
+              <img class="zoom" src="img/soir-avant.webp" alt="Carte Soir, à prendre à 20:00 : Exemplium 6 mg, 1 gélule de 5 mg et 1 gélule de 1 mg ; Vitaminex 500 mg, 2 comprimés de 250 mg ; bouton « J'ai pris mes médicaments »." loading="lazy" width="720" height="671">
+            </div>
+            <div class="step">
+              <div class="num">3</div>
+              <h4>Un geste, et c'est noté</h4>
+              <p>Un appui sur « J'ai pris mes médicaments », ou « Pris » dans la notification.</p>
+              <img class="zoom" src="img/soir-apres.webp" alt="La même carte Soir, validée à 20:01." loading="lazy" width="720" height="671">
+            </div>
+          </div>
+          <div class="result">
+            <div class="result-head"><svg class="result-check" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.55 14.95 17.92 6.58Q18.26 6.24 18.72 6.24Q19.18 6.24 19.52 6.58Q19.86 6.92 19.86 7.39Q19.86 7.86 19.52 8.2L10.35 17.39Q10.01 17.73 9.55 17.73Q9.09 17.73 8.75 17.39L4.46 13.1Q4.12 12.76 4.13 12.29Q4.14 11.82 4.48 11.48Q4.82 11.14 5.29 11.14Q5.76 11.14 6.1 11.48Z"/></svg><h4>Votre journée est à jour, et votre historique aussi</h4><p>Plus de « est-ce que je l'ai pris ? » : c'est écrit, avec l'heure.</p></div>
+            <div class="result-shots">
+              <figure class="phone small"><img src="img/p-soir-apres.webp" alt="Aujourd'hui : matin validé à 08:04, soir validé à 20:01." loading="lazy" width="540" height="1200"><figcaption>Toute la journée validée</figcaption></figure>
+              <figure class="phone small"><img src="img/p-historique.webp" alt="Historique de décembre : 15 jours sur 16 sans souci, 1 retard." loading="lazy" width="540" height="1200"><figcaption>Le mois d'un coup d'œil</figcaption></figure>
+            </div>
+          </div>
+        </div>
+
+        <div class="story-block" id="a-votre-facon">
+          <div class="story">
+            <svg class="topic-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M13.09 11.55V8.12Q13.09 7.66 12.78 7.34Q12.46 7.03 12 7.03Q11.54 7.03 11.22 7.34Q10.91 7.66 10.91 8.12V11.96Q10.91 12.19 10.99 12.4Q11.08 12.6 11.25 12.77L14.45 15.98Q14.76 16.28 15.21 16.28Q15.67 16.28 15.98 15.98Q16.29 15.67 16.29 15.21Q16.29 14.75 15.98 14.44ZM12 22.2Q9.88 22.2 8.02 21.4Q6.16 20.6 4.78 19.22Q3.4 17.84 2.6 15.98Q1.8 14.12 1.8 12Q1.8 9.88 2.6 8.02Q3.4 6.16 4.78 4.78Q6.16 3.4 8.02 2.6Q9.88 1.8 12 1.8Q14.12 1.8 15.98 2.6Q17.84 3.4 19.22 4.78Q20.6 6.16 21.4 8.02Q22.2 9.88 22.2 12Q22.2 14.12 21.4 15.98Q20.6 17.84 19.22 19.22Q17.84 20.6 15.98 21.4Q14.12 22.2 12 22.2ZM12 19.93Q8.7 19.93 6.39 17.61Q4.07 15.3 4.07 12Q4.07 8.7 6.39 6.39Q8.7 4.07 12 4.07Q15.3 4.07 17.61 6.39Q19.93 8.7 19.93 12Q19.93 15.3 17.61 17.61Q15.3 19.93 12 19.93ZM12 19.93Q15.3 19.93 17.61 17.61Q19.93 15.3 19.93 12Q19.93 8.7 17.61 6.39Q15.3 4.07 12 4.07Q8.7 4.07 6.39 6.39Q4.07 8.7 4.07 12Q4.07 15.3 6.39 17.61Q8.7 19.93 12 19.93Z"/></svg>
+            <h3>Rappels à votre façon</h3>
+            <p class="hook">Des rappels qui s'adaptent à votre vie</p>
+            <p class="bigline">Sommeil lourd ou voyage à l'autre bout du monde : vos rappels suivent.</p>
+            <p class="sub">Chaque prise de médicaments peut avoir son propre niveau de rappel.</p>
+          </div>
+          <div class="steps">
+            <div class="step">
+              <div class="num">1</div>
+              <h4>Discret, ou insistant comme un réveil</h4>
+              <p>L'alarme s'affiche en plein écran et revient jusqu'à votre réponse. Vous choisissez la sonnerie.</p>
+              <img class="zoom" src="img/alarme-reglage.webp" alt="Alarme insistante : sonnerie d'alarme en plein écran, 1 minute au plus, reprise toutes les 5 minutes jusqu'à « Pris » ou « Reporter ». Sonnerie de l'alarme, bouton Tester." loading="lazy" width="720" height="360">
+            </div>
+            <div class="step">
+              <div class="num">2</div>
+              <h4>En voyage, Néovie vous pose la question</h4>
+              <p>Garder l'heure de la maison, ou passer à l'heure locale : c'est vous qui décidez, avec votre équipe.</p>
+              <img class="zoom" src="img/voyage-question.webp" alt="À quelle heure voulez-vous vos rappels ? Garder l'heure de Paris : 11:00 et 23:00 ici. Prendre l'heure locale : 08:00 et 20:00 ici. Suivez les consignes de votre équipe." loading="lazy" width="720" height="560">
+            </div>
+            <div class="step">
+              <div class="num">3</div>
+              <h4>Les deux heures sont affichées</h4>
+              <p>L'heure d'ici et celle de la maison, pour ne jamais avoir à calculer.</p>
+              <img class="zoom" src="img/voyage-carte.webp" alt="Carte Soir : à prendre à 23:00 (20:00 à Paris)." loading="lazy" width="720" height="670">
+            </div>
+          </div>
+          <div class="result">
+            <div class="result-head"><svg class="result-check" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.55 14.95 17.92 6.58Q18.26 6.24 18.72 6.24Q19.18 6.24 19.52 6.58Q19.86 6.92 19.86 7.39Q19.86 7.86 19.52 8.2L10.35 17.39Q10.01 17.73 9.55 17.73Q9.09 17.73 8.75 17.39L4.46 13.1Q4.12 12.76 4.13 12.29Q4.14 11.82 4.48 11.48Q4.82 11.14 5.29 11.14Q5.76 11.14 6.1 11.48Z"/></svg><h4>L'esprit tranquille, même loin de chez vous</h4><p>Vos rappels sonnent au bon moment, et vous savez toujours sur quelle heure ils sont réglés.</p></div>
+            <div class="result-shots">
+              <figure class="phone small"><img src="img/p-fuseau.webp" alt="Aujourd'hui en voyage : « Rappels à l'heure de Paris », matin validé à 11:04 (08:00 à Paris), soir à prendre à 23:00 (20:00 à Paris)." loading="lazy" width="540" height="1200"><figcaption>La journée, en voyage</figcaption></figure>
+              <figure class="phone small"><img src="img/p-rappels-alarme.webp" alt="Réglage des rappels : notification simple, notification avec relance ou alarme insistante." loading="lazy" width="540" height="1200"><figcaption>Trois niveaux de rappel</figcaption></figure>
+            </div>
+          </div>
+        </div>
+
+        <div class="story-block" id="oublis">
+          <div class="story">
+            <svg class="topic-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M11.99 21.2Q8.8 21.2 6.33 19.28Q3.86 17.35 3.1 14.36Q2.98 13.93 3.26 13.58Q3.55 13.23 4.03 13.17Q4.48 13.11 4.86 13.33Q5.23 13.56 5.38 14Q6.01 16.18 7.84 17.55Q9.67 18.93 11.99 18.93Q14.88 18.93 16.9 16.91Q18.92 14.9 18.92 12Q18.92 9.1 16.9 7.09Q14.88 5.07 11.99 5.07Q10.33 5.07 8.88 5.82Q7.43 6.57 6.42 7.9H7.96Q8.4 7.9 8.7 8.2Q9.01 8.5 9.01 8.95Q9.01 9.39 8.7 9.69Q8.4 10 7.96 10H3.98Q3.5 10 3.17 9.67Q2.84 9.34 2.84 8.86V4.89Q2.84 4.45 3.15 4.15Q3.45 3.85 3.89 3.85Q4.34 3.85 4.63 4.15Q4.93 4.45 4.93 4.89V6.11Q6.24 4.52 8.08 3.66Q9.93 2.8 11.99 2.8Q13.9 2.8 15.58 3.52Q17.25 4.25 18.49 5.49Q19.74 6.74 20.46 8.41Q21.19 10.09 21.19 12Q21.19 13.91 20.46 15.59Q19.74 17.26 18.49 18.51Q17.25 19.75 15.58 20.48Q13.9 21.2 11.99 21.2ZM13.05 11.6 15.49 14.04Q15.79 14.33 15.79 14.78Q15.79 15.22 15.49 15.51Q15.2 15.8 14.76 15.8Q14.32 15.8 14.02 15.51L11.29 12.78Q11.13 12.62 11.04 12.41Q10.96 12.2 10.96 11.97V8.04Q10.96 7.6 11.26 7.3Q11.56 7 12.01 7Q12.45 7 12.75 7.3Q13.05 7.6 13.05 8.04Z"/></svg>
+            <h3>Oublis</h3>
+            <p class="hook">Savoir quoi faire en cas d'oubli</p>
+            <p class="bigline">Les consignes de votre équipe, au moment où vous en avez besoin.</p>
+            <p class="sub">Plus besoin de chercher la feuille au mauvais moment.</p>
+          </div>
+          <div class="steps">
+            <div class="step">
+              <div class="num">1</div>
+              <h4>Vous enregistrez une fois les consignes</h4>
+              <p>Recopiées, ou lues sur une photo ou un PDF : vous relisez avant d'enregistrer.</p>
+              <img class="zoom" src="img/oubli-consignes.webp" alt="Consignes de votre équipe : « Ne jamais doubler la dose suivante. En cas de doute, appeler le service de transplantation. » Boutons Modifier et Importer." loading="lazy" width="720" height="360">
+            </div>
+            <div class="step">
+              <div class="num">2</div>
+              <h4>Chaque niveau de retard a son rôle</h4>
+              <p>Un petit retard est simplement noté. Un retard important rappelle les consignes.</p>
+              <img class="zoom" src="img/oubli-niveaux.webp" alt="Exemple pour une prise de médicaments de 08:00 : à 08:30 En retard, noté dans votre historique ; à 10:00 Retard important, les consignes de votre équipe sont rappelées ; à 14:00 Prise de médicaments oubliée, ne la prenez pas sans l'avis de votre équipe." loading="lazy" width="720" height="620">
+            </div>
+            <div class="step">
+              <div class="num">3</div>
+              <h4>Les consignes, et le bon moment pour en parler</h4>
+              <p>Avec la date de votre prochain rendez-vous de suivi et le numéro de l'équipe.</p>
+              <img class="zoom" src="img/oubli-important.webp" alt="Suivez les consignes de votre équipe en cas d'oubli, puis « Signalez ce retard à votre équipe médicale référente lors de votre prochain rendez-vous de suivi (22/12). » Service de transplantation, numéro de téléphone." loading="lazy" width="720" height="591">
+            </div>
+          </div>
+          <div class="result">
+            <div class="result-head"><svg class="result-check" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.55 14.95 17.92 6.58Q18.26 6.24 18.72 6.24Q19.18 6.24 19.52 6.58Q19.86 6.92 19.86 7.39Q19.86 7.86 19.52 8.2L10.35 17.39Q10.01 17.73 9.55 17.73Q9.09 17.73 8.75 17.39L4.46 13.1Q4.12 12.76 4.13 12.29Q4.14 11.82 4.48 11.48Q4.82 11.14 5.29 11.14Q5.76 11.14 6.1 11.48Z"/></svg><h4>Vous savez quoi faire, sans chercher</h4><p>Et si une prise de médicaments de la veille est restée sans réponse, Néovie vous propose de la noter.</p></div>
+            <div class="result-shots">
+              <figure class="phone small"><img src="img/p-retard-important.webp" alt="Message Retard important : médicaments pris à 22:40, consignes de votre équipe, prochain rendez-vous de suivi et bouton Appeler l'équipe." loading="lazy" width="540" height="1200"><figcaption>Le bon réflexe, au bon moment</figcaption></figure>
+              <figure class="phone small"><img src="img/p-oubli.webp" alt="Écran En cas d'oubli : les consignes de votre équipe, puis vos délais." loading="lazy" width="540" height="1200"><figcaption>Vos consignes et vos délais</figcaption></figure>
+              <figure class="phone small"><img src="img/p-hier-non-valide.webp" alt="Aujourd'hui : « Une prise de médicaments précédente n'a pas été validée. Soir, mardi 15/12/2026 20:00 », bouton Régulariser." loading="lazy" width="540" height="1200"><figcaption>La veille, à compléter</figcaption></figure>
+            </div>
+          </div>
+          <p class="more">Les délais se règlent avec votre équipe. Néovie ne vous dira jamais quelle dose prendre.</p>
+        </div>
+
+        <div class="story-block" id="traitement">
+          <div class="story">
+            <svg class="topic-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M10.5 15.14V16.14Q10.5 16.76 10.94 17.2Q11.38 17.64 12 17.64Q12.62 17.64 13.06 17.2Q13.5 16.76 13.5 16.14V15.14H14.5Q15.12 15.14 15.56 14.7Q16 14.26 16 13.64Q16 13.01 15.56 12.58Q15.12 12.14 14.5 12.14H13.5V11.14Q13.5 10.51 13.06 10.08Q12.62 9.64 12 9.64Q11.38 9.64 10.94 10.08Q10.5 10.51 10.5 11.14V12.14H9.5Q8.88 12.14 8.44 12.58Q8 13.01 8 13.64Q8 14.26 8.44 14.7Q8.88 15.14 9.5 15.14ZM7 21.41Q6.06 21.41 5.39 20.74Q4.72 20.08 4.72 19.14V8.14Q4.72 7.2 5.39 6.53Q6.06 5.86 7 5.86H17Q17.94 5.86 18.61 6.53Q19.28 7.2 19.28 8.14V19.14Q19.28 20.08 18.61 20.74Q17.94 21.41 17 21.41ZM7 19.14H17Q17 19.14 17 19.14Q17 19.14 17 19.14V8.14Q17 8.14 17 8.14Q17 8.14 17 8.14H7Q7 8.14 7 8.14Q7 8.14 7 8.14V19.14Q7 19.14 7 19.14Q7 19.14 7 19.14ZM6.95 4.86Q6.47 4.86 6.14 4.53Q5.81 4.2 5.81 3.72Q5.81 3.25 6.14 2.92Q6.47 2.59 6.95 2.59H17.05Q17.53 2.59 17.86 2.92Q18.19 3.25 18.19 3.72Q18.19 4.2 17.86 4.53Q17.53 4.86 17.05 4.86ZM7 8.14H17Q17 8.14 17 8.14Q17 8.14 17 8.14V19.14Q17 19.14 17 19.14Q17 19.14 17 19.14H7Q7 19.14 7 19.14Q7 19.14 7 19.14V8.14Q7 8.14 7 8.14Q7 8.14 7 8.14Z"/></svg>
+            <h3>Traitement</h3>
+            <p class="hook">Votre traitement saisi en quelques minutes</p>
+            <p class="bigline">Scannez la boîte ou tapez son nom. Vous relisez, c'est prêt.</p>
+            <p class="sub">Vous pouvez aussi photographier l'ordonnance. La lecture se fait sur le téléphone : rien n'est envoyé.</p>
+          </div>
+          <div class="steps">
+            <div class="step">
+              <div class="num">1</div>
+              <h4>Vous tapez le nom écrit sur la boîte</h4>
+              <p>Les noms et dosages viennent de la base publique des médicaments.</p>
+              <img class="zoom" src="img/saisie-nom.webp" alt="Quel médicament ? Recherche « Nouv » : Nouvellixine et Nouvellix (nouvellixine), gélules de 1 mg et 5 mg. Bouton Scanner la boîte." loading="lazy" width="720" height="741">
+            </div>
+            <div class="step">
+              <div class="num">2</div>
+              <h4>Ou vous scannez la boîte</h4>
+              <p>Le nom, le dosage, le nombre de gélules et la péremption sont lus sur la boîte.</p>
+              <img class="zoom" src="img/scan-boite.webp" alt="Boîte reconnue : Nouvellix 1 mg, gélule, boîte de 30, péremption indiquée sur la boîte 31/05/2028. Vérifiez que c'est bien la boîte en main. Boutons Saisir à la main et Utiliser." loading="lazy" width="720" height="697">
+            </div>
+            <div class="step">
+              <div class="num">3</div>
+              <h4>Vous vérifiez</h4>
+              <p>Rien n'est enregistré sans votre accord.</p>
+              <img class="zoom" src="img/saisie-verifier.webp" alt="Tout est juste ? Nouvellix (nouvellixine), gélules de 1 mg, boîte de 30 ouverte le 16/12/2026." loading="lazy" width="720" height="462">
+            </div>
+          </div>
+          <div class="result">
+            <div class="result-head"><svg class="result-check" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.55 14.95 17.92 6.58Q18.26 6.24 18.72 6.24Q19.18 6.24 19.52 6.58Q19.86 6.92 19.86 7.39Q19.86 7.86 19.52 8.2L10.35 17.39Q10.01 17.73 9.55 17.73Q9.09 17.73 8.75 17.39L4.46 13.1Q4.12 12.76 4.13 12.29Q4.14 11.82 4.48 11.48Q4.82 11.14 5.29 11.14Q5.76 11.14 6.1 11.48Z"/></svg><h4>Votre traitement est prêt, relu par vous</h4><p>Néovie calcule ensuite combien de gélules ou de comprimés sortir de chaque boîte pour la dose prescrite.</p></div>
+            <div class="result-shots">
+              <figure class="phone small"><img src="img/p-medicaments.webp" alt="Traitement, onglet Médicaments : Exemplium, Modelix, Protectix et Vitaminex, avec leurs boîtes, leurs moments et la fin du stock." loading="lazy" width="540" height="1200"><figcaption>Tous vos médicaments</figcaption></figure>
+            </div>
+          </div>
+        </div>
+
+        <div class="story-block" id="stock">
+          <div class="story">
+            <svg class="topic-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5.07 22.2Q4.13 22.2 3.46 21.54Q2.8 20.87 2.8 19.93V8.7Q2.34 8.38 2.07 7.91Q1.8 7.43 1.8 6.83V4.07Q1.8 3.13 2.46 2.46Q3.13 1.8 4.07 1.8H19.93Q20.87 1.8 21.54 2.46Q22.2 3.13 22.2 4.07V6.83Q22.2 7.43 21.93 7.91Q21.66 8.38 21.2 8.7V19.93Q21.2 20.87 20.54 21.54Q19.87 22.2 18.93 22.2ZM5.07 9.11V19.93Q5.07 19.93 5.07 19.93Q5.07 19.93 5.07 19.93H18.93Q18.93 19.93 18.93 19.93Q18.93 19.93 18.93 19.93V9.11ZM4.07 6.83H19.93Q19.93 6.83 19.93 6.83Q19.93 6.83 19.93 6.83V4.07Q19.93 4.07 19.93 4.07Q19.93 4.07 19.93 4.07H4.07Q4.07 4.07 4.07 4.07Q4.07 4.07 4.07 4.07V6.83Q4.07 6.83 4.07 6.83Q4.07 6.83 4.07 6.83ZM9.98 14.14H14.03Q14.48 14.14 14.8 13.83Q15.11 13.52 15.11 13.07Q15.11 12.61 14.8 12.3Q14.48 11.99 14.03 11.99H9.98Q9.52 11.99 9.21 12.3Q8.9 12.61 8.9 13.07Q8.9 13.52 9.21 13.83Q9.52 14.14 9.98 14.14ZM5.07 9.11H18.93V19.93Q18.93 19.93 18.93 19.93Q18.93 19.93 18.93 19.93H5.07Q5.07 19.93 5.07 19.93Q5.07 19.93 5.07 19.93Z"/></svg>
+            <h3>Stock</h3>
+            <p class="hook">Toujours savoir ce qu'il vous reste</p>
+            <p class="bigline">Vos boîtes, dosage par dosage, et le jour où elles seront finies.</p>
+            <p class="sub">Plus de boîte vide découverte un dimanche soir.</p>
+          </div>
+          <div class="steps">
+            <div class="step">
+              <div class="num">1</div>
+              <h4>Une ligne par dosage</h4>
+              <p>La boîte en cours, celles en réserve, et la date de fin estimée.</p>
+              <img class="zoom" src="img/stock-ligne.webp" alt="Exemplium, gélules : 5 mg, une boîte ouverte, jusqu'au 24/12 ; 1 mg, une boîte ouverte et une en réserve, jusqu'au 25/01." loading="lazy" width="720" height="311">
+            </div>
+            <div class="step">
+              <div class="num">2</div>
+              <h4>De retour de la pharmacie, un geste</h4>
+              <p>Les nouvelles boîtes vont en réserve, et la date de fin se met à jour.</p>
+              <img class="zoom" src="img/stock-recuperer.webp" alt="Votre stock de 5 mg : une boîte ouverte et une nouvelle en réserve, stock jusqu'au 08/01 au lieu du 24/12." loading="lazy" width="720" height="373">
+            </div>
+            <div class="step">
+              <div class="num">3</div>
+              <h4>Vous ouvrez une boîte ?</h4>
+              <p>La suivante prend le relais, que l'ancienne soit finie ou mise de côté.</p>
+              <img class="zoom" src="img/stock-ouvrir.webp" alt="La boîte en cours est terminée, ou mise de côté. Ouverte le 16/12/2026, stock jusqu'au 09/01." loading="lazy" width="720" height="633">
+            </div>
+          </div>
+          <div class="result">
+            <div class="result-head"><svg class="result-check" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.55 14.95 17.92 6.58Q18.26 6.24 18.72 6.24Q19.18 6.24 19.52 6.58Q19.86 6.92 19.86 7.39Q19.86 7.86 19.52 8.2L10.35 17.39Q10.01 17.73 9.55 17.73Q9.09 17.73 8.75 17.39L4.46 13.1Q4.12 12.76 4.13 12.29Q4.14 11.82 4.48 11.48Q4.82 11.14 5.29 11.14Q5.76 11.14 6.1 11.48Z"/></svg><h4>Un stock juste, sans rien compter</h4><p>À chaque prise de médicaments validée, Néovie fait le calcul pour vous.</p></div>
+            <div class="result-shots">
+              <figure class="phone small"><img src="img/p-fiche-medicament.webp" alt="Fiche d'Exemplium : boutons « J'ai récupéré des boîtes » et « J'ouvre une boîte », stock par dosage et prises de médicaments." loading="lazy" width="540" height="1200"><figcaption>Tout sur un médicament</figcaption></figure>
+            </div>
+          </div>
+        </div>
+
+        <div class="story-block" id="pharmacie">
+          <div class="story">
+            <svg class="topic-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5.14 21.36Q3.95 21.36 3.28 20.43Q2.61 19.49 2.98 18.38L4.72 13.17L2.98 7.95Q2.61 6.84 3.28 5.9Q3.95 4.96 5.14 4.96H15.6L16.59 2.18Q16.79 1.61 17.32 1.36Q17.85 1.11 18.43 1.31Q18.99 1.51 19.24 2.04Q19.48 2.57 19.28 3.14L18.63 4.96H19.04Q20.17 4.96 20.8 5.85Q21.42 6.73 21.08 7.78L19.28 13.17L21.02 18.38Q21.39 19.49 20.72 20.43Q20.05 21.36 18.86 21.36ZM10.95 17.18H13.05V14.21H16.01V12.12H13.05V9.15H10.95V12.12H7.99V14.21H10.95ZM5.14 19.09H18.86Q18.86 19.09 18.86 19.09Q18.86 19.09 18.86 19.09L16.88 13.17L18.86 7.24Q18.86 7.24 18.86 7.24Q18.86 7.24 18.86 7.24H5.14Q5.14 7.24 5.14 7.24Q5.14 7.24 5.14 7.24L7.12 13.17L5.14 19.09Q5.14 19.09 5.14 19.09Q5.14 19.09 5.14 19.09ZM5.14 19.09Q5.14 19.09 5.14 19.09Q5.14 19.09 5.14 19.09L7.12 13.17L5.14 7.24Q5.14 7.24 5.14 7.24Q5.14 7.24 5.14 7.24H18.86Q18.86 7.24 18.86 7.24Q18.86 7.24 18.86 7.24L16.88 13.17L18.86 19.09Q18.86 19.09 18.86 19.09Q18.86 19.09 18.86 19.09Z"/></svg>
+            <h3>Pharmacie</h3>
+            <p class="hook">Un seul passage, au bon moment</p>
+            <p class="bigline">Ni trop tôt, ni trop tard : Néovie vous dit quels jours aller à la pharmacie.</p>
+            <p class="sub">Elle tient compte du délai minimum entre deux passages, 21 jours au départ, à régler selon votre pharmacie.</p>
+          </div>
+          <div class="steps">
+            <div class="step">
+              <div class="num">1</div>
+              <h4>Quelques jours avant, une notification</h4>
+              <p>7 jours avant la fin du stock, ou plus tôt si vous préférez.</p>
+              <div class="notif" role="img" aria-label="Notification : Néovie, Passage en pharmacie : 4 médicaments à renouveler. Première fin de stock estimée : jeudi 24/12/2026. Pensez à l'ordonnance et récupérez tout au même passage.">
+                <div class="notif-head"><img class="brand-mark" src="img/logo.svg" alt="" aria-hidden="true"> Néovie · maintenant</div>
+                <strong>Passage en pharmacie : 4 médicaments à renouveler</strong>
+                <span>Première fin de stock estimée : jeudi 24/12/2026. Pensez à l'ordonnance et récupérez tout au même passage.</span>
+              </div>
+            </div>
+            <div class="step">
+              <div class="num">2</div>
+              <h4>Tout est regroupé</h4>
+              <p>Les médicaments à renouveler ensemble, et la date où chacun sera fini.</p>
+              <img class="zoom" src="img/pharmacie-carte-zoom.webp" alt="Pharmacie possible dès le 17/12 : Exemplium 5 mg 24/12, Modelix 5 mg 01/01, Protectix 400 mg 18/01, Vitaminex 250 mg 19/01. Boutons Voir le calendrier et Préparer mon passage." loading="lazy" width="720" height="482">
+            </div>
+            <div class="step">
+              <div class="num">3</div>
+              <h4>Vous préparez votre passage</h4>
+              <p>Le nombre de boîtes à demander, et jusqu'où elles vous emmènent.</p>
+              <img class="zoom" src="img/pharmacie-passage-zoom.webp" alt="Conseillé du 17/12 au 24/12, dernier passage le 23/11, pensez à l'ordonnance. Exemplium 5 mg : 2 boîtes, stock jusqu'au 23/01 au lieu du 24/12. Option En commande à la pharmacie." loading="lazy" width="720" height="541">
+            </div>
+          </div>
+          <div class="result">
+            <div class="result-head"><svg class="result-check" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.55 14.95 17.92 6.58Q18.26 6.24 18.72 6.24Q19.18 6.24 19.52 6.58Q19.86 6.92 19.86 7.39Q19.86 7.86 19.52 8.2L10.35 17.39Q10.01 17.73 9.55 17.73Q9.09 17.73 8.75 17.39L4.46 13.1Q4.12 12.76 4.13 12.29Q4.14 11.82 4.48 11.48Q4.82 11.14 5.29 11.14Q5.76 11.14 6.1 11.48Z"/></svg><h4>Le bon jour, en un coup d'œil</h4><p>En vert les jours conseillés, en rouge les jours où il manquerait un médicament.</p></div>
+            <div class="result-shots">
+              <figure class="phone small"><img src="img/p-pharmacie-calendrier.webp" alt="Calendrier de la pharmacie : du 1er au 13 décembre trop tôt, du 17 au 24 conseillé, dernier jour de stock le 24, ensuite il manquerait au moins un médicament." loading="lazy" width="540" height="1200"><figcaption>Le calendrier de la pharmacie</figcaption></figure>
+              <figure class="phone small"><img src="img/p-pharmacie-passage.webp" alt="Prochain passage : Exemplium 5 mg 2 boîtes, Modelix 5 mg 3 boîtes, Protectix 400 mg 1 boîte, bouton « J'ai récupéré ces boîtes »." loading="lazy" width="540" height="1200"><figcaption>La liste pour le comptoir</figcaption></figure>
+            </div>
+          </div>
+          <p class="more">Un médicament à commander ? Vous le notez, et il reste sous vos yeux jusqu'à ce que vous l'ayez récupéré.</p>
+        </div>
+
+        <div class="story-block" id="secours">
+          <div class="story">
+            <svg class="topic-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M10.86 15.19V17.05Q10.86 17.53 11.19 17.86Q11.52 18.19 12 18.19Q12.48 18.19 12.81 17.86Q13.14 17.53 13.14 17.05V15.19H15Q15.48 15.19 15.81 14.86Q16.14 14.53 16.14 14.05Q16.14 13.57 15.81 13.24Q15.48 12.91 15 12.91H13.14V11.05Q13.14 10.57 12.81 10.24Q12.48 9.91 12 9.91Q11.52 9.91 11.19 10.24Q10.86 10.57 10.86 11.05V12.91H9Q8.52 12.91 8.19 13.24Q7.86 13.57 7.86 14.05Q7.86 14.53 8.19 14.86Q8.52 15.19 9 15.19ZM4.07 22.2Q3.13 22.2 2.46 21.54Q1.8 20.87 1.8 19.93V8.17Q1.8 7.22 2.46 6.56Q3.13 5.89 4.07 5.89H7.81V3.89Q7.81 2.95 8.48 2.28Q9.15 1.62 10.09 1.62H13.91Q14.85 1.62 15.52 2.28Q16.19 2.95 16.19 3.89V5.89H19.93Q20.87 5.89 21.54 6.56Q22.2 7.22 22.2 8.17V19.93Q22.2 20.87 21.54 21.54Q20.87 22.2 19.93 22.2ZM4.07 19.93H19.93Q19.93 19.93 19.93 19.93Q19.93 19.93 19.93 19.93V8.17Q19.93 8.17 19.93 8.17Q19.93 8.17 19.93 8.17H4.07Q4.07 8.17 4.07 8.17Q4.07 8.17 4.07 8.17V19.93Q4.07 19.93 4.07 19.93Q4.07 19.93 4.07 19.93ZM10.09 5.89H13.91V3.89Q13.91 3.89 13.91 3.89Q13.91 3.89 13.91 3.89H10.09Q10.09 3.89 10.09 3.89Q10.09 3.89 10.09 3.89ZM4.07 19.93Q4.07 19.93 4.07 19.93Q4.07 19.93 4.07 19.93V8.17Q4.07 8.17 4.07 8.17Q4.07 8.17 4.07 8.17H19.93Q19.93 8.17 19.93 8.17Q19.93 8.17 19.93 8.17V19.93Q19.93 19.93 19.93 19.93Q19.93 19.93 19.93 19.93Z"/></svg>
+            <h3>Dose de secours</h3>
+            <p class="hook">Une dose sur vous, en cas d'imprévu</p>
+            <p class="bigline">Train en retard, soirée qui se prolonge : votre dose de secours est là.</p>
+            <p class="sub">Dans le portefeuille ou le sac. Néovie note ce qu'elle contient et veille à ce qu'elle soit prête.</p>
+          </div>
+          <div class="steps">
+            <div class="step">
+              <div class="num">1</div>
+              <h4>Vous notez ce qu'elle contient</h4>
+              <p>Où elle se trouve, et combien de gélules ou de comprimés de chaque dosage.</p>
+              <img class="zoom" src="img/secours-contenu.webp" alt="Où la gardez-vous ? Portefeuille. Contenu : Exemplium 5 mg 1, Exemplium 1 mg 1, Vitaminex 250 mg 2." loading="lazy" width="720" height="617">
+            </div>
+            <div class="step">
+              <div class="num">2</div>
+              <h4>Néovie vous rappelle de la vérifier</h4>
+              <p>Tous les 30 jours : est-elle complète, et les dates sont-elles encore bonnes ?</p>
+              <img class="zoom" src="img/secours-verif.webp" alt="Rappel de vérification tous les 30 jours, prochain le 14/01. Vérifiée le 15/12, bouton Vérifiée aujourd'hui." loading="lazy" width="720" height="297">
+            </div>
+            <div class="step">
+              <div class="num">3</div>
+              <h4>Vous l'avez utilisée ?</h4>
+              <p>Un appui, et Néovie la note « à refaire » pour la prochaine fois.</p>
+              <img class="zoom" src="img/secours-utilisee.webp" alt="Bouton « J'ai utilisé ma dose de secours »." loading="lazy" width="720" height="87">
+            </div>
+          </div>
+          <div class="result">
+            <div class="result-head"><svg class="result-check" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.55 14.95 17.92 6.58Q18.26 6.24 18.72 6.24Q19.18 6.24 19.52 6.58Q19.86 6.92 19.86 7.39Q19.86 7.86 19.52 8.2L10.35 17.39Q10.01 17.73 9.55 17.73Q9.09 17.73 8.75 17.39L4.46 13.1Q4.12 12.76 4.13 12.29Q4.14 11.82 4.48 11.48Q4.82 11.14 5.29 11.14Q5.76 11.14 6.1 11.48Z"/></svg><h4>Une réserve toujours prête</h4><p>Elle a sa place dans votre traitement, à côté de vos médicaments.</p></div>
+            <div class="result-shots">
+              <figure class="phone small"><img src="img/p-secours.webp" alt="Ma dose de secours : portefeuille, contenu, rappel de vérification et bouton « J'ai utilisé ma dose de secours »." loading="lazy" width="540" height="1200"><figcaption>Votre dose de secours</figcaption></figure>
+              <figure class="phone small"><img src="img/p-secours-carte.webp" alt="Traitement : la carte Ma dose de secours sous la liste des médicaments, Portefeuille, Exemplium 5 mg, Exemplium 1 mg, Vitaminex 250 mg." loading="lazy" width="540" height="1200"><figcaption>À côté de vos médicaments</figcaption></figure>
+            </div>
+          </div>
+        </div>
+
+        <div class="story-block" id="organisation">
+          <div class="story">
+            <svg class="topic-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5.55 15.98 9 12.53Q9.35 12.19 9.8 12.2Q10.26 12.21 10.61 12.55Q10.92 12.9 10.92 13.35Q10.92 13.81 10.6 14.15L6.38 18.39Q6.03 18.73 5.58 18.73Q5.12 18.74 4.78 18.4L2.63 16.25Q2.31 15.93 2.31 15.45Q2.31 14.97 2.63 14.65Q2.95 14.34 3.43 14.34Q3.91 14.34 4.23 14.65ZM5.55 7.98 9 4.53Q9.35 4.19 9.8 4.2Q10.26 4.21 10.61 4.55Q10.92 4.9 10.92 5.35Q10.92 5.81 10.6 6.15L6.38 10.39Q6.03 10.73 5.58 10.73Q5.12 10.74 4.78 10.4L2.63 8.25Q2.31 7.93 2.31 7.45Q2.31 6.97 2.63 6.65Q2.95 6.34 3.43 6.34Q3.91 6.34 4.23 6.65ZM14.17 17.14Q13.69 17.14 13.36 16.81Q13.03 16.48 13.03 16Q13.03 15.52 13.36 15.19Q13.69 14.86 14.17 14.86H21.03Q21.51 14.86 21.84 15.19Q22.17 15.52 22.17 16Q22.17 16.48 21.84 16.81Q21.51 17.14 21.03 17.14ZM14.17 9.14Q13.69 9.14 13.36 8.81Q13.03 8.48 13.03 8Q13.03 7.52 13.36 7.19Q13.69 6.86 14.17 6.86H21.03Q21.51 6.86 21.84 7.19Q22.17 7.52 22.17 8Q22.17 8.48 21.84 8.81Q21.51 9.14 21.03 9.14Z"/></svg>
+            <h3>Organisation</h3>
+            <p class="hook">Toujours savoir quoi prendre, et quand</p>
+            <p class="bigline">Tout votre traitement tient sur deux écrans.</p>
+            <p class="sub">Même quand il change d'un jour à l'autre.</p>
+          </div>
+          <div class="steps">
+            <div class="step">
+              <div class="num">1</div>
+              <h4>Tous les rythmes</h4>
+              <p>Tous les jours, certains jours de la semaine, un jour sur deux, ou « si besoin ».</p>
+              <img class="zoom" src="img/planning-rythme.webp" alt="Protectix 400 mg, un jour sur deux dans la semaine." loading="lazy" width="720" height="166">
+            </div>
+            <div class="step">
+              <div class="num">2</div>
+              <h4>Les plans dégressifs, palier par palier</h4>
+              <p>Chaque palier avec sa date, tel que votre équipe l'a prescrit.</p>
+              <img class="zoom" src="img/planning-paliers.webp" alt="Modelix à 08:00 : 15 mg, puis 10 mg le 26/12, puis 5 mg le 09/01." loading="lazy" width="720" height="254">
+            </div>
+            <div class="step">
+              <div class="num">3</div>
+              <h4>Par jour, par semaine ou sur 30 jours</h4>
+              <p>Vous choisissez la vue qui vous parle.</p>
+              <img class="zoom" src="img/planning-vues.webp" alt="Planning, vues Jour, Semaine et 30 jours. Matin 08:00 : Exemplium 6 mg, 1 gélule de 5 mg et 1 gélule de 1 mg." loading="lazy" width="720" height="335">
+            </div>
+          </div>
+          <div class="result">
+            <div class="result-head"><svg class="result-check" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.55 14.95 17.92 6.58Q18.26 6.24 18.72 6.24Q19.18 6.24 19.52 6.58Q19.86 6.92 19.86 7.39Q19.86 7.86 19.52 8.2L10.35 17.39Q10.01 17.73 9.55 17.73Q9.09 17.73 8.75 17.39L4.46 13.1Q4.12 12.76 4.13 12.29Q4.14 11.82 4.48 11.48Q4.82 11.14 5.29 11.14Q5.76 11.14 6.1 11.48Z"/></svg><h4>Votre traitement, clair d'un coup d'œil</h4><p>Pratique pour le vérifier avec l'ordonnance, ou le montrer à un proche.</p></div>
+            <div class="result-shots">
+              <figure class="phone small"><img src="img/p-planning-semaine.webp" alt="Planning de la semaine du 16 au 22/12 : matin et soir, chaque médicament avec sa dose." loading="lazy" width="540" height="1200"><figcaption>La semaine</figcaption></figure>
+              <figure class="phone small"><img src="img/p-planning-30j.webp" alt="Planning sur 30 jours : Exemplium et Vitaminex tous les jours, Modelix en plan dégressif, Protectix les jours impairs." loading="lazy" width="540" height="1200"><figcaption>Le mois à venir</figcaption></figure>
+            </div>
+          </div>
+        </div>
+
+        <div class="story-block" id="modifications">
+          <div class="story">
+            <svg class="topic-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5.07 18.93H6.5L15.87 9.56L14.45 8.13L5.07 17.52ZM3.93 21.2Q3.46 21.2 3.13 20.87Q2.8 20.54 2.8 20.07V17.51Q2.8 17.06 2.97 16.64Q3.14 16.23 3.46 15.91L15.98 3.4Q16.3 3.11 16.68 2.95Q17.06 2.8 17.48 2.8Q17.89 2.8 18.28 2.95Q18.67 3.11 18.97 3.42L20.6 5.06Q20.92 5.35 21.06 5.75Q21.21 6.14 21.21 6.54Q21.21 6.96 21.06 7.34Q20.92 7.73 20.6 8.04L8.1 20.54Q7.78 20.86 7.37 21.03Q6.96 21.2 6.5 21.2ZM17.47 7.94 18.87 6.54 17.46 5.13 16.06 6.53ZM5.07 18.93V17.52L14.45 8.13L15.87 9.56L6.5 18.93Z"/></svg>
+            <h3>Modifications</h3>
+            <p class="hook">Changer une dose sans tout reprendre</p>
+            <p class="bigline">Un crayon, la nouvelle dose prescrite, et c'est noté.</p>
+            <p class="sub">Votre historique garde les doses d'avant.</p>
+          </div>
+          <div class="steps">
+            <div class="step">
+              <div class="num">1</div>
+              <h4>Tout sur une fiche</h4>
+              <p>Chaque médicament, sa dose et son rythme, avec un crayon par bloc.</p>
+              <img class="zoom" src="img/fiche-crayons.webp" alt="Exemplium : dose 6 mg, 1 gélule de 5 mg et 1 gélule de 1 mg, tous les jours, aucun palier de dose, avec un crayon." loading="lazy" width="720" height="398">
+            </div>
+            <div class="step">
+              <div class="num">2</div>
+              <h4>Vous changez seulement ce qui change</h4>
+              <p>« Annuler » remet tout comme avant, « Valider » garde le changement.</p>
+              <img class="zoom" src="img/fiche-bloc-zoom.webp" alt="Exemplium, dose 6 mg : 1 gélule de 5 mg et 1 gélule de 1 mg, avec les boutons moins et plus. À prendre : 6 mg." loading="lazy" width="720" height="826">
+            </div>
+            <div class="step">
+              <div class="num">3</div>
+              <h4>Le changement est visible</h4>
+              <p>L'ancienne dose est barrée : vous comparez avec l'ordonnance avant d'enregistrer.</p>
+              <img class="zoom" src="img/fiche-modif-zoom.webp" alt="Exemplium modifié : 6 mg barré, 5 mg, 1 gélule de 5 mg." loading="lazy" width="720" height="387">
+            </div>
+          </div>
+          <div class="result">
+            <div class="result-head"><svg class="result-check" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.55 14.95 17.92 6.58Q18.26 6.24 18.72 6.24Q19.18 6.24 19.52 6.58Q19.86 6.92 19.86 7.39Q19.86 7.86 19.52 8.2L10.35 17.39Q10.01 17.73 9.55 17.73Q9.09 17.73 8.75 17.39L4.46 13.1Q4.12 12.76 4.13 12.29Q4.14 11.82 4.48 11.48Q4.82 11.14 5.29 11.14Q5.76 11.14 6.1 11.48Z"/></svg><h4>Un traitement à jour, un historique juste</h4><p>Néovie vous dit à partir de quand le changement s'applique. Les prises de médicaments passées gardent leur dose.</p></div>
+            <div class="result-shots">
+              <figure class="phone small"><img src="img/p-fiche-modif.webp" alt="Prise de médicaments du matin : Exemplium modifié, 5 mg au lieu de 6 mg, puis Vitaminex et Modelix." loading="lazy" width="540" height="1200"><figcaption>Le changement, avant d'enregistrer</figcaption></figure>
+              <figure class="phone small"><img src="img/p-fiche-modif-bas.webp" alt="Bas de la fiche : « Les changements s'appliquent à partir de la prise de médicaments de demain 08:00. Les précédentes ne changent pas. »" loading="lazy" width="540" height="1200"><figcaption>Et sa date d'effet</figcaption></figure>
+            </div>
+          </div>
+        </div>
+
+        <div class="story-block" id="pilulier">
+          <div class="story">
+            <svg class="topic-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21.07 20.2Q21.07 20.2 21.07 20.2Q21.07 20.2 21.07 20.2V3.8Q21.07 3.8 21.07 3.8Q21.07 3.8 21.07 3.8Q21.07 3.8 21.07 3.8Q21.07 3.8 21.07 3.8V20.2Q21.07 20.2 21.07 20.2Q21.07 20.2 21.07 20.2ZM13.8 19.07H15.14Q15.58 19.07 15.88 18.76Q16.18 18.46 16.18 18.02V5.98Q16.18 5.54 15.88 5.24Q15.58 4.93 15.14 4.93H13.8Q13.35 4.93 13.05 5.24Q12.75 5.54 12.75 5.98V18.02Q12.75 18.46 13.05 18.76Q13.35 19.07 13.8 19.07ZM8.86 19.07H10.2Q10.65 19.07 10.95 18.76Q11.25 18.46 11.25 18.02V5.98Q11.25 5.54 10.95 5.24Q10.65 4.93 10.2 4.93H8.86Q8.42 4.93 8.12 5.24Q7.82 5.54 7.82 5.98V18.02Q7.82 18.46 8.12 18.76Q8.42 19.07 8.86 19.07ZM3.98 19.07H5.27Q5.72 19.07 6.02 18.76Q6.32 18.46 6.32 18.02V5.98Q6.32 5.54 6.02 5.24Q5.72 4.93 5.27 4.93H3.98Q3.54 4.93 3.24 5.24Q2.93 5.54 2.93 5.98V18.02Q2.93 18.46 3.24 18.76Q3.54 19.07 3.98 19.07ZM18.73 19.07H20.02Q20.46 19.07 20.76 18.76Q21.07 18.46 21.07 18.02V5.98Q21.07 5.54 20.76 5.24Q20.46 4.93 20.02 4.93H18.73Q18.28 4.93 17.98 5.24Q17.68 5.54 17.68 5.98V18.02Q17.68 18.46 17.98 18.76Q18.28 19.07 18.73 19.07Z"/></svg>
+            <h3>Pilulier</h3>
+            <p class="hook">Préparer votre pilulier sereinement</p>
+            <p class="bigline">Case par case, Néovie vous montre quoi mettre, et où.</p>
+            <p class="sub">Même la semaine où une dose change.</p>
+          </div>
+          <div class="steps">
+            <div class="step">
+              <div class="num">1</div>
+              <h4>Ce qu'il faut sortir pour la semaine</h4>
+              <p>Combien de gélules ou de comprimés, et s'il en manque, avant de commencer.</p>
+              <img class="zoom" src="img/pilulier-sortir.webp" alt="À sortir : Exemplium 5 mg 14 gélules (stock : 10, il en manque 4), Exemplium 1 mg 14 gélules, Vitaminex 250 mg 28 comprimés, Modelix 5 mg 19 comprimés, Protectix 400 mg 4 comprimés." loading="lazy" width="720" height="527">
+            </div>
+            <div class="step">
+              <div class="num">2</div>
+              <h4>Un médicament à la fois</h4>
+              <p>Les cases à remplir s'allument. Ce qui est déjà dedans reste affiché.</p>
+              <img class="zoom" src="img/pilulier-cases.webp" alt="Exemplium 1 mg, 1 gélule par case : les 14 cases de la semaine allumées, avec la gélule de 5 mg déjà dans la case et celle de 1 mg à ajouter." loading="lazy" width="720" height="593">
+            </div>
+            <div class="step">
+              <div class="num">3</div>
+              <h4>Une dernière vérification</h4>
+              <p>Case par case, avec le dessin de ce qu'elle doit contenir.</p>
+              <img class="zoom" src="img/pilulier-verif.webp" alt="Vérification, jeudi 24 matin : Exemplium 6 mg, 1 gélule de 5 mg et 1 gélule de 1 mg ; Vitaminex 500 mg, 2 comprimés de 250 mg." loading="lazy" width="720" height="637">
+            </div>
+          </div>
+          <div class="result">
+            <div class="result-head"><svg class="result-check" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.55 14.95 17.92 6.58Q18.26 6.24 18.72 6.24Q19.18 6.24 19.52 6.58Q19.86 6.92 19.86 7.39Q19.86 7.86 19.52 8.2L10.35 17.39Q10.01 17.73 9.55 17.73Q9.09 17.73 8.75 17.39L4.46 13.1Q4.12 12.76 4.13 12.29Q4.14 11.82 4.48 11.48Q4.82 11.14 5.29 11.14Q5.76 11.14 6.1 11.48Z"/></svg><h4>Un pilulier vérifié, et qui le reste</h4><p>Si votre traitement change après la préparation, Néovie vous invite à revoir le pilulier.</p></div>
+            <div class="result-shots">
+              <figure class="phone small"><img src="img/p-pilulier-13.webp" alt="Vérifier mon pilulier : 6 cases sur 14 vérifiées, contenu de la case du jeudi 24 matin." loading="lazy" width="540" height="1200"><figcaption>La vérification</figcaption></figure>
+              <figure class="phone small"><img src="img/p-pilulier-verifier.webp" alt="Onglet Pilulier : « Vérifiez votre pilulier. Exemplium a été modifié depuis sa préparation. » Bouton C'est vérifié." loading="lazy" width="540" height="1200"><figcaption>Une dose a changé</figcaption></figure>
+            </div>
+          </div>
+          <p class="more">Demandez à votre pharmacien si vos médicaments peuvent sortir de leur plaquette à l'avance.</p>
+        </div>
+
+        <div class="story-block" id="suivi">
+          <div class="story">
+            <svg class="topic-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M1.8 6.07Q1.8 5.13 2.46 4.46Q3.13 3.8 4.07 3.8H19.93Q20.87 3.8 21.54 4.46Q22.2 5.13 22.2 6.07V9Q22.2 9 22.2 9Q22.2 9 22.2 9H19.93Q19.93 9 19.93 9Q19.93 9 19.93 9V6.07Q19.93 6.07 19.93 6.07Q19.93 6.07 19.93 6.07H4.07Q4.07 6.07 4.07 6.07Q4.07 6.07 4.07 6.07V9Q4.07 9 4.07 9Q4.07 9 4.07 9H1.8Q1.8 9 1.8 9Q1.8 9 1.8 9ZM4.07 20.2Q3.13 20.2 2.46 19.54Q1.8 18.87 1.8 17.93V15Q1.8 15 1.8 15Q1.8 15 1.8 15H4.07Q4.07 15 4.07 15Q4.07 15 4.07 15V17.93Q4.07 17.93 4.07 17.93Q4.07 17.93 4.07 17.93H19.93Q19.93 17.93 19.93 17.93Q19.93 17.93 19.93 17.93V15Q19.93 15 19.93 15Q19.93 15 19.93 15H22.2Q22.2 15 22.2 15Q22.2 15 22.2 15V17.93Q22.2 18.87 21.54 19.54Q20.87 20.2 19.93 20.2ZM10.9 16.45 14 10.25 15.1 12.45Q15.23 12.72 15.48 12.86Q15.73 13 16 13H22.2Q22.2 13 22.2 13Q22.2 13 22.2 13V11Q22.2 11 22.2 11Q22.2 11 22.2 11H16.62L14.9 7.55Q14.78 7.27 14.53 7.16Q14.28 7.05 14 7.05Q13.73 7.05 13.48 7.16Q13.23 7.27 13.1 7.55L10 13.75L8.9 11.55Q8.78 11.27 8.53 11.14Q8.28 11 8 11H1.8Q1.8 11 1.8 11Q1.8 11 1.8 11V13Q1.8 13 1.8 13Q1.8 13 1.8 13H7.38L9.1 16.45Q9.22 16.73 9.48 16.86Q9.73 17 10 17Q10.28 17 10.53 16.86Q10.78 16.73 10.9 16.45ZM1.8 9H4.07V6.07Q4.07 6.07 4.07 6.07Q4.07 6.07 4.07 6.07H19.93Q19.93 6.07 19.93 6.07Q19.93 6.07 19.93 6.07V9H22.2V15H19.93V17.93Q19.93 17.93 19.93 17.93Q19.93 17.93 19.93 17.93H4.07Q4.07 17.93 4.07 17.93Q4.07 17.93 4.07 17.93V15H1.8Z"/></svg>
+            <h3>Suivi</h3>
+            <p class="hook">Voir l'évolution de vos résultats</p>
+            <p class="bigline">Vos chiffres et leur tendance, prêts à montrer à votre équipe.</p>
+            <p class="sub">Les mesures sont proposées selon votre greffe, et vous les adaptez à votre suivi.</p>
+          </div>
+          <div class="steps">
+            <div class="step">
+              <div class="num">1</div>
+              <h4>Vos mesures à la maison</h4>
+              <p>Tension, poids, température : la dernière valeur et sa courbe.</p>
+              <img class="zoom" src="img/suivi-mesures.webp" alt="Tension 127/79 mmHg, poids 70,8 kg, température 36,6 °C, chacun avec sa courbe." loading="lazy" width="720" height="682">
+            </div>
+            <div class="step">
+              <div class="num">2</div>
+              <h4>Vos bilans, depuis le précédent</h4>
+              <p>L'écart, sans jugement : votre équipe interprète.</p>
+              <img class="zoom" src="img/suivi-tendance.webp" alt="Créatinine 131 µmol/L, -5 depuis le 09/12/2026 ; DFG 51, +3 depuis le 09/12/2026." loading="lazy" width="720" height="459">
+            </div>
+            <div class="step">
+              <div class="num">3</div>
+              <h4>Diurèse et boissons sur 24 h</h4>
+              <p>Les deux totaux, sur la même période.</p>
+              <img class="zoom" src="img/suivi-diurese.webp" alt="Diurèse sur 24 h : 2,15 L ; boissons sur la même période : 2,4 L." loading="lazy" width="720" height="293">
+            </div>
+          </div>
+          <div class="result">
+            <div class="result-head"><svg class="result-check" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.55 14.95 17.92 6.58Q18.26 6.24 18.72 6.24Q19.18 6.24 19.52 6.58Q19.86 6.92 19.86 7.39Q19.86 7.86 19.52 8.2L10.35 17.39Q10.01 17.73 9.55 17.73Q9.09 17.73 8.75 17.39L4.46 13.1Q4.12 12.76 4.13 12.29Q4.14 11.82 4.48 11.48Q4.82 11.14 5.29 11.14Q5.76 11.14 6.1 11.48Z"/></svg><h4>De quoi en parler facilement en consultation</h4><p>Chaque mesure a sa courbe et la liste de ses valeurs.</p></div>
+            <div class="result-shots">
+              <figure class="phone small"><img src="img/p-creatinine.webp" alt="Créatinine : courbe de 182 à 131 µmol/L depuis le 11/11, et la liste des valeurs." loading="lazy" width="540" height="1200"><figcaption>Un résultat de bilan</figcaption></figure>
+              <figure class="phone small"><img src="img/p-tension.webp" alt="Tension artérielle : deux courbes, systolique en trait plein et diastolique en pointillés, et la liste des valeurs." loading="lazy" width="540" height="1200"><figcaption>Une mesure à la maison</figcaption></figure>
+            </div>
+          </div>
+        </div>
+
+        <div class="story-block" id="rendez-vous">
+          <div class="story">
+            <svg class="topic-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 18Q13.45 18 12.73 17.27Q12 16.55 12 15.5Q12 14.45 12.73 13.72Q13.45 13 14.5 13Q15.55 13 16.27 13.72Q17 14.45 17 15.5Q17 16.55 16.27 17.27Q15.55 18 14.5 18ZM5.07 22.2Q4.13 22.2 3.46 21.54Q2.8 20.87 2.8 19.93V6.07Q2.8 5.13 3.46 4.46Q4.13 3.8 5.07 3.8H6V2.86Q6 2.41 6.31 2.11Q6.62 1.8 7.07 1.8Q7.52 1.8 7.83 2.11Q8.14 2.41 8.14 2.86V3.8H15.86V2.86Q15.86 2.41 16.17 2.11Q16.49 1.8 16.93 1.8Q17.38 1.8 17.69 2.11Q18 2.41 18 2.86V3.8H18.93Q19.87 3.8 20.54 4.46Q21.2 5.13 21.2 6.07V19.93Q21.2 20.87 20.54 21.54Q19.87 22.2 18.93 22.2ZM5.07 19.93H18.93Q18.93 19.93 18.93 19.93Q18.93 19.93 18.93 19.93V10H5.07V19.93Q5.07 19.93 5.07 19.93Q5.07 19.93 5.07 19.93ZM5.07 8H18.93V6.07Q18.93 6.07 18.93 6.07Q18.93 6.07 18.93 6.07H5.07Q5.07 6.07 5.07 6.07Q5.07 6.07 5.07 6.07ZM5.07 8V6.07Q5.07 6.07 5.07 6.07Q5.07 6.07 5.07 6.07H18.93Q18.93 6.07 18.93 6.07Q18.93 6.07 18.93 6.07V8Z"/></svg>
+            <h3>Rendez-vous</h3>
+            <p class="hook">Ne manquer aucun rendez-vous</p>
+            <p class="bigline">Néovie vous les rappelle à l'avance, et vous dit dans combien de jours.</p>
+            <p class="sub">Consultations, prises de sang, examens.</p>
+          </div>
+          <div class="steps">
+            <div class="step">
+              <div class="num">1</div>
+              <h4>Vous photographiez la convocation</h4>
+              <p>Date, heure et lieu sont proposés, à relire. Ou vous le saisissez.</p>
+              <img class="zoom" src="img/rdv-nouveau.webp" alt="Nouveau rendez-vous : Saisir, ou Scanner une convocation. La lecture se fait sur votre téléphone, rien n'est envoyé. Prendre une photo." loading="lazy" width="720" height="467">
+            </div>
+            <div class="step">
+              <div class="num">2</div>
+              <h4>À l'avance, une notification</h4>
+              <p>Aux moments que vous choisissez.</p>
+              <div class="notif" role="img" aria-label="Notification : Néovie, Rendez-vous lun. 21/12/2026 07:30. Ouvrez Néovie pour les détails.">
+                <div class="notif-head"><img class="brand-mark" src="img/logo.svg" alt="" aria-hidden="true"> Néovie · maintenant</div>
+                <strong>Rendez-vous lun. 21/12/2026 07:30</strong>
+                <span>Ouvrez Néovie pour les détails.</span>
+              </div>
+            </div>
+            <div class="step">
+              <div class="num">3</div>
+              <h4>Après une prise de sang</h4>
+              <p>Néovie vous propose de noter vos résultats.</p>
+              <img class="zoom" src="img/rdv-resultats.webp" alt="Résultats à saisir : prise de sang du mar. 15/12/2026 07:30, boutons Saisir et Ignorer." loading="lazy" width="720" height="216">
+            </div>
+          </div>
+          <div class="result">
+            <div class="result-head"><svg class="result-check" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.55 14.95 17.92 6.58Q18.26 6.24 18.72 6.24Q19.18 6.24 19.52 6.58Q19.86 6.92 19.86 7.39Q19.86 7.86 19.52 8.2L10.35 17.39Q10.01 17.73 9.55 17.73Q9.09 17.73 8.75 17.39L4.46 13.1Q4.12 12.76 4.13 12.29Q4.14 11.82 4.48 11.48Q4.82 11.14 5.29 11.14Q5.76 11.14 6.1 11.48Z"/></svg><h4>Tous vos rendez-vous au même endroit</h4><p>Le lieu, l'heure, dans combien de jours, et l'itinéraire en un appui.</p></div>
+            <div class="result-shots">
+              <figure class="phone small"><img src="img/p-rendez-vous.webp" alt="Rendez-vous de décembre : prise de sang le 21 dans 5 jours, consultation de transplantation le 22." loading="lazy" width="540" height="1200"><figcaption>Vos prochains rendez-vous</figcaption></figure>
+            </div>
+          </div>
+        </div>
+
+        <div class="story-block" id="urgence">
+          <div class="story">
+            <svg class="topic-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M10.05 19.19V15.39L6.75 17.29Q6.05 17.69 5.28 17.49Q4.5 17.29 4.1 16.57Q3.71 15.88 3.91 15.1Q4.11 14.32 4.8 13.92L8.11 12L4.81 10.1Q4.11 9.71 3.91 8.92Q3.71 8.14 4.1 7.44Q4.49 6.74 5.28 6.54Q6.06 6.35 6.76 6.74L10.05 8.63V4.81Q10.05 4 10.62 3.43Q11.19 2.86 12 2.86Q12.81 2.86 13.38 3.43Q13.95 4 13.95 4.81V8.63L17.25 6.73Q17.95 6.34 18.73 6.54Q19.5 6.74 19.89 7.43Q20.29 8.14 20.08 8.92Q19.88 9.71 19.17 10.1L15.89 12L19.2 13.92Q19.89 14.31 20.09 15.09Q20.29 15.88 19.89 16.59Q19.5 17.29 18.73 17.49Q17.95 17.69 17.25 17.29L13.95 15.39V19.19Q13.95 20 13.38 20.57Q12.81 21.14 12 21.14Q11.19 21.14 10.62 20.57Q10.05 20 10.05 19.19Z"/></svg>
+            <h3>Urgence</h3>
+            <p class="hook">Être prêt en cas d'urgence</p>
+            <p class="bigline">Tout ce que les secours doivent savoir, sur un seul écran.</p>
+            <p class="sub">À montrer à un médecin qui ne vous connaît pas.</p>
+          </div>
+          <div class="steps">
+            <div class="step">
+              <div class="num">1</div>
+              <h4>Votre greffe et votre traitement</h4>
+              <p>Le traitement en cours est toujours à jour.</p>
+              <img class="zoom" src="img/urgence-haut.webp" alt="Greffe de rein depuis le 03/09/2026, et le traitement actuel : Exemplium, Vitaminex, Modelix, Protectix." loading="lazy" width="720" height="562">
+            </div>
+            <div class="step">
+              <div class="num">2</div>
+              <h4>Les bonnes personnes à appeler</h4>
+              <p>La personne à prévenir et votre équipe, jour et nuit.</p>
+              <img class="zoom" src="img/urgence-contacts.webp" alt="Personne à prévenir, équipe médicale référente et numéro de nuit et de week-end, chacun avec un bouton d'appel." loading="lazy" width="720" height="430">
+            </div>
+            <div class="step">
+              <div class="num">3</div>
+              <h4>Lisible même téléphone verrouillé</h4>
+              <p>Néovie vous aide à remplir les informations médicales d'Android.</p>
+              <img class="zoom" src="img/urgence-android.webp" alt="Remplir les infos médicales d'Android : les secours les lisent sans déverrouiller le téléphone. Bouton Ouvrir Android." loading="lazy" width="720" height="301">
+            </div>
+          </div>
+          <div class="result">
+            <div class="result-head"><svg class="result-check" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.55 14.95 17.92 6.58Q18.26 6.24 18.72 6.24Q19.18 6.24 19.52 6.58Q19.86 6.92 19.86 7.39Q19.86 7.86 19.52 8.2L10.35 17.39Q10.01 17.73 9.55 17.73Q9.09 17.73 8.75 17.39L4.46 13.1Q4.12 12.76 4.13 12.29Q4.14 11.82 4.48 11.48Q4.82 11.14 5.29 11.14Q5.76 11.14 6.1 11.48Z"/></svg><h4>L'essentiel sur un seul écran</h4><p>Votre greffe, votre traitement, vos allergies et vos contacts.</p></div>
+            <div class="result-shots">
+              <figure class="phone small"><img src="img/p-urgence.webp" alt="En cas d'urgence : greffe depuis le 03/09/2026, traitement actuel, allergies, groupe sanguin, personne à prévenir et équipe médicale." loading="lazy" width="540" height="1200"><figcaption>Votre fiche d'urgence</figcaption></figure>
+            </div>
+          </div>
+          <p class="more">En cas d'urgence, suivez les consignes de votre équipe médicale.</p>
+        </div>
+
+        <div class="story-block" id="grand-texte">
+          <div class="story">
+            <svg class="topic-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.81 18.61V6.99H3.39Q2.73 6.99 2.26 6.52Q1.8 6.06 1.8 5.39Q1.8 4.73 2.26 4.26Q2.73 3.8 3.39 3.8H13.42Q14.08 3.8 14.55 4.26Q15.01 4.73 15.01 5.39Q15.01 6.06 14.55 6.52Q14.08 6.99 13.42 6.99H9.99V18.61Q9.99 19.27 9.53 19.74Q9.07 20.2 8.41 20.2Q7.74 20.2 7.27 19.74Q6.81 19.28 6.81 18.61ZM16.01 18.61V12.18H14.6Q13.94 12.18 13.47 11.71Q13.01 11.25 13.01 10.58Q13.01 9.92 13.47 9.46Q13.93 8.99 14.6 8.99H20.61Q21.28 8.99 21.74 9.46Q22.2 9.92 22.2 10.58Q22.2 11.25 21.74 11.71Q21.28 12.18 20.61 12.18H19.2V18.61Q19.2 19.27 18.74 19.74Q18.27 20.2 17.61 20.2Q16.94 20.2 16.48 19.74Q16.01 19.28 16.01 18.61Z"/></svg>
+            <h3>Grand texte</h3>
+            <p class="hook">Tout lire, sans plisser les yeux</p>
+            <p class="bigline">Un réglage, et les textes et les boutons grandissent partout.</p>
+            <p class="sub">Rien ne disparaît : les écrans se réorganisent pour laisser la place.</p>
+          </div>
+          <div class="result">
+            <div class="result-head"><svg class="result-check" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.55 14.95 17.92 6.58Q18.26 6.24 18.72 6.24Q19.18 6.24 19.52 6.58Q19.86 6.92 19.86 7.39Q19.86 7.86 19.52 8.2L10.35 17.39Q10.01 17.73 9.55 17.73Q9.09 17.73 8.75 17.39L4.46 13.1Q4.12 12.76 4.13 12.29Q4.14 11.82 4.48 11.48Q4.82 11.14 5.29 11.14Q5.76 11.14 6.1 11.48Z"/></svg><h4>Les mêmes écrans, en plus grand</h4><p>Et si votre téléphone est déjà réglé en grands caractères, Néovie suit.</p></div>
+            <div class="result-shots">
+              <figure class="phone small"><img src="img/p-grand-jour.webp" alt="Aujourd'hui en grand texte : pharmacie possible dès le 17/12, prochain rendez-vous, matin validé à 08:04." loading="lazy" width="540" height="1200"><figcaption>Aujourd'hui</figcaption></figure>
+              <figure class="phone small"><img src="img/p-grand-medicaments.webp" alt="Traitement en grand texte : Exemplium et Modelix avec leurs boîtes et la fin du stock." loading="lazy" width="540" height="1200"><figcaption>Vos médicaments</figcaption></figure>
+            </div>
+          </div>
+        </div>
+
+        <div class="story-block" id="premiers-pas">
+          <div class="story">
+            <svg class="topic-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.12 17.9Q5.55 17.59 5.23 17.06Q4.92 16.53 4.92 15.88V11.25L2.65 10Q2.34 9.83 2.19 9.57Q2.05 9.32 2.05 9.01Q2.05 8.7 2.19 8.43Q2.34 8.17 2.65 8.01L10.92 3.5Q11.17 3.36 11.44 3.29Q11.72 3.22 12 3.22Q12.29 3.22 12.56 3.29Q12.83 3.36 13.08 3.5L22.58 8.68Q22.85 8.83 23.01 9.1Q23.17 9.37 23.17 9.68V16Q23.17 16.46 22.86 16.78Q22.55 17.09 22.08 17.09Q21.62 17.09 21.31 16.78Q20.99 16.46 20.99 16V10.2L19.08 11.25V15.88Q19.08 16.53 18.77 17.06Q18.45 17.59 17.88 17.9L13.08 20.49Q12.82 20.63 12.55 20.7Q12.28 20.77 12 20.77Q11.72 20.77 11.45 20.7Q11.18 20.63 10.92 20.49ZM12 12.58Q12 12.58 12 12.58Q12 12.58 12 12.58L18.63 9L12 5.42Q12 5.42 12 5.42Q12 5.42 12 5.42L5.37 9ZM12 18.6Q12 18.6 12 18.6Q12 18.6 12 18.6L16.9 15.95Q16.9 15.95 16.9 15.95Q16.9 15.95 16.9 15.95V12.41L13.1 14.5Q12.85 14.64 12.57 14.71Q12.29 14.78 12 14.78Q11.71 14.78 11.43 14.71Q11.15 14.64 10.9 14.5L7.1 12.41V15.95Q7.1 15.95 7.1 15.95Q7.1 15.95 7.1 15.95ZM12 12.58 5.37 9 12 5.42Q12 5.42 12 5.42Q12 5.42 12 5.42L18.63 9L12 12.58Q12 12.58 12 12.58Q12 12.58 12 12.58ZM12 18.6Q12 18.6 12 18.6Q12 18.6 12 18.6L7.1 15.96V12.41L4.92 11.25V12.34L7.1 13.5L10.49 15.36Q10.89 15.59 11.24 15.73Q11.6 15.87 12 15.87ZM12 18.6V15.87Q12.4 15.87 12.77 15.72Q13.13 15.56 13.53 15.34L16.9 13.5L19.08 12.34V11.25L16.9 12.41V15.95L12 18.6Q12 18.6 12 18.6Q12 18.6 12 18.6Z"/></svg>
+            <h3>Premiers pas</h3>
+            <p class="hook">Bien accompagné dès le premier jour</p>
+            <p class="bigline">Quelques pages pour découvrir, puis une mise en place à votre rythme.</p>
+          </div>
+          <div class="steps">
+            <div class="step">
+              <div class="num">1</div>
+              <h4>Un accueil simple</h4>
+              <p>Ce que fait Néovie, en une phrase.</p>
+              <img class="zoom" src="img/accueil-zoom.webp" alt="Accueil : « Néovie vous aide à suivre votre traitement après votre greffe, jour après jour. »" loading="lazy" width="720" height="427">
+            </div>
+            <div class="step">
+              <div class="num">2</div>
+              <h4>De vrais extraits des écrans</h4>
+              <p>Quelques pages présentent ce qui vous attend.</p>
+              <img class="zoom" src="img/presentation-zoom.webp" alt="Page de présentation « Des rappels pour ne plus oublier », avec un exemple de notification." loading="lazy" width="720" height="687">
+            </div>
+            <div class="step">
+              <div class="num">3</div>
+              <h4>Une mise en place guidée</h4>
+              <p>Quelques questions, environ 2 minutes. Tout reste modifiable ensuite.</p>
+              <img class="zoom" src="img/mise-en-place.webp" alt="« Maintenant, préparons Néovie pour vous. Quelques questions, environ 2 minutes. Tout reste modifiable ensuite. »" loading="lazy" width="720" height="500">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="alt" aria-labelledby="principes">
+      <div class="wrap">
+        <h2 id="principes">Pensée pour vous rassurer</h2>
+        <p class="section-intro">Une application de santé doit d'abord être sûre, discrète et facile à lire. Ces règles ont guidé chaque écran.</p>
+        <div class="cards">
+          <div class="card">
+            <div class="icon" aria-hidden="true">🔒</div>
+            <h3>Vos données restent chez vous</h3>
+            <p>Aucun compte, aucun serveur : Néovie n'a même pas accès à internet. Tout est chiffré sur votre téléphone, et vos sauvegardes sont protégées par un mot de passe. Les photos scannées sont effacées après lecture.</p>
+          </div>
+          <div class="card">
+            <div class="icon" aria-hidden="true">⚕️</div>
+            <h3>Votre équipe reste votre interlocuteur</h3>
+            <p>Néovie rappelle ce que vous avez saisi d'après votre ordonnance. Elle ne donne jamais de conseil de dose : en cas de doute, elle vous renvoie vers les consignes de votre équipe.</p>
+          </div>
+          <div class="card">
+            <div class="icon" aria-hidden="true">👁️</div>
+            <h3>Lisible par tous</h3>
+            <p>Contrastes renforcés, grands boutons, mode grand texte, couleurs toujours accompagnées d'une icône et d'un mot. Pensée aussi pour les personnes peu à l'aise avec le téléphone.</p>
+          </div>
+          <div class="card">
+            <div class="icon" aria-hidden="true">🤫</div>
+            <h3>Discrète</h3>
+            <p>Les notifications n'affichent ni nom de médicament ni dose (« Prise de médicaments de 08:00 ») : rien de personnel sur l'écran verrouillé.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="etat">
+      <div class="wrap">
+        <div class="notice">
+          <h2 id="etat">À savoir</h2>
+          <p><strong>Néovie ne remplace pas l'avis de votre équipe médicale.</strong> Ce n'est pas un dispositif médical : elle ne calcule aucune dose et ne donne aucun conseil de traitement. En cas d'urgence, appelez le 15 ou le 112.</p>
+          <p>C'est une <strong>version de test</strong>, pour Android et en français. Pendant l'essai, gardez votre méthode habituelle (pilulier, alarme du téléphone…) : un rappel peut manquer.</p>
+          <p>Un défaut, une idée ? <a href="https://github.com/Clebam/neovie/issues">Dites-le sur GitHub</a>, sans y écrire d'information de santé : tout le monde peut lire ces messages.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>Néovie · projet personnel</span>
+      <a href="developpement-ia.html">Comment elle a été développée avec une IA →</a>
+    </div>
+    <div class="wrap legal">
+      <h2>Mentions légales</h2>
+      <p>Éditeur : Clebam. Contact : <a href="https://github.com/Clebam/neovie">github.com/Clebam/neovie</a>.</p>
+      <p>Hébergeur : GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis.</p>
+      <p>Ce site n'utilise ni cookie ni mesure d'audience. GitHub, qui l'héberge, enregistre l'adresse IP des visiteurs à des fins de sécurité.</p>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Néovie · comment elle a été faite avec une IA</title>
+  <meta name="description" content="Qui décide, qui écrit, comment Néovie est vérifiée : la démarche d'une personne aidée par une IA, avec ses erreurs et ses limites.">
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+  <link rel="icon" href="img/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html"><img class="brand-wordmark" src="img/wordmark.svg" alt="Néovie" width="96" height="36"></a>
+      <nav class="site-nav" aria-label="Pages">
+        <a href="index.html">L'application</a>
+        <a href="developpement-ia.html" aria-current="page">Développée avec une IA</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap" style="grid-template-columns: 1fr;">
+        <div>
+          <p class="eyebrow">Les coulisses</p>
+          <h1>Une personne décide, une IA l'aide à construire</h1>
+          <p class="lead">Néovie est faite par une seule personne, avec l'aide d'une intelligence artificielle : <strong>Claude</strong>, de la société Anthropic. La personne dit ce qu'il faut, choisit et valide. L'IA cherche, propose, écrit et teste. Voici comment ce travail s'est passé, erreurs comprises.</p>
+          <div class="stats">
+            <div class="stat"><b>17 jours</b><span>de la première ligne à la version de test, du 7 au 23 décembre 2026</span></div>
+            <div class="stat"><b>39</b><span>planches de dessins comparées avant de construire</span></div>
+            <div class="stat"><b>843</b><span>vérifications automatiques, rejouées avant chaque version</span></div>
+            <div class="stat"><b>74</b><span>défauts trouvés et notés pendant les essais</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="alt" aria-labelledby="pourquoi">
+      <div class="wrap">
+        <h2 id="pourquoi">Pourquoi avec une IA ?</h2>
+        <p class="section-intro">Parce qu'une personne seule n'aurait pas pu écrire, tester et documenter une telle application en si peu de temps. L'IA apporte la vitesse et la patience : lire des documents, dessiner plusieurs versions d'un écran, rejouer des centaines de vérifications. Elle n'apporte pas le jugement : savoir ce qui est utile, clair et rassurant reste un travail humain.</p>
+        <div class="two-col">
+          <div class="card">
+            <h3>La personne</h3>
+            <ul>
+              <li>Dit ce dont on a besoin, avec les mots de tous les jours.</li>
+              <li>Choisit ce que montre chaque écran, les textes et le moment des rappels.</li>
+              <li>Essaie l'application sur son téléphone et signale ce qui ne va pas.</li>
+              <li>Donne son accord avant toute publication.</li>
+              <li>Reste responsable du résultat.</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>L'IA</h3>
+            <ul>
+              <li>Lit des sources avant de proposer, et dit lesquelles.</li>
+              <li>Présente plusieurs solutions et donne son avis.</li>
+              <li>Écrit le programme, les vérifications et la documentation.</li>
+              <li>Essaie l'application et cherche ses propres erreurs.</li>
+              <li>Note chaque décision, pour ne pas l'oublier ensuite.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="demarche">
+      <div class="wrap">
+        <h2 id="demarche">La démarche, pas à pas</h2>
+        <p class="section-intro">Chaque nouveauté suit le même chemin, de l'idée à l'essai sur le téléphone.</p>
+        <ol class="timeline">
+          <li>
+            <h3>Partir du besoin</h3>
+            <p>La personne raconte une situation : un rappel manqué, une boîte presque vide, un voyage. L'IA pose des questions tant que le besoin n'est pas clair.</p>
+          </li>
+          <li>
+            <h3>Chercher avant de choisir</h3>
+            <p>L'IA lit des notices de médicaments, des règles de lisibilité, la documentation d'Android. Elle dit d'où vient chaque information.</p>
+          </li>
+          <li>
+            <h3>Dessiner avant de construire</h3>
+            <p>Plusieurs versions d'un écran sont comparées côte à côte. La personne en choisit une, et seule celle-là est construite.</p>
+          </li>
+          <li>
+            <h3>Avancer par petites étapes</h3>
+            <p>Chaque changement est petit et enregistré. S'il ne convient pas, on revient en arrière.</p>
+          </li>
+          <li>
+            <h3>Essayer de prendre l'application en défaut</h3>
+            <p>Oubli, changement d'heure, téléphone redémarré, texte très agrandi : l'IA provoque les cas difficiles et note ce qui casse.</p>
+          </li>
+          <li>
+            <h3>Demander, corriger, recommencer</h3>
+            <p>Quand une correction demande un choix, la personne tranche. Le grand contrôle du 22 décembre s'est ainsi terminé par 26 questions, et l'IA a appliqué les 26 réponses.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="alt" aria-labelledby="regles">
+      <div class="wrap">
+        <h2 id="regles">Les règles données à l'IA</h2>
+        <p class="section-intro">Elles sont écrites noir sur blanc et passent avant tout le reste.</p>
+        <div class="cards">
+          <div class="card">
+            <div class="icon" aria-hidden="true">⚕️</div>
+            <h3>Jamais de conseil de dose</h3>
+            <p>L'application rappelle ce que vous avez saisi. En cas de doute, elle renvoie vers votre équipe médicale.</p>
+          </div>
+          <div class="card">
+            <div class="icon" aria-hidden="true">🔒</div>
+            <h3>Vos données restent chez vous</h3>
+            <p>Elles sont chiffrées sur votre téléphone. L'application n'a pas accès à internet.</p>
+          </div>
+          <div class="card">
+            <div class="icon" aria-hidden="true">🎭</div>
+            <h3>Des exemples inventés</h3>
+            <p>Les noms, les doses et les résultats montrés sur ce site sont fictifs.</p>
+          </div>
+          <div class="card">
+            <div class="icon" aria-hidden="true">✋</div>
+            <h3>Rien ne sort sans accord</h3>
+            <p>L'IA ne publie rien d'elle-même. Une personne dit oui à chaque fois.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="defauts">
+      <div class="wrap">
+        <h2 id="defauts">Trouver les défauts avant vous</h2>
+        <p class="section-intro">L'application est contrôlée de trois façons : des vérifications automatiques, des essais sur un téléphone simulé et des essais sur un vrai téléphone. Il faut les trois : lors du premier grand contrôle, les vérifications automatiques et les essais à la main n'ont presque rien trouvé en commun.</p>
+        <p>Quelques défauts trouvés, puis corrigés :</p>
+        <ul class="check">
+          <li>Après une mise à jour, un médicament déjà pris aurait pu s'afficher de nouveau « à prendre ». L'erreur a été vue à la relecture, avant d'arriver sur un téléphone.</li>
+          <li>Sur les téléphones Android récents, certains rappels répétés arrivaient sans son.</li>
+          <li>Après un changement d'horaire, l'historique montrait des jours « non pris » qui n'avaient pas existé.</li>
+          <li>Une température de 400 °C était acceptée sans question.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="alt" aria-labelledby="limites">
+      <div class="wrap">
+        <h2 id="limites">Ce qui s'est mal passé, et ce qui manque encore</h2>
+        <p class="section-intro">Le dire fait partie de la démarche : vous savez ainsi à quoi vous attendre.</p>
+        <div class="two-col">
+          <div class="card">
+            <h3>Les erreurs de l'IA</h3>
+            <ul class="cross">
+              <li>Elle a effacé deux fois les données d'essai. Depuis, elle contrôle la copie de secours avant de supprimer quoi que ce soit.</li>
+              <li>Elle a fait planter l'ordinateur trois fois en une nuit, en lançant trop de travaux ensemble. Depuis, elle n'en lance qu'un gros à la fois.</li>
+              <li>Une version de test contenait encore le nom d'un dossier personnel. C'est corrigé, et chaque version est maintenant contrôlée avant d'être partagée.</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>Les limites d'aujourd'hui</h3>
+            <ul class="cross">
+              <li>Aucun professionnel de santé ni développeur extérieur n'a encore relu Néovie.</li>
+              <li>Elle a été essayée sur très peu de téléphones.</li>
+              <li>Ce n'est pas un dispositif médical, et elle n'a aucune certification.</li>
+              <li>Il reste sûrement des défauts : c'est le but de la version de test.</li>
+            </ul>
+          </div>
+        </div>
+        <p style="margin-top: 32px;">Les textes de ce site, cette page comprise, sont eux aussi écrits avec l'IA, puis validés par la personne qui publie Néovie.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>Néovie · projet personnel</span>
+      <a href="index.html">← Découvrir l'application</a>
+    </div>
+    <div class="wrap legal">
+      <h2>Mentions légales</h2>
+      <p>Éditeur : Clebam. Contact : <a href="https://github.com/Clebam/neovie">github.com/Clebam/neovie</a>.</p>
+      <p>Hébergeur : GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis.</p>
+      <p>Ce site n'utilise ni cookie ni mesure d'audience. GitHub, qui l'héberge, enregistre l'adresse IP des visiteurs à des fins de sécurité.</p>
+    </div>
+  </footer>
+</body>
+</html>
