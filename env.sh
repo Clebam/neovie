@@ -1,0 +1,15 @@
+# Source me: . ./env.sh  — Néovie toolchain, isolated in .toolchain/
+NEOVIE_ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+TC="$NEOVIE_ROOT/.toolchain"
+export JAVA_HOME="$TC/jdk"
+export ANDROID_HOME="$TC/android-sdk"
+export ANDROID_SDK_ROOT="$ANDROID_HOME"
+export ANDROID_USER_HOME="$TC/android-user"
+export ANDROID_AVD_HOME="$ANDROID_USER_HOME/avd"
+export GRADLE_USER_HOME="$TC/gradle-home"
+export PUB_CACHE="$TC/pub-cache"
+export FLUTTER_ROOT="$TC/flutter"
+export LD_LIBRARY_PATH="$TC/syslibs/usr/lib/x86_64-linux-gnu:$TC/syslibs/usr/lib/x86_64-linux-gnu/pulseaudio${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}"
+export PATH="$JAVA_HOME/bin:$FLUTTER_ROOT/bin:$PUB_CACHE/bin:$ANDROID_HOME/cmdline-tools/latest/bin:$ANDROID_HOME/platform-tools:$ANDROID_HOME/emulator:$PATH"
+export XDG_CONFIG_HOME="$TC/config"
+export FLUTTER_SUPPRESS_ANALYTICS=true

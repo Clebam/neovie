@@ -1,0 +1,54 @@
+name: Public drug database
+
+on:
+  schedule:
+    - cron: '17 4 5 * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: bdpm
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: write
+      pull-requests: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Download, check and compare
+        id: refresh
+        run: |
+          code=0
+          scripts/bdpm-update.sh "$RUNNER_TEMP/summary.md" || code=$?
+          case "$code" in
+            0) echo "changed=true" >> "$GITHUB_OUTPUT" ;;
+            3) echo "changed=false" >> "$GITHUB_OUTPUT" ;;
+            *) exit "$code" ;;
+          esac
+      - uses: subosito/flutter-action@65e5822761c45b7f5db6a348c78e39e77e3ff2dc # v2.24.0
+        if: steps.refresh.outputs.changed == 'true'
+        with:
+          flutter-version: 3.50.4
+          cache: true
+      - name: Test with the new database
+        if: steps.refresh.outputs.changed == 'true'
+        working-directory: app
+        run: |
+          flutter pub get --enforce-lockfile
+          flutter test
+      - uses: peter-evans/create-pull-request@197560e40247a4a511e4a792e6dbcfbcabd37b03 # v8.1.4
+        if: steps.refresh.outputs.changed == 'true'
+        with:
+          add-paths: app/assets/drugs.json
+          branch: chore/refresh-drug-database
+          delete-branch: true
+          commit-message: 'chore: refresh the public drug database'
+          title: 'chore: refresh the public drug database'
+          body-path: ${{ runner.temp }}/summary.md

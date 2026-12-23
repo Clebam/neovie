@@ -1,0 +1,44 @@
+name: Signaler un problème
+description: Quelque chose ne marche pas comme prévu
+title: "[Problème] "
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Cette page est publique.** N'écrivez aucune information de santé : ni nom de médicament que vous prenez, ni résultat, ni capture d'écran de vos données.
+        Pour une question sur votre traitement, contactez votre équipe médicale.
+  - type: textarea
+    id: steps
+    attributes:
+      label: Que faisiez-vous ?
+      placeholder: |
+        1. J'ouvre l'onglet Traitement
+        2. Je touche…
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Que s'est-il passé, et qu'attendiez-vous ?
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version de Néovie
+      description: Réglages > À propos, tout en bas
+    validations:
+      required: true
+  - type: input
+    id: phone
+    attributes:
+      label: Téléphone et version d'Android
+      placeholder: Pixel 8, Android 16
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Vie privée
+      options:
+        - label: Je n'ai mis aucune donnée de santé ni capture d'écran de mes données
+          required: true

@@ -1,0 +1,28 @@
+name: Proposer une idée
+description: Une amélioration ou une nouvelle fonction
+title: "[Idée] "
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Cette page est publique.** N'écrivez aucune information de santé.
+        Néovie ne calcule pas de dose, n'en conseille pas et n'interprète pas les résultats : ces idées ne pourront pas être retenues.
+  - type: textarea
+    id: need
+    attributes:
+      label: Quel est le besoin ?
+      description: La situation où cette idée vous aiderait
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: Votre idée
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Vie privée
+      options:
+        - label: Je n'ai mis aucune donnée de santé ni capture d'écran de mes données
+          required: true

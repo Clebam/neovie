@@ -1,0 +1,21 @@
+name: Known vulnerabilities
+
+on:
+  schedule:
+    - cron: '43 5 * * 1'
+  push:
+    branches: [main]
+    paths: [app/pubspec.lock]
+  workflow_dispatch:
+
+permissions:
+  actions: read
+  contents: read
+  security-events: write
+
+jobs:
+  scan:
+    uses: google/osv-scanner-action/.github/workflows/osv-scanner-reusable.yml@b063649de1d90608953d3544d68935524358a428 # v2.8.1
+    with:
+      scan-args: |-
+        --lockfile=./app/pubspec.lock

@@ -1,0 +1,2846 @@
+{
+  "@@locale": "fr",
+  "appTitle": "Néovie",
+  "@appTitle": {
+    "description": "Application name"
+  },
+  "slogan": "Tant de jours à vivre, chaque jour à suivre",
+  "@slogan": {
+    "description": "Tagline"
+  },
+  "medicalDisclaimer": "Cette application ne remplace pas l’avis de votre équipe médicale référente.",
+  "@medicalDisclaimer": {
+    "description": "Medical disclaimer"
+  },
+  "navToday": "Aujourd’hui",
+  "navIntakes": "Prises de médicaments",
+  "navDrugs": "Médicaments",
+  "navSettings": "Réglages",
+  "save": "Enregistrer",
+  "cancel": "Annuler",
+  "discardTitle": "Quitter sans enregistrer\u202f?",
+  "discardText": "Les valeurs validées ne seront pas enregistrées.",
+  "discardLeave": "Quitter",
+  "discardStay": "Rester",
+  "delete": "Supprimer",
+  "error": "Une erreur est survenue\u00a0: {details}",
+  "@error": {
+    "placeholders": {
+      "details": {
+        "type": "String"
+      }
+    }
+  },
+  "requiredField": "Champ obligatoire",
+  "previousDay": "Jour précédent",
+  "nextDay": "Jour suivant",
+  "backToToday": "Revenir à aujourd’hui",
+  "noIntakeThisDay": "Aucune prise de médicaments prévue ce jour.",
+  "noIntakeConfigured": "Aucune prise de médicaments prévue pour l’instant.\nAjoutez d’abord vos médicaments, puis leurs horaires.",
+  "noIntakePlanned": "Aucune prise de médicaments prévue pour l’instant.",
+  "stateTaken": "Validée",
+  "statePartial": "Partielle",
+  "stateNotTaken": "Non effectuée",
+  "statePostponed": "Reportée",
+  "takenButton": "Pris",
+  "allTaken": "Tout marquer comme pris",
+  "clearEntry": "Effacer la saisie",
+  "statusTaken": "Pris",
+  "statusNotTaken": "Non pris",
+  "intakesEmpty": "Aucune prise de médicaments.\nChacune regroupe les médicaments à prendre au même moment.",
+  "newIntake": "Nouvelle prise de médicaments",
+  "editIntake": "Modifier la prise de médicaments",
+  "intakeLabel": "Nom de la prise de médicaments",
+  "intakeLabelShort": "Nom",
+  "intakeLabelHint": "Ex.\u00a0: Matin, Midi, Soir",
+  "time": "Heure",
+  "everyDay": "Tous les jours",
+  "atLeastOneDay": "Choisissez au moins un jour",
+  "reminderLevel": "Niveau de rappel",
+  "globalLevel": "Par défaut ({level})",
+  "@globalLevel": {
+    "placeholders": {
+      "level": {
+        "type": "String"
+      }
+    }
+  },
+  "addIntakeDrug": "Ajouter un médicament",
+  "dose": "Dose",
+  "doseToday": "Dose aujourd’hui",
+  "doseFromPlan": "C’est la dose du palier en cours dans le plan supprimé. Vérifiez-la sur votre ordonnance.",
+  "noDrugForIntake": "Ajoutez d’abord un médicament dans l’onglet Médicaments.",
+  "deleteIntakeTitle": "Supprimer cette prise de médicaments\u202f?",
+  "deleteIntakeText": "L’historique déjà saisi est conservé.",
+  "drugsEmpty": "Aucun médicament.\nAjoutez ceux de votre ordonnance.",
+  "newDrug": "Nouveau médicament",
+  "editDrug": "Modifier le médicament",
+  "notes": "Notes",
+  "suggestionsWarning": "Liste indicative\u00a0: vérifiez toujours avec votre ordonnance.",
+  "drugInUse": "Utilisé dans\u00a0: {intakes}. Arrêtez-le pour le retirer de ces prises de médicaments.",
+  "@drugInUse": {
+    "placeholders": {
+      "intakes": {
+        "type": "String"
+      }
+    }
+  },
+  "levelSimple": "Notification simple",
+  "levelSimpleDetail": "Une notification à l’heure de la prise de médicaments.",
+  "levelRepeat": "Notification avec relance",
+  "levelRepeatDetail": "La notification revient tant que la prise de médicaments n’est pas validée.",
+  "levelAlarm": "Alarme insistante",
+  "levelAlarmDetail": "Sonnerie d’alarme en plein écran, 1\u00a0min au plus, reprise toutes les 5\u00a0min jusqu’à «\u00a0Pris\u00a0» ou «\u00a0Reporter\u00a0».",
+  "globalReminderLevel": "Niveau de rappel par défaut",
+  "globalReminderLevelDetail": "Chaque prise de médicaments peut avoir son propre niveau.",
+  "about": "À propos",
+  "notifTitle": "Prise de médicaments de {time}",
+  "@notifTitle": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "notifRepeatTitle": "Rappel\u00a0: prise de médicaments de {time}",
+  "@notifRepeatTitle": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "notifBody": "Ouvrez Néovie pour la valider.",
+  "notifPostpone": "Reporter 15\u00a0min",
+  "remindersChannel": "Rappels de prises de médicaments",
+  "alarmsChannel": "Alarmes de prises de médicaments",
+  "postponedChannel": "Rappels reportés",
+  "notifPostponedBody": "Rappel reporté à {time}.",
+  "@notifPostponedBody": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "toSettleBanner": "{count, plural, =1{Une prise de médicaments précédente n’a pas été validée.} other{{count} prises de médicaments précédentes n’ont pas été validées.}}",
+  "@toSettleBanner": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "missedDoseTitle": "Prise de médicaments oubliée",
+  "settleTitle": "Prise de médicaments à valider",
+  "savedConfirmation": "{intake}\u00a0: prise de médicaments à {time} enregistrée.",
+  "@savedConfirmation": {
+    "placeholders": {
+      "intake": {
+        "type": "String"
+      },
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "settle": "Régulariser",
+  "addedAfter": "Ajoutée après {time}",
+  "@addedAfter": {"placeholders": {"time": {"type": "String"}}},
+  "settleQuestion": "Cette prise de médicaments n’a pas été validée. Avez-vous finalement pris vos médicaments\u202f?",
+  "yes": "Oui",
+  "no": "Non",
+  "intakeTimeTitle": "À quelle heure avez-vous pris vos médicaments\u202f?",
+  "scheduledTime": "À l’heure prévue ({time})",
+  "@scheduledTime": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "nowTime": "Maintenant ({time})",
+  "@nowTime": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "otherTime": "Autre heure…",
+  "missedAlertTitle": "Prise de médicaments non effectuée",
+  "defaultTeam": "l’équipe médicale référente",
+  "teamMissing": "Ajoutez le numéro de votre équipe médicale référente dans Réglages pour l’appeler d’ici.",
+  "openSettings": "Réglages",
+  "close": "Fermer",
+  "teamName": "Nom du service",
+  "teamNameHint": "Ex.\u00a0: Néphrologie – greffe",
+  "teamPhone": "Téléphone",
+  "permissionsTitle": "Autorisations des rappels",
+  "permissionNotifications": "Notifications",
+  "permissionExactAlarms": "Alarmes à l’heure exacte",
+  "permissionFullScreen": "Alarme en plein écran",
+  "permissionFullScreenDetail": "Nécessaire pour le niveau «\u00a0Alarme insistante\u00a0».",
+  "alarmSound": "Sonnerie de l’alarme",
+  "alarmSoundDefault": "Son d’alarme par défaut du téléphone",
+  "alarmSoundPicked": "Sonnerie choisie",
+  "alarmSoundDetail": "Pour Néovie seulement, jouée au volume des alarmes du téléphone.",
+  "alarmSoundTest": "Tester",
+  "alarmSoundStop": "Arrêter",
+  "allow": "Autoriser",
+  "allowed": "Autorisé",
+  "remindersBlocked": "Notifications bloquées\u00a0: aucun rappel n’arrivera.",
+  "remindersInexact": "Les rappels peuvent arriver en retard. Autorisez les alarmes à l’heure exacte.",
+  "remindersNotPlanned": "Vos rappels de médicaments ne sont pas programmés",
+  "remindersNotPlannedDetail": "Surveillez vous-même l’heure de vos médicaments. Si ce message reste affiché, redémarrez votre téléphone.",
+  "otherRemindersNotPlanned": "Certains rappels ne sont pas programmés",
+  "otherRemindersNotPlannedDetail": "Vos rappels de médicaments ne sont pas concernés. Vérifiez vous-même vos rendez-vous et vos renouvellements.",
+  "planAgain": "Réessayer",
+  "unsavedChange": "Votre dernier changement n’a pas été enregistré. Recommencez. Si cela se reproduit, libérez de l’espace sur votre téléphone.",
+  "postponed15": "{intake}\u00a0: rappel reporté de 15\u00a0min.",
+  "@postponed15": {
+    "placeholders": {
+      "intake": {
+        "type": "String"
+      }
+    }
+  },
+  "confirmSettlementTitle": "Valider la régularisation",
+  "resultTaken": "Médicaments pris à {time}",
+  "@resultTaken": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "resultNotTaken": "Médicaments non pris",
+  "noteOptional": "Note (facultative)",
+  "noteHint": "Ex.\u00a0: oubli au travail, horaire décalé…",
+  "confirm": "Valider",
+  "unusualValueTitle": "Valeur inhabituelle",
+  "fixEntry": "Corriger",
+  "unusualValueLine": "{parameter}\u00a0: {value}\u00a0{unit}",
+  "@unusualValueLine": {
+    "placeholders": {
+      "parameter": {
+        "type": "String"
+      },
+      "value": {
+        "type": "String"
+      },
+      "unit": {
+        "type": "String"
+      }
+    }
+  },
+  "noteLabel": "Note\u00a0: {note}",
+  "@noteLabel": {
+    "placeholders": {
+      "note": {
+        "type": "String"
+      }
+    }
+  },
+  "intakeReference": "{label}, {day} {time}",
+  "@intakeReference": {
+    "placeholders": {
+      "label": {
+        "type": "String"
+      },
+      "day": {
+        "type": "String"
+      },
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "navTracking": "Suivi",
+  "trackingLabs": "Analyses",
+  "trackingVitals": "Constantes",
+  "noValue": "Aucune valeur",
+  "newLabPanel": "Nouveau bilan",
+  "labPanelHint": "Remplissez ce qui est sur le compte rendu du laboratoire.",
+  "atLeastOneValue": "Saisissez au moins une valeur",
+  "invalidNumber": "Nombre invalide",
+  "addMeasurement": "Ajouter",
+  "newMeasurement": "Nouvelle valeur",
+  "editMeasurement": "Modifier la valeur",
+  "measuredAt": "Date",
+  "value": "Valeur",
+  "systolic": "Systolique",
+  "diastolic": "Diastolique",
+  "deleteMeasurementTitle": "Supprimer cette valeur\u202f?",
+  "units": "Unités",
+  "unitsDetail": "Unité utilisée pour saisir et afficher chaque paramètre.",
+  "protocolDetail": "Recopiez les consignes remises par votre équipe médicale référente. Elles s’affichent quand une prise de médicaments n’a pas été effectuée.",
+  "protocolHint": "Ex.\u00a0: consignes de la notice remise à la sortie",
+  "protocolSaved": "Consignes enregistrées",
+  "paramCreatinine": "Créatinine",
+  "paramEgfr": "DFG",
+  "paramTacrolimus": "Tacrolimus (résiduel)",
+  "paramCiclosporin": "Ciclosporine (résiduelle)",
+  "paramUrea": "Urée",
+  "paramPotassium": "Potassium",
+  "paramHemoglobin": "Hémoglobine",
+  "paramGlucose": "Glycémie",
+  "paramProteinuria": "Protéinurie",
+  "paramBloodPressure": "Tension artérielle",
+  "paramWeight": "Poids",
+  "paramTemperature": "Température",
+  "paramUrineOutput": "Diurèse (24\u00a0h)",
+  "paramFluidIntake": "Boissons (24\u00a0h)",
+  "paramEverolimus": "Évérolimus (résiduel)",
+  "@paramEverolimus": {
+    "description": "Tracked parameter name."
+  },
+  "paramSodium": "Sodium",
+  "@paramSodium": {
+    "description": "Tracked parameter name."
+  },
+  "paramBicarbonate": "Bicarbonates",
+  "@paramBicarbonate": {
+    "description": "Tracked parameter name."
+  },
+  "paramCalcium": "Calcium",
+  "@paramCalcium": {
+    "description": "Tracked parameter name."
+  },
+  "paramPhosphorus": "Phosphore",
+  "@paramPhosphorus": {
+    "description": "Tracked parameter name."
+  },
+  "paramMagnesium": "Magnésium",
+  "@paramMagnesium": {
+    "description": "Tracked parameter name."
+  },
+  "paramUricAcid": "Acide urique",
+  "@paramUricAcid": {
+    "description": "Tracked parameter name."
+  },
+  "paramLeukocytes": "Leucocytes",
+  "@paramLeukocytes": {
+    "description": "Tracked parameter name."
+  },
+  "paramPlatelets": "Plaquettes",
+  "@paramPlatelets": {
+    "description": "Tracked parameter name."
+  },
+  "paramHba1c": "HbA1c",
+  "@paramHba1c": {
+    "description": "Tracked parameter name."
+  },
+  "paramCPeptide": "Peptide C",
+  "@paramCPeptide": {
+    "description": "Tracked parameter name."
+  },
+  "paramLipase": "Lipase",
+  "@paramLipase": {
+    "description": "Tracked parameter name."
+  },
+  "paramAmylase": "Amylase",
+  "@paramAmylase": {
+    "description": "Tracked parameter name."
+  },
+  "paramAlt": "ALAT (TGP)",
+  "@paramAlt": {
+    "description": "Tracked parameter name."
+  },
+  "paramAst": "ASAT (TGO)",
+  "@paramAst": {
+    "description": "Tracked parameter name."
+  },
+  "paramGgt": "Gamma-GT",
+  "@paramGgt": {
+    "description": "Tracked parameter name."
+  },
+  "paramAlp": "Phosphatases alcalines",
+  "@paramAlp": {
+    "description": "Tracked parameter name."
+  },
+  "paramBilirubin": "Bilirubine totale",
+  "@paramBilirubin": {
+    "description": "Tracked parameter name."
+  },
+  "paramProthrombin": "Taux de prothrombine (TP)",
+  "@paramProthrombin": {
+    "description": "Tracked parameter name."
+  },
+  "paramAlbumin": "Albumine",
+  "@paramAlbumin": {
+    "description": "Tracked parameter name."
+  },
+  "paramCrp": "CRP",
+  "@paramCrp": {
+    "description": "Tracked parameter name."
+  },
+  "paramNtProBnp": "NT-proBNP",
+  "@paramNtProBnp": {
+    "description": "Tracked parameter name."
+  },
+  "paramCholesterol": "Cholestérol total",
+  "@paramCholesterol": {
+    "description": "Tracked parameter name."
+  },
+  "paramLdl": "LDL-cholestérol",
+  "@paramLdl": {
+    "description": "Tracked parameter name."
+  },
+  "paramHdl": "HDL-cholestérol",
+  "@paramHdl": {
+    "description": "Tracked parameter name."
+  },
+  "paramTriglycerides": "Triglycérides",
+  "@paramTriglycerides": {
+    "description": "Tracked parameter name."
+  },
+  "paramVitaminD": "Vitamine D",
+  "@paramVitaminD": {
+    "description": "Tracked parameter name."
+  },
+  "paramFerritin": "Ferritine",
+  "@paramFerritin": {
+    "description": "Tracked parameter name."
+  },
+  "paramPth": "Parathormone (PTH)",
+  "@paramPth": {
+    "description": "Tracked parameter name."
+  },
+  "paramCmvLoad": "Charge virale CMV",
+  "@paramCmvLoad": {
+    "description": "Tracked parameter name."
+  },
+  "paramBkLoad": "Charge virale BK",
+  "@paramBkLoad": {
+    "description": "Tracked parameter name."
+  },
+  "paramHeartRate": "Fréquence cardiaque",
+  "@paramHeartRate": {
+    "description": "Tracked parameter name."
+  },
+  "paramSpo2": "Saturation en oxygène (SpO2)",
+  "@paramSpo2": {
+    "description": "Tracked parameter name."
+  },
+  "paramFev1": "VEMS (spiromètre)",
+  "@paramFev1": {
+    "description": "Tracked parameter name."
+  },
+  "paramFvc": "CVF (spiromètre)",
+  "@paramFvc": {
+    "description": "Tracked parameter name."
+  },
+  "organKidney": "Rein",
+  "@organKidney": {
+    "description": "Transplanted organ."
+  },
+  "organLiver": "Foie",
+  "@organLiver": {
+    "description": "Transplanted organ."
+  },
+  "organHeart": "Cœur",
+  "@organHeart": {
+    "description": "Transplanted organ."
+  },
+  "organLung": "Poumon",
+  "@organLung": {
+    "description": "Transplanted organ."
+  },
+  "organPancreas": "Pancréas",
+  "organOther": "Autre greffe",
+  "organOtherHint": "Autre greffe\u00a0: pas de mesures proposées d’office, vous choisissez les vôtres.",
+  "@organPancreas": {
+    "description": "Transplanted organ."
+  },
+  "organsTitle": "Organe greffé",
+  "@organsTitle": {
+    "description": "Tracking settings: transplanted organ(s)."
+  },
+  "organsDetail": "Néovie propose les mesures à suivre selon l’organe.",
+  "@organsDetail": {
+    "description": "Under the organ chips."
+  },
+  "organQuestion": "Quel organe vous a été greffé\u202f?",
+  "@organQuestion": {
+    "description": "Onboarding question and day banner title."
+  },
+  "organQuestionDetail": "Néovie vous propose les mesures à suivre selon l’organe. Vous pourrez le changer dans Réglages > Suivi.",
+  "@organQuestionDetail": {
+    "description": "Under the organ question."
+  },
+  "organBannerDetail": "Pour vous proposer les bonnes mesures à suivre.",
+  "@organBannerDetail": {
+    "description": "Day banner asking the organ."
+  },
+  "organChoose": "Choisir",
+  "@organChoose": {
+    "description": "Day banner action: choose the organ."
+  },
+  "trackedCritical": "Toujours suivis",
+  "@trackedCritical": {
+    "description": "Section of the critical parameters of the organ."
+  },
+  "trackedCriticalDetail": "Essentiels pour l’organe greffé.",
+  "@trackedCriticalDetail": {
+    "description": "Under the critical section title."
+  },
+  "trackedUsual": "Souvent suivis",
+  "@trackedUsual": {
+    "description": "Section of the usual parameters of the organ, off by default."
+  },
+  "trackedUsualDetail": "Activez ceux que votre équipe surveille.",
+  "@trackedUsualDetail": {
+    "description": "Under the usual section title."
+  },
+  "trackedOthers": "Autres paramètres",
+  "@trackedOthers": {
+    "description": "Section of the parameters added by search or free entry."
+  },
+  "searchParameter": "Rechercher une analyse ou une constante",
+  "@searchParameter": {
+    "description": "Search field of the add sheet."
+  },
+  "createFreeEntry": "Créer «\u00a0{name}\u00a0»",
+  "@createFreeEntry": {
+    "description": "Add sheet: create a free entry with the searched name.",
+    "placeholders": {
+      "name": {"type": "String"}
+    }
+  },
+  "trackingHint": "La liste se modifie dans Réglages > Suivi.",
+  "@trackingHint": {
+    "description": "Under the add grid of the Suivi tab."
+  },
+  "trackedParametersCount": "{count, plural, =1{1 paramètre} other{{count} paramètres}}",
+  "@trackedParametersCount": {"placeholders": {"count": {"type": "int"}}},
+  "trackedParameters": "Paramètres suivis",
+  "editTrackedList": "Modifier la liste",
+  "removeKeepsValues": "Retirer une ligne ne supprime pas ses valeurs.",
+  "addLine": "Ajouter une ligne",
+  "removeLine": "Retirer de la liste",
+  "noTrackedParameter": "Aucun paramètre suivi. Ajoutez des lignes ou choisissez un modèle dans Réglages.",
+  "noTrackedLab": "Aucune analyse suivie\u00a0: ajoutez une ligne.",
+  "newFreeEntry": "Créer une entrée",
+  "freeEntryName": "Nom",
+  "freeEntryUnit": "Unité (facultative)",
+  "kindLab": "Analyse",
+  "kindVital": "Constante",
+  "twoValues": "Deux valeurs (ex. 120/80)",
+  "value1": "Valeur 1",
+  "value2": "Valeur 2",
+  "myEntries": "Mes entrées",
+  "chartPeriod3Months": "3 mois",
+  "chartPeriodYear": "1 an",
+  "chartPeriodAll": "Tout",
+  "chartSummary": "Courbe de {count} mesures. Première : {first}. Dernière : {last}.",
+  "@chartSummary": {"placeholders": {"count": {"type": "int"}, "first": {"type": "String"}, "last": {"type": "String"}}},
+  "chartNeedsTwo": "Il faut au moins deux valeurs sur la période pour tracer la courbe.",
+  "earlyIntakeTitle": "Prise de médicaments en avance",
+  "earlyIntakeMessage": "Cette prise de médicaments est prévue à {time}, dans {delay}.",
+  "@earlyIntakeMessage": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      },
+      "delay": {
+        "type": "String"
+      }
+    }
+  },
+  "earlyIntakeConfirm": "Valider quand même",
+  "appointments": "Rendez-vous",
+  "noAppointment": "Aucun rendez-vous à venir.",
+  "newAppointment": "Nouveau rendez-vous",
+  "appointmentManual": "Saisir",
+  "pickFromContacts": "Choisir dans mes contacts",
+  "contactEmail": "E-mail (facultatif)",
+  "emailInvalid": "Une adresse e-mail contient un «\u00a0@\u00a0», par exemple nom@exemple.fr.",
+  "sendEmail": "Envoyer un e-mail",
+  "emergencyContactEmail": "E-mail de la personne à prévenir",
+  "allTitle": "Titre pour tous",
+  "allPlace": "Lieu pour tous",
+  "allNote": "Note pour tous",
+  "forAllHelp": "Plusieurs rendez-vous lus. Un champ rempli ici s’applique à tous et remplace celui de chaque rendez-vous.",
+  "editAppointment": "Modifier le rendez-vous",
+  "appointmentKind": "Type",
+  "kindFollowUp": "Suivi greffe",
+  "kindBloodTest": "Prise de sang",
+  "kindExam": "Examen",
+  "appointmentTitle": "Titre (facultatif)",
+  "appointmentTitleHint": "Ex.\u00a0: échographie du greffon",
+  "appointmentAt": "Date et heure",
+  "appointmentPlace": "Lieu (facultatif)",
+  "appointmentNotes": "Notes (facultatives)",
+  "appointmentReminders": "Rappels",
+  "noReminder": "Aucun rappel",
+  "addReminder": "Ajouter un rappel",
+  "reminderBefore": "{delay} avant",
+  "@reminderBefore": {
+    "placeholders": {
+      "delay": {
+        "type": "String"
+      }
+    }
+  },
+  "reminderAmount": "Combien de temps avant\u202f?",
+  "unitMinutes": "minutes",
+  "unitHours": "heures",
+  "unitDays": "jours",
+  "duplicate": "Dupliquer",
+  "deleteAppointmentTitle": "Supprimer ce rendez-vous\u202f?",
+  "pastAppointments": "Passés",
+  "nextAppointment": "Prochain rendez-vous",
+  "resultsBanner": "{count, plural, =1{Résultats à saisir\u00a0:} other{Résultats à saisir ({count})\u00a0:}}",
+  "@resultsBanner": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "enterResults": "Saisir",
+  "dismissResults": "Ignorer",
+  "appointmentsChannel": "Rendez-vous",
+  "appointmentNotifTitle": "Rendez-vous {when}",
+  "@appointmentNotifTitle": {
+    "placeholders": {
+      "when": {
+        "type": "String"
+      }
+    }
+  },
+  "appointmentNotifBody": "Ouvrez Néovie pour les détails.",
+  "appointmentChainBody": "{count, plural, =1{Puis un autre rendez-vous au même endroit ({times}).} other{Puis {count} autres rendez-vous au même endroit ({times}).}} Ouvrez Néovie pour les détails.",
+  "@appointmentChainBody": {"placeholders": {"count": {"type": "int"}, "times": {"type": "String"}}},
+  "resultsNotifTitle": "Rendez-vous du {date}",
+  "@resultsNotifTitle": {"placeholders": {"date": {"type": "String"}}},
+  "resultsNotifBody": "Pensez à saisir les résultats quand vous les avez. Ouvrez Néovie pour les détails.",
+  "beforeIntake": "Avant la prise de médicaments",
+  "beforeIntakeDetail": "Rappel sur la première prise de médicaments du jour. Suivez la consigne de votre équipe médicale référente.",
+  "scheduleConflictTitle": "Horaire incompatible",
+  "scheduleConflictMessage": "La prise de médicaments «\u00a0{intake}\u00a0» est prévue à {intakeTime}, avant la prise de sang de {testTime}. Demandez à votre équipe médicale référente comment faire.",
+  "@scheduleConflictMessage": {
+    "placeholders": {
+      "intake": {
+        "type": "String"
+      },
+      "intakeTime": {
+        "type": "String"
+      },
+      "testTime": {
+        "type": "String"
+      }
+    }
+  },
+  "changeTime": "Modifier l’heure",
+  "saveAnyway": "Enregistrer quand même",
+  "bloodTestBeforeCard": "Prise de sang à {time}, à faire avant cette prise de médicaments",
+  "@bloodTestBeforeCard": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "bloodTestPendingTitle": "Prise de sang avant le traitement",
+  "bloodTestPendingMessage": "Votre prise de sang est prévue à {time}, avant cette prise de médicaments. Validez vos médicaments une fois la prise de sang faite.",
+  "@bloodTestPendingMessage": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "backupTitle": "Sauvegarde",
+  "backupDetail": "Vos données restent sur votre téléphone. Exportez régulièrement une sauvegarde chiffrée et gardez-la ailleurs (Drive, mail, ordinateur).",
+  "backupExport": "Enregistrer une sauvegarde dans le téléphone",
+  "backupExportDetail": "Dans Téléchargements ou un dossier de votre choix",
+  "@backupExportDetail": {
+    "description": "Backup saved through the Android file dialog."
+  },
+  "backupShare": "Partager une sauvegarde",
+  "@backupShare": {
+    "description": "Backup sent through the share sheet."
+  },
+  "backupShareDetail": "Drive, mail, ordinateur…",
+  "@backupShareDetail": {
+    "description": "Where a shared backup can go."
+  },
+  "backupRestore": "Restaurer une sauvegarde",
+  "backupRestoreDetail": "Remplace toutes les données de l’application",
+  "backupPasswordTitle": "Mot de passe de la sauvegarde",
+  "backupPasswordExportDetail": "Au moins 32 caractères\u00a0: gardez-le dans un gestionnaire de mots de passe (Bitwarden…). Il n’est enregistré nulle part dans Néovie. Sans lui, la sauvegarde ne peut pas être lue.",
+  "backupPassword": "Mot de passe",
+  "backupPasswordConfirm": "Confirmer le mot de passe",
+  "backupPasswordTooShort": "Au moins {count} caractères",
+  "@backupPasswordTooShort": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "backupPasswordMismatch": "Les deux mots de passe sont différents",
+  "backupShareSubject": "Sauvegarde Néovie",
+  "backupRestoreConfirmTitle": "Remplacer toutes les données\u202f?",
+  "backupRestoreConfirmMessage": "Médicaments, horaires, historique, mesures, rendez-vous et réglages actuels seront remplacés par ceux de la sauvegarde.",
+  "replace": "Remplacer",
+  "backupRestored": "Sauvegarde restaurée",
+  "backupSaved": "Sauvegarde enregistrée",
+  "@backupSaved": {
+    "description": "Snackbar after saving a backup file."
+  },
+  "backupWrongPassword": "Mot de passe incorrect, ou ce fichier n’est pas une sauvegarde Néovie",
+  "backupNewerVersion": "Cette sauvegarde vient d’une version plus récente de Néovie. Mettez l’application à jour.",
+  "backupFailed": "Échec\u00a0: {error}",
+  "@backupFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "startupErrorTitle": "Vos données ne peuvent pas être lues",
+  "startupErrorMessage": "Néovie ne peut pas lire les données enregistrées sur votre téléphone. Cela peut arriver après la restauration du téléphone ou l’effacement des données de l’application.",
+  "startupErrorChoice": "Si vous avez une sauvegarde (fichier .neovie), restaurez-la. Sinon, vous pouvez repartir de zéro.",
+  "startupRestoreConfirmTitle": "Remplacer les données de ce téléphone\u202f?",
+  "startupRestoreConfirmMessage": "Les données illisibles de ce téléphone seront effacées et remplacées par celles de la sauvegarde.",
+  "startupReset": "Repartir de zéro",
+  "startupResetTitle": "Effacer toutes les données\u202f?",
+  "startupResetMessage": "Toutes les données de Néovie sur votre téléphone seront effacées\u00a0: médicaments, horaires, historique, suivi, rendez-vous et réglages. Vous ne pourrez pas les récupérer sans sauvegarde.",
+  "startupResetCheck": "Je comprends que toutes mes données seront effacées",
+  "startupResetConfirm": "Tout effacer",
+  "renewalsChannel": "Renouvellements",
+  "renewalTitle": "Rappel de stock",
+  "renewalBody": "Fin du stock estimée\u00a0: {date}. Pensez à l’ordonnance et à la pharmacie.",
+  "@renewalBody": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "renewedCheckTitle": "Avez-vous renouvelé vos médicaments\u202f?",
+  "renewedCheckBody": "Fin du stock estimée\u00a0: {date}. Une fois les boîtes récupérées, notez-les dans la fiche du médicament («\u00a0J’ai récupéré des boîtes\u00a0»).",
+  "@renewedCheckBody": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "boxSize": "Unités par boîte",
+  "boxOpenedOn": "Boîte ouverte le",
+  "boxOpenedOnUnset": "Date non renseignée",
+  "boxNotComputable": "Stock non calculable\u00a0: la prise de médicaments avec «\u00a0{dose}\u00a0» n’a pas de détail par boîte. Complétez-le dans Traitement › Planning.",
+  "@boxNotComputable": {
+    "placeholders": {
+      "dose": {
+        "type": "String"
+      }
+    }
+  },
+  "boxIncomplete": "Indiquez le nombre d’unités et la date d’ouverture pour recevoir un rappel avant la fin de la boîte.",
+  "entryCheckTitle": "Vérifiez votre saisie",
+  "entryCheckTyped": "{drug}\u00a0: {typed}",
+  "@entryCheckTyped": {
+    "placeholders": {
+      "drug": {
+        "type": "String"
+      },
+      "typed": {
+        "type": "String"
+      }
+    }
+  },
+  "entryCheckBox": "boîte de {strength}",
+  "@entryCheckBox": {
+    "placeholders": {
+      "strength": {
+        "type": "String"
+      }
+    }
+  },
+  "entryCheckHint": "Vérifiez le nombre et l’unité.",
+  "entryCheckBoxes": "Boîtes connues\u00a0: {strengths}",
+  "@entryCheckBoxes": {
+    "placeholders": {
+      "strengths": {
+        "type": "String"
+      }
+    }
+  },
+  "renewalDelay": "Rappel de renouvellement",
+  "renewalDelayDetail": "Prévenir avant la fin estimée du stock (plus tôt si la pharmacie doit commander), puis 2\u00a0jours avant\u00a0: «\u00a0avez-vous renouvelé\u202f?\u00a0»",
+  "daysBefore": "{count}\u00a0jours avant",
+  "@daysBefore": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "boxUnits": "unité(s)",
+  "formUnit": "{form, select, tablet{comprimé} gelcap{gélule} capsule{capsule} sachet{sachet} other{unité}}",
+  "@formUnit": {
+    "placeholders": {
+      "form": {
+        "type": "String"
+      }
+    }
+  },
+  "formUnits": "{form, select, tablet{comprimés} gelcap{gélules} capsule{capsules} sachet{sachets} other{unités}}",
+  "@formUnits": {
+    "placeholders": {
+      "form": {
+        "type": "String"
+      }
+    }
+  },
+  "formUnitMaybePlural": "{form, select, tablet{comprimé(s)} gelcap{gélule(s)} capsule{capsule(s)} sachet{sachet(s)} other{unité(s)}}",
+  "@formUnitMaybePlural": {
+    "placeholders": {
+      "form": {
+        "type": "String"
+      }
+    }
+  },
+  "boxContent": "{units} de {strength}",
+  "@boxContent": {
+    "placeholders": {
+      "units": {
+        "type": "String"
+      },
+      "strength": {
+        "type": "String"
+      }
+    }
+  },
+  "unitsOfStrength": "{units} de {strength}",
+  "@unitsOfStrength": {
+    "placeholders": {
+      "units": {"type": "String"},
+      "strength": {"type": "String"}
+    }
+  },
+  "andAHalf": "et demi",
+  "freeTextUnit": "Autre (texte libre)",
+  "entrySaved": "{intake}\u00a0: saisie enregistrée.",
+  "@entrySaved": {
+    "placeholders": {
+      "intake": {
+        "type": "String"
+      }
+    }
+  },
+  "drugDataSource": "Suggestions de médicaments\u00a0: {source}, mise à jour du {date}. Données réutilisées sans caution de ces organismes.",
+  "@drugDataSource": {
+    "placeholders": {
+      "source": {
+        "type": "String"
+      },
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "drugInUseTitle": "Médicament utilisé",
+  "deleteDrugTitle": "Supprimer {drug}\u202f?",
+  "@deleteDrugTitle": {
+    "placeholders": {
+      "drug": {
+        "type": "String"
+      }
+    }
+  },
+  "deleteDrugText": "S’il a déjà été pris, il reste dans l’historique des jours passés.",
+  "drugDeleted": "Médicament supprimé",
+  "drugArchived": "Médicament retiré des listes. L’historique est conservé.",
+  "deleteFreeEntryTitle": "Supprimer la saisie «\u00a0{name}\u00a0»\u202f?",
+  "@deleteFreeEntryTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "deleteFreeEntryText": "Elle n’a aucune valeur enregistrée.",
+  "freeEntryHasValues": "«\u00a0{name}\u00a0» a des valeurs enregistrées\u00a0: retirez-la seulement de la liste.",
+  "@freeEntryHasValues": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "removeBox": "Retirer cette boîte",
+  "boxInUse": "Une prise de médicaments utilise cette boîte. Modifiez-la d’abord dans Traitement › Planning.",
+  "breakdownMissingTitle": "Détail non rempli",
+  "breakdownMissing": "Indiquez combien d’unités de chaque boîte vous prenez pour {drug}. Sans cela, la fin de la boîte ne peut pas être calculée.",
+  "@breakdownMissing": {
+    "placeholders": {
+      "drug": {
+        "type": "String"
+      }
+    }
+  },
+  "checkBeforeSaving": "{count} points à vérifier",
+  "@checkBeforeSaving": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "boxEndedTitle": "Stock de médicaments terminé\u202f?",
+  "boxEndedBody": "Le stock devait se terminer le {date}. Notez les boîtes récupérées dans la fiche du médicament («\u00a0J’ai récupéré des boîtes\u00a0»).",
+  "@boxEndedBody": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "receiveBoxesTile": "J’ai récupéré des boîtes",
+  "receiveBoxesHint": "elles vont en réserve",
+  "openBoxTile": "J’ouvre une boîte",
+  "openBoxHint": "la suivante prend le relais",
+  "myStockUntil": "Mon stock · jusqu’au {date}",
+  "@myStockUntil": {"placeholders": {"date": {"type": "String"}}},
+  "myStock": "Mon stock",
+  "noBoxInStock": "aucune boîte",
+  "otherFormat": "Autre",
+  "strengthLabel": "Dosage",
+  "howManyBoxes": "Combien de boîtes ?",
+  "yourStockOf": "Votre stock de {strength}",
+  "@yourStockOf": {"placeholders": {"strength": {"type": "String"}}},
+  "newInReserve": "nouvelles, en réserve après les autres",
+  "stockUntilLead": "Stock jusqu’au ",
+  "addToStock": "Ajouter au stock",
+  "boxesAddedSnack": "{count, plural, =1{1 boîte ajoutée à la réserve} other{{count} boîtes ajoutées à la réserve}}",
+  "@boxesAddedSnack": {"placeholders": {"count": {"type": "int"}}},
+  "currentBoxOpened": "La boîte en cours (ouverte le {date})…",
+  "@currentBoxOpened": {"placeholders": {"date": {"type": "String"}}},
+  "currentEnded": "est terminée",
+  "currentSetAside": "est mise de côté",
+  "currentSetAsideHint": "elle reste dans le stock, à finir plus tard",
+  "openExplainEnded": "La boîte en cours sort du stock, une boîte de la réserve est ouverte le {date}.",
+  "@openExplainEnded": {"placeholders": {"date": {"type": "String"}}},
+  "openExplainAside": "Une boîte de la réserve est ouverte le {date}.",
+  "@openExplainAside": {"placeholders": {"date": {"type": "String"}}},
+  "openedOnLabel": "Ouverte le {date}",
+  "@openedOnLabel": {"placeholders": {"date": {"type": "String"}}},
+  "openAction": "Ouvrir",
+  "boxOpenedSnack": "Boîte ouverte le {date}",
+  "@boxOpenedSnack": {"placeholders": {"date": {"type": "String"}}},
+  "noReserveToOpen": "Aucune boîte en réserve pour ce dosage. Notez d’abord les boîtes récupérées (« J’ai récupéré des boîtes »).",
+  "removeBoxesTitle": "Retirer une boîte du stock",
+  "removeBoxesHint": "Boîte perdue, périmée, donnée…",
+  "boxesRemovedLabel": "Boîtes retirées",
+  "removeAction": "Retirer",
+  "boxesRemovedSnack": "{count, plural, =1{1 boîte retirée du stock} other{{count} boîtes retirées du stock}}",
+  "@boxesRemovedSnack": {"placeholders": {"count": {"type": "int"}}},
+  "usedByIntakes": "{count, plural, =0{utilisé par aucune prise de médicaments} =1{utilisé par 1 prise de médicaments} other{utilisé par {count} prises de médicaments}}",
+  "@usedByIntakes": {"placeholders": {"count": {"type": "int"}}},
+  "editFormat": "Modifier le format",
+  "deleteFormat": "Supprimer ce format",
+  "deleteFormatTitle": "Supprimer le format {strength} ?",
+  "@deleteFormatTitle": {"placeholders": {"strength": {"type": "String"}}},
+  "deleteFormatEmpty": "Il n’a aucune boîte en stock et aucune prise de médicaments ne l’utilise.",
+  "deleteFormatWithStock": "Ses boîtes sortent du stock. Aucune prise de médicaments ne l’utilise.",
+  "formatDeletedSnack": "Format {strength} supprimé",
+  "@formatDeletedSnack": {"placeholders": {"strength": {"type": "String"}}},
+  "switchTitle": "Passer au {strength}",
+  "@switchTitle": {"placeholders": {"strength": {"type": "String"}}},
+  "switchUsedBy": "Les prises de médicaments de {times} utilisent le {strength}.",
+  "@switchUsedBy": {"placeholders": {"times": {"type": "String"}, "strength": {"type": "String"}}},
+  "switchBecomes": "Avec le {strength}, chaque prise de médicaments devient :",
+  "@switchBecomes": {"placeholders": {"strength": {"type": "String"}}},
+  "switchNoBreakdownTitle": "Pas de répartition possible",
+  "switchNoBreakdownText": "La dose « {dose} » ne dit pas combien de {strength} prendre.",
+  "@switchNoBreakdownText": {"placeholders": {"dose": {"type": "String"}, "strength": {"type": "String"}}},
+  "switchPickDose": "Indiquez la dose avec le {strength} :",
+  "@switchPickDose": {"placeholders": {"strength": {"type": "String"}}},
+  "checkPrescription": "À vérifier sur votre ordonnance.",
+  "switchStockLeft": "Il reste des boîtes de {strength} :",
+  "@switchStockLeft": {"placeholders": {"strength": {"type": "String"}}},
+  "finishFirst": "La finir d’abord",
+  "finishFirstHint": "passage au {strength} le {date}",
+  "@finishFirstHint": {"placeholders": {"strength": {"type": "String"}, "date": {"type": "String"}}},
+  "switchToday": "Passer au {strength} aujourd’hui",
+  "@switchToday": {"placeholders": {"strength": {"type": "String"}}},
+  "switchTodayHint": "les boîtes de {strength} sortent du stock",
+  "@switchTodayHint": {"placeholders": {"strength": {"type": "String"}}},
+  "stockOfLabel": "Stock {strength}",
+  "@stockOfLabel": {"placeholders": {"strength": {"type": "String"}}},
+  "switchedToday": "Passé au {strength}",
+  "@switchedToday": {"placeholders": {"strength": {"type": "String"}}},
+  "switchedFrom": "À partir du {date} : {detail}",
+  "@switchedFrom": {"placeholders": {"date": {"type": "String"}, "detail": {"type": "String"}}},
+  "pendingSwitch": "{strength} jusqu’au {date}, puis {detail} à chaque prise de médicaments",
+  "@pendingSwitch": {"placeholders": {"strength": {"type": "String"}, "date": {"type": "String"}, "detail": {"type": "String"}}},
+  "addOtherStrength": "Autre dosage",
+  "pharmacyVisitSection": "Passage en pharmacie",
+  "lastVisitTitle": "Dernier passage",
+  "lastVisitDetail": "Noté automatiquement quand vous validez vos boîtes, modifiable.",
+  "lastVisitUnknown": "Non renseigné",
+  "lastVisitMissing": "Dernier passage\u00a0: non renseigné",
+  "minVisitDelayTitle": "Délai minimum entre deux passages",
+  "minVisitDelayDetail": "Avant ce délai, la pharmacie peut refuser de renouveler. Réglez-le selon votre pharmacie (21 jours par défaut).",
+  "daysCount": "{count} jours",
+  "@daysCount": {"placeholders": {"count": {"type": "int"}}},
+  "lastVisitAsk": "Quand êtes-vous allé(e) à la pharmacie pour la dernière fois ?",
+  "lastVisitAskDetail": "Néovie en tient compte pour vous proposer le bon jour pour le prochain passage.",
+  "lastVisitThisWeek": "Cette semaine",
+  "lastVisit2to3Weeks": "Il y a 2-3 semaines",
+  "lastVisitOverMonth": "Il y a plus d’un mois",
+  "lastVisitPickDate": "Choisir la date",
+  "lastVisitDontKnow": "Je ne sais pas",
+  "nextVisitTitle": "Prochain passage",
+  "pharmacyCalendarTitle": "Pharmacie",
+  "visitDone": "J’ai récupéré ces boîtes",
+  "nothingToPickUp": "Rien à récupérer pour l’instant.",
+  "onOrderSection": "En commande à la pharmacie",
+  "onOrderSwitch": "En commande à la pharmacie",
+  "ordersKeepVisit": "Le prochain passage reste compté à partir du {date}.",
+  "@ordersKeepVisit": {"placeholders": {"date": {"type": "String"}}},
+  "boxesAddedLine": "{label} : {count, plural, =1{1 boîte ajoutée au stock} other{{count} boîtes ajoutées au stock}}",
+  "@boxesAddedLine": {"placeholders": {"label": {"type": "String"}, "count": {"type": "int"}}},
+  "advisedUntil": "Conseillé jusqu’au {date}",
+  "@advisedUntil": {"placeholders": {"date": {"type": "String"}}},
+  "advisedBetween": "Conseillé du {from} au {until}",
+  "@advisedBetween": {"placeholders": {"from": {"type": "String"}, "until": {"type": "String"}}},
+  "thinkOfPrescription": "Pensez à l’ordonnance",
+  "lastVisitAndPrescription": "Dernier passage le {date} · pensez à l’ordonnance",
+  "@lastVisitAndPrescription": {"placeholders": {"date": {"type": "String"}}},
+  "stockLead": "stock ",
+  "boxCountLabel": "{count, plural, =1{1 boîte} other{{count} boîtes}}",
+  "@boxCountLabel": {"placeholders": {"count": {"type": "int"}}},
+  "visitValidated": "Passage du {date} validé",
+  "@visitValidated": {"placeholders": {"date": {"type": "String"}}},
+  "visitValidatedHint": "Appuyez pour corriger la date",
+  "otherDate": "Autre date",
+  "currentStockUntil": "stock actuel jusqu’au {date}",
+  "@currentStockUntil": {"placeholders": {"date": {"type": "String"}}},
+  "orderPickedUp": "Commande récupérée",
+  "orderAddedSnack": "Commande ajoutée au stock",
+  "previousMonth": "Mois précédent",
+  "nextMonth": "Mois suivant",
+  "markTooEarly": "trop tôt (moins de {count} jours)",
+  "@markTooEarly": {"placeholders": {"count": {"type": "int"}}},
+  "markTooEarlyShort": "trop tôt",
+  "markAdvised": "conseillé",
+  "markLastStockDay": "dernier jour de stock",
+  "markMissing": "il manquerait au moins un médicament",
+  "markNothing": "rien de prévu",
+  "explainTooEarly": "Moins de {count} jours depuis le passage du {date} : la pharmacie peut refuser de renouveler.",
+  "@explainTooEarly": {"placeholders": {"count": {"type": "int"}, "date": {"type": "String"}}},
+  "explainAdvised": "À récupérer : {names}.",
+  "@explainAdvised": {"placeholders": {"names": {"type": "String"}}},
+  "explainLastStockDay": "{names} finit ce jour-là. À partir du {date}, il manquerait au moins un médicament.",
+  "@explainLastStockDay": {"placeholders": {"names": {"type": "String"}, "date": {"type": "String"}}},
+  "explainStockEnd": "{names} finit ce jour-là.",
+  "@explainStockEnd": {"placeholders": {"names": {"type": "String"}}},
+  "explainMissing": "Le stock d’au moins un médicament s’arrête le {date}.",
+  "@explainMissing": {"placeholders": {"date": {"type": "String"}}},
+  "prepareVisit": "Préparer mon passage",
+  "pharmacyCalendarLinkDetail": "Les jours conseillés pour votre prochain passage",
+  "pharmacyBeforeCard": "Pharmacie avant le {date}",
+  "@pharmacyBeforeCard": {"placeholders": {"date": {"type": "String"}}},
+  "pharmacyPossibleCard": "Pharmacie possible dès le {date}",
+  "@pharmacyPossibleCard": {"placeholders": {"date": {"type": "String"}}},
+  "visitConflictShort": "Délai entre deux passages pas atteint avant la fin du stock : voyez avec votre pharmacie",
+  "visitConflictBanner": "Le délai de {count} jours depuis votre dernier passage ({lastVisit}) finit le {earliest}, après la fin de votre stock ({end}). Voyez avec votre pharmacie.",
+  "@visitConflictBanner": {"placeholders": {"count": {"type": "int"}, "lastVisit": {"type": "String"}, "earliest": {"type": "String"}, "end": {"type": "String"}}},
+  "seePharmacyCalendar": "Voir le calendrier",
+  "pharmacyCalendarAction": "Calendrier de la pharmacie",
+  "recordVisitSwitch": "Noter ce passage en pharmacie",
+  "recordVisitHint": "Dernier passage\u00a0: aujourd’hui. Le délai de {count} jours repart de cette date.",
+  "@recordVisitHint": {"placeholders": {"count": {"type": "int"}}},
+  "codeWillLink": "Code {code} : il sera associé à ce produit.",
+  "@codeWillLink": {"placeholders": {"code": {"type": "String"}}},
+  "orderToPickUp": "Commande à récupérer : {name}",
+  "@orderToPickUp": {"placeholders": {"name": {"type": "String"}}},
+  "linkCodeAction": "Associer à un produit",
+  "linkCodeTitle": "Associer ce code à",
+  "linkCodeDetail": "Code {code}. Gardé sur ce téléphone, pour reconnaître ce produit la prochaine fois.",
+  "@linkCodeDetail": {"placeholders": {"code": {"type": "String"}}},
+  "linkCodeNewProduct": "+ Saisir un nouveau produit",
+  "linkedCodesTitle": "Codes-barres associés",
+  "linkedCodeLine": "Code {code}",
+  "@linkedCodeLine": {"placeholders": {"code": {"type": "String"}}},
+  "deleteLinkedCode": "Supprimer l’association",
+  "linkedOtherProduct": "Ce code est associé à un autre produit de votre liste.",
+  "openedBoxCount": "1 boîte entamée",
+  "fullBoxCount": "{count, plural, =1{1 boîte pleine} other{{count} boîtes pleines}}",
+  "@fullBoxCount": {"placeholders": {"count": {"type": "int"}}},
+  "andWord": " et ",
+  "stockUntilShort": "jusqu’au {date}",
+  "@stockUntilShort": {"placeholders": {"date": {"type": "String"}}},
+  "stockUntilSpoken": "stock jusqu’au {date}",
+  "@stockUntilSpoken": {"placeholders": {"date": {"type": "String"}}},
+  "stockRenewSpoken": "à renouveler au prochain passage, stock jusqu’au {date}",
+  "@stockRenewSpoken": {"placeholders": {"date": {"type": "String"}}},
+  "stockEndedSpoken": "stock terminé le {date}",
+  "@stockEndedSpoken": {"placeholders": {"date": {"type": "String"}}},
+  "rescueTitle": "Ma dose de secours",
+  "rescueSection": "Dose de secours",
+  "rescueIntro": "Une réserve de médicaments à garder sur vous (portefeuille, sac) pour un imprévu. Néovie note ce qu’elle contient et vous rappelle de la vérifier.",
+  "rescueCreate": "Créer ma dose de secours",
+  "rescueCardEmpty": "Pour un imprévu\u00a0: une réserve à garder sur vous",
+  "rescuePlace": "Où la gardez-vous\u202f?",
+  "rescuePlaceHint": "Portefeuille, sac…",
+  "rescueContent": "Contenu",
+  "rescueAdd": "Ajouter un médicament",
+  "rescueNoDrug": "Tous vos médicaments sont déjà dans la dose de secours.",
+  "rescueLess": "Une unité de moins",
+  "rescueMore": "Une unité de plus",
+  "rescueEmptyContent": "Aucun médicament pour l’instant",
+  "rescueCheck": "Vérification",
+  "rescueRemind": "Rappel de vérification",
+  "rescueRemindDetail": "Tous les 30\u00a0jours",
+  "rescueRemindNext": "Tous les 30\u00a0jours · prochain le {date}",
+  "@rescueRemindNext": {"placeholders": {"date": {"type": "String"}}},
+  "rescueCheckedOn": "Vérifiée le {date}",
+  "@rescueCheckedOn": {"placeholders": {"date": {"type": "String"}}},
+  "rescueCheckedToday": "Vérifiée aujourd’hui",
+  "rescueLastUse": "Dernière utilisation le {date}",
+  "@rescueLastUse": {"placeholders": {"date": {"type": "String"}}},
+  "rescueUse": "J’ai utilisé ma dose de secours",
+  "rescueUsedAsk": "Vous avez utilisé votre dose de secours\u202f?",
+  "rescueUsedDetail": "Néovie la note «\u00a0à refaire\u00a0». Pensez à valider votre prise de médicaments comme d’habitude.",
+  "rescueUsedConfirm": "Oui, je l’ai utilisée",
+  "rescueToMake": "Dose de secours à refaire",
+  "rescueUsedOn": "Utilisée le {date} à {time}",
+  "@rescueUsedOn": {"placeholders": {"date": {"type": "String"}, "time": {"type": "String"}}},
+  "rescueMade": "Dose de secours refaite",
+  "rescueDelete": "Supprimer la dose de secours",
+  "rescueDeleteAsk": "Supprimer la dose de secours\u202f?",
+  "rescueCardTitle": "Dose de secours",
+  "rescueCardPlace": "Dose de secours · {place}",
+  "@rescueCardPlace": {"placeholders": {"place": {"type": "String"}}},
+  "rescueSee": "Voir",
+  "rescueNotifTitle": "Vérifiez votre dose de secours",
+  "rescueNotifBody": "Est-elle toujours avec vous et complète\u202f? Les médicaments peuvent se périmer\u00a0: regardez les dates sur les plaquettes.",
+  "rescueChannel": "Dose de secours",
+  "showDetail": "Détail",
+  "hideDetail": "Masquer le détail",
+  "renewBannerEndedLine": "{box}\u00a0: stock terminé le {date}",
+  "@renewBannerEndedLine": {
+    "placeholders": {
+      "box": {
+        "type": "String"
+      },
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "seeDrug": "Voir",
+  "seeDrugs": "Voir les médicaments",
+  "pharmacyTitle": "Passage en pharmacie\u00a0: {count, plural, =1{1 médicament} other{{count} médicaments}} à renouveler",
+  "@pharmacyTitle": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "pharmacyBody": "Première fin de stock estimée\u00a0: {date}. Pensez à l’ordonnance et récupérez tout au même passage.",
+  "@pharmacyBody": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "pharmacyCheckBody": "Une fois les boîtes récupérées, notez-les dans la fiche de chaque médicament («\u00a0J’ai récupéré des boîtes\u00a0»).",
+  "pharmacyInterval": "Rythme habituel",
+  "pharmacyIntervalDetail": "Tous les combien vous passez en pharmacie. Néovie regroupe ce qu’il faut récupérer pour ne pas avoir à revenir avant le passage suivant.",
+  "pharmacyIntervalValue": "Tous les {days}\u00a0jours",
+  "@pharmacyIntervalValue": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "addBoxes": "J’ai récupéré ou ouvert une boîte",
+  "stopDrug": "Arrêter ce médicament",
+  "stopDrugTitle": "Arrêter {drug}\u202f?",
+  "@stopDrugTitle": {
+    "placeholders": {
+      "drug": {
+        "type": "String"
+      }
+    }
+  },
+  "stopDrugIntakes": "Il sera retiré de\u00a0: {intakes}. Une prise de médicaments qui ne contient que lui est supprimée.",
+  "@stopDrugIntakes": {
+    "placeholders": {
+      "intakes": {
+        "type": "String"
+      }
+    }
+  },
+  "stopDrugText": "L’historique est conservé. Pour un changement d’ordonnance (autre forme, autre molécule), ajoutez ensuite le nouveau médicament et ses horaires.",
+  "stopDrugConfirm": "Arrêter",
+  "stopDrugDone": "{drug} est arrêté",
+  "@stopDrugDone": {
+    "placeholders": {
+      "drug": {
+        "type": "String"
+      }
+    }
+  },
+  "stopDrugEmptied": "Prises de médicaments supprimées car vides\u00a0: {intakes}.",
+  "@stopDrugEmptied": {
+    "placeholders": {
+      "intakes": {
+        "type": "String"
+      }
+    }
+  },
+  "stopDrugNext": "Vérifiez vos prises de médicaments. Ajouter le nouveau médicament maintenant\u202f?",
+  "addNewDrug": "Ajouter le nouveau médicament",
+  "done": "Terminé",
+  "settingsReminders": "Rappels des prises de médicaments",
+  "settingsDrugs": "Médicaments et pharmacie",
+  "settingsDrugsSummary": "Renouvellement {days}\u00a0jours avant la fin du stock",
+  "@settingsDrugsSummary": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsMissedDose": "En cas d’oubli",
+  "settingsTeamUnset": "Équipe médicale référente non renseignée",
+  "settingsTracking": "Suivi (bilans, mesures)",
+  "settingsBackupSummary": "Exporter ou restaurer une sauvegarde chiffrée",
+  "advanced": "Avancé",
+  "takenAtTime": "Pris à {time}",
+  "@takenAtTime": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "takenTimeAsked": "Heure demandée en validant",
+  "atTime": "à {time}",
+  "@atTime": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "takenInSeveral": "Pris en plusieurs fois",
+  "takenAllAtOnce": "Tout à la même heure",
+  "takenInSeveralSaved": "En plusieurs fois\u00a0: {detail}",
+  "@takenInSeveralSaved": {
+    "placeholders": {
+      "detail": {
+        "type": "String"
+      }
+    }
+  },
+  "partNotTaken": "{part} non pris",
+  "@partNotTaken": {
+    "description": "Saved detail of a box part not taken, e.g. « 2 × 1 mg non pris » (mg is masculine).",
+    "placeholders": {
+      "part": {
+        "type": "String"
+      }
+    }
+  },
+  "partNotTakenRow": "{units} · Non pris",
+  "@partNotTakenRow": {
+    "placeholders": {
+      "units": {
+        "type": "String"
+      }
+    }
+  },
+  "partTakenAfterAll": "Finalement pris",
+  "lateAlertTitle": "Prise de médicaments en retard",
+  "lateLine": "{drug}\u00a0: pris à {time} ({delay} de retard)",
+  "@lateLine": {
+    "placeholders": {
+      "drug": {
+        "type": "String"
+      },
+      "time": {
+        "type": "String"
+      },
+      "delay": {
+        "type": "String"
+      }
+    }
+  },
+  "validateIntake": "J’ai pris mes médicaments",
+  "toTakeAt": "À prendre à {time}",
+  "@toTakeAt": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "takenAtState": "Validée à {time}",
+  "@takenAtState": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "lateBy": "En retard de {delay}",
+  "@lateBy": {
+    "placeholders": {
+      "delay": {
+        "type": "String"
+      }
+    }
+  },
+  "veryLateBy": "Retard important\u00a0: {delay}",
+  "@veryLateBy": {
+    "placeholders": {
+      "delay": {
+        "type": "String"
+      }
+    }
+  },
+  "notValidated": "Non validée",
+  "historyDrugStatus": "{name} {dose} : {status}",
+  "@historyDrugStatus": {
+    "placeholders": {
+      "name": {"type": "String"},
+      "dose": {"type": "String"},
+      "status": {"type": "String"}
+    }
+  },
+  "historyDrugTaken": "pris",
+  "historyDrugNotTaken": "pas pris",
+  "historyDrugNotMarked": "pas noté",
+  "ifMissed": "En cas d’oubli",
+  "veryLateAlertTitle": "Retard important",
+  "forgottenTitle": "Prise de médicaments oubliée",
+  "forgottenBefore": "Il est plus de {time}\u00a0: cette prise de médicaments est considérée comme oubliée.\n\nSi vous ne les avez pas encore pris, ne prenez pas ces médicaments sans l’avis de votre équipe médicale référente.",
+  "@forgottenBefore": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "forgottenSince": "L’heure limite était le {date} à {time}\u00a0: cette prise de médicaments est considérée comme oubliée.\n\nSi vous ne les avez pas encore pris, ne prenez pas ces médicaments sans l’avis de votre équipe médicale référente.",
+  "@forgottenSince": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      },
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "alreadyTaken": "Je les ai déjà pris",
+  "stockOutBanner": "{count, plural, =1{Stock épuisé} other{Stocks épuisés}}",
+  "@stockOutBanner": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "refillAction": "J’ai récupéré mes boîtes",
+  "@refillAction": {
+    "description": "Banner action: one-tap refill of the boxes to renew."
+  },
+  "entryWhichDrug": "Quel médicament\u202f?",
+  "entrySearchHint": "Le nom écrit sur la boîte, ou la molécule",
+  "entryUseFree": "Utiliser «\u00a0{name}\u00a0»",
+  "@entryUseFree": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "entryUseFreeHint": "Pas dans la liste\u00a0: saisie libre",
+  "entryWhichForm": "Sous quelle forme\u202f?",
+  "entryWhichBoxes": "Quelles boîtes {elision, select, yes{d’} other{de }}{name} avez-vous\u202f?",
+  "@entryWhichBoxes": {
+    "placeholders": {
+      "elision": {
+        "type": "String"
+      },
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "entryBoxesHelp": "Touchez chaque boîte de votre ordonnance\u00a0: regardez le chiffre écrit après le nom.",
+  "entryOtherBox": "Autre boîte",
+  "entryWrittenOnBox": "Écrit sur la boîte",
+  "entryWrittenOnBoxHint": "ex. 5",
+  "entryHowMany": "Combien {elision, select, yes{d’} other{de }}{units} dans la boîte\u202f?",
+  "@entryHowMany": {
+    "placeholders": {
+      "elision": {
+        "type": "String"
+      },
+      "units": {
+        "type": "String"
+      }
+    }
+  },
+  "entryUsualSizes": "Formats courants pour cette boîte",
+  "entryCheck": "Tout est juste\u202f?",
+  "entryStepBoxes": "Vos boîtes",
+  "entryStepCheck": "Vérifier",
+  "entryModify": "Modifier",
+  "entryContinue": "Continuer",
+  "entryBack": "Retour",
+  "entryIntakesLater": "Les prises de médicaments (heure, quantité à prendre) se règlent ensuite dans Traitement › Planning.",
+  "listAnd": " et ",
+  "boxOf": "boîte de {size}",
+  "@boxOf": {
+    "placeholders": {
+      "size": {
+        "type": "int"
+      }
+    }
+  },
+  "openedOn": "ouverte le {date}",
+  "@openedOn": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "estimatedEnd": "fin estimée le {date}",
+  "@estimatedEnd": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "todayDate": "Aujourd’hui, {date}",
+  "@todayDate": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "drugSheetTitle": "Fiche du médicament",
+  "drugSheetHint": "Touchez une ligne ou une boîte pour la corriger.",
+  "drugSheetDrug": "Médicament",
+  "drugSheetBoxes": "Vos boîtes",
+  "drugSheetNoIntake": "Dans aucune prise de médicaments",
+  "doseAtTime": "{dose} à {time}",
+  "@doseAtTime": {
+    "placeholders": {
+      "dose": {
+        "type": "String"
+      },
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "drugSheetIntakesHint": "Les prises de médicaments se règlent dans Traitement › Planning.",
+  "otherActions": "Autres actions",
+  "stopDrugDetail": "Il reste dans l’historique.",
+  "addNote": "Ajouter une note",
+  "addNoteDetail": "Une remarque à garder sur ce médicament.",
+  "deleteDrugDetail": "Retiré de vos listes. L’historique des prises de médicaments est conservé.",
+  "boxOpenedStep": "Ouverte le {date}",
+  "@boxOpenedStep": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "today": "Aujourd’hui",
+  "unitsLeft": "reste environ {count} {units}",
+  "@unitsLeft": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "units": {
+        "type": "String"
+      }
+    }
+  },
+  "estimatedEndStep": "Fin estimée le {date}",
+  "@estimatedEndStep": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "inDays": "{count, plural, =0{aujourd’hui} =1{demain} other{dans {count}\u00a0jours}}",
+  "@inDays": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "reserveStep": "{count, plural, =1{Puis la boîte en réserve} other{Puis les {count} boîtes en réserve}}",
+  "@reserveStep": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "untilDate": "jusqu’au {date}",
+  "@untilDate": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "toRenewTag": "À renouveler",
+  "intakeTitle": "Prise de médicaments\u00a0: {label}",
+  "@intakeTitle": {
+    "placeholders": {
+      "label": {
+        "type": "String"
+      }
+    }
+  },
+  "questionOf": "Question {index} sur {count} · {name}",
+  "@questionOf": {
+    "placeholders": {
+      "index": {
+        "type": "int"
+      },
+      "count": {
+        "type": "int"
+      },
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "intakeQTime": "l’heure",
+  "intakeQDrugs": "les médicaments",
+  "intakeWhatTime": "À quelle heure prenez-vous vos médicaments\u202f?",
+  "minus15": "15 minutes plus tôt",
+  "decrease": "Diminuer",
+  "increase": "Augmenter",
+  "typeNumber": "Saisir le nombre",
+  "plus15": "15 minutes plus tard",
+  "byQuarter": "Par pas de 15\u00a0min. Touchez l’heure pour la choisir.",
+  "labelMorning": "Matin",
+  "labelNoon": "Midi",
+  "labelEvening": "Soir",
+  "labelBedtime": "Coucher",
+  "whichDays": "Quels jours\u202f?",
+  "intakeWhichDrugs": "Quels médicaments prenez-vous à {time}\u202f?",
+  "@intakeWhichDrugs": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "intakeWhichDrugsHelp": "Cochez tout ce que vous prenez à ce moment-là.",
+  "alsoAt": "aussi prévu à {times}",
+  "@alsoAt": {
+    "placeholders": {
+      "times": {
+        "type": "String"
+      }
+    }
+  },
+  "drugNotInList": "Médicament absent de la liste",
+  "drugNotInListHint": "Il sera ajouté à l’onglet Médicaments.",
+  "intakeHowMuch": "Combien {elision, select, yes{d’} other{de }}{drug} prenez-vous à {time}\u202f?",
+  "@intakeHowMuch": {
+    "placeholders": {
+      "elision": {
+        "type": "String"
+      },
+      "drug": {
+        "type": "String"
+      },
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "asOnPrescription": "Comme écrit sur votre ordonnance.",
+  "howManyPerBox": "Combien {elision, select, yes{d’} other{de }}{units} de chaque boîte\u202f?",
+  "@howManyPerBox": {
+    "placeholders": {
+      "elision": {
+        "type": "String"
+      },
+      "units": {
+        "type": "String"
+      }
+    }
+  },
+  "toTake": "À prendre\u00a0: {dose}",
+  "@toTake": {
+    "placeholders": {
+      "dose": {
+        "type": "String"
+      }
+    }
+  },
+  "typedDoseNoFit": "Cette dose ne tombe pas juste avec vos boîtes. Vérifiez la dose ou réglez boîte par boîte ci-dessous.",
+  "halfNotConfirmed": "Cette dose demande de couper un comprimé en deux. Vérifiez qu’il porte une barre de sécabilité, ou demandez à votre pharmacien.",
+  "thatIs": "soit {detail}",
+  "@thatIs": {
+    "placeholders": {
+      "detail": {
+        "type": "String"
+      }
+    }
+  },
+  "nothingToTake": "Ajoutez au moins une unité",
+  "touchToFix": "Touchez une ligne pour la corriger.",
+  "ficheModified": "modifié",
+  "ficheNew": "nouveau",
+  "ficheEveryDay": "Tous les jours",
+  "ficheSteps": "Paliers de dose",
+  "ficheNoSteps": "Aucun",
+  "ficheDeleteIntake": "Supprimer cette prise de médicaments",
+  "ficheDrugCount": "{count, plural, =1{1 médicament} other{{count} médicaments}}",
+  "@ficheDrugCount": {"placeholders": {"count": {"type": "int"}}},
+  "ficheAppliesFrom": "Les changements s’appliquent à partir de la prise de médicaments de {when}. Les précédentes ne changent pas.",
+  "@ficheAppliesFrom": {"placeholders": {"when": {"type": "String"}}},
+  "whenToday": "aujourd’hui {time}",
+  "@whenToday": {"placeholders": {"time": {"type": "String"}}},
+  "whenTomorrow": "demain {time}",
+  "@whenTomorrow": {"placeholders": {"time": {"type": "String"}}},
+  "shortBloodPressure": "Tension",
+  "shortFluidIntake": "Boissons",
+  "shortUrineOutput": "Diurèse",
+  "goalShort": "objectif {amount}",
+  "@goalShort": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "drinksSamePeriod": "Boissons sur la même période\u00a0: {amount}",
+  "@drinksSamePeriod": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "onDate": "le {date}",
+  "@onDate": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "trendSince": "{delta} depuis le {date}",
+  "@trendSince": {
+    "placeholders": {
+      "delta": {
+        "type": "String"
+      },
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "whatToNote": "Que voulez-vous noter\u202f?",
+  "bloodTestResults": "Résultats d’une prise de sang",
+  "todayMeasures": "Mesures du jour",
+  "over24h": "sur 24\u00a0h",
+  "twoNumbers": "2 chiffres",
+  "upcomingShort": "À venir",
+  "measureOfDay": "{name} du jour",
+  "@measureOfDay": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "bigNumber": "Le grand chiffre",
+  "smallNumber": "Le petit chiffre",
+  "todayAt": "aujourd’hui {time}",
+  "@todayAt": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "teamGoalTitle": "Objectif de boissons",
+  "teamGoalHelp": "Donné par votre équipe, par 24\u00a0h",
+  "addTeamGoal": "Ajouter l’objectif donné par votre équipe",
+  "teamGoal": "Objectif donné par votre équipe\u00a0: {amount}",
+  "@teamGoal": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "drinksLast24h": "Boissons des dernières 24\u00a0h",
+  "urineLast24h": "Diurèse des dernières 24\u00a0h",
+  "drunkBetween": "Total bu de {start} à {end} (même période que la diurèse)",
+  "@drunkBetween": {
+    "placeholders": {
+      "start": {
+        "type": "String"
+      },
+      "end": {
+        "type": "String"
+      }
+    }
+  },
+  "collectedBetween": "Total recueilli de {start} à {end}",
+  "@collectedBetween": {
+    "placeholders": {
+      "start": {
+        "type": "String"
+      },
+      "end": {
+        "type": "String"
+      }
+    }
+  },
+  "litres": "litres",
+  "drinksSamePeriodTitle": "Boissons sur la même période",
+  "notEnteredYet": "Pas encore saisies",
+  "last7Days": "7 derniers jours",
+  "dailyBarsSemantics": "7 derniers jours\u00a0: {values}",
+  "@dailyBarsSemantics": {
+    "placeholders": {
+      "values": {
+        "type": "String"
+      }
+    }
+  },
+  "inOut7Days": "Entrées et sorties, 7\u00a0jours",
+  "labHistory": "Historique des bilans",
+  "panelOf": "Bilan du {date}",
+  "@panelOf": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "noLabPanelYet": "Aucun bilan pour l’instant",
+  "labPanelsSince": "{count, plural, =1{1 bilan depuis le {date}} other{{count} bilans depuis le {date}}}",
+  "@labPanelsSince": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "bloodTest": "Prise de sang",
+  "otherLab": "Autre analyse",
+  "otherLabHint": "Une analyse ajoutée ici reste dans la liste pour les prochains bilans.",
+  "roleNephrologist": "Néphrologue",
+  "roleNurse": "Infirmier/ère",
+  "roleDietitian": "Diététicien/ne",
+  "rolePharmacy": "Pharmacie",
+  "roleLaboratory": "Laboratoire",
+  "rolePsychologist": "Psychologue",
+  "roleGp": "Médecin traitant",
+  "roleSocialWorker": "Assistant/e social/e",
+  "roleOther": "Autre",
+  "call": "Appeler",
+  "callPharmacy": "Appeler la pharmacie",
+  "myTeam": "Équipe médicale référente",
+  "teamAndContacts": "Équipe médicale et contacts",
+  "teamAndContactsShort": "Contacts",
+  "teamAndContactsDetail": "Centre de greffe, médecin traitant, pharmacie",
+  "addContact": "Ajouter un contact",
+  "editContact": "Modifier le contact",
+  "mainContact": "Contact principal",
+  "editMainContact": "Modifier le contact principal",
+  "fillMainContact": "Renseigner le contact principal",
+  "openingHours": "Heures ouvrables",
+  "afterHours": "En dehors des heures ouvrables",
+  "afterHoursDetail": "Nuit, week-end, jours fériés",
+  "otherContacts": "Autres contacts",
+  "usualPharmacy": "Ma pharmacie habituelle",
+  "usualPharmacyDetail": "Proposée avec le bouton «\u00a0Appeler la pharmacie\u00a0» sur les écrans de stock.",
+  "teamPlace": "Lieu (facultatif)",
+  "teamPlaceHint": "Ex.\u00a0: CHU · consultation greffe",
+  "openingDays": "Du lundi au vendredi",
+  "teamAlwaysOpen": "Joignable 24\u00a0h/24, 7\u00a0j/7",
+  "@teamAlwaysOpen": {
+    "description": "Switch on the team sheet: reachable at any time, hides opening hours and after-hours number."
+  },
+  "whoIsIt": "Qui est-ce\u202f?",
+  "contactName": "Nom",
+  "afterHoursShort": "en dehors des heures",
+  "openingHoursShort": "heures ouvrables",
+  "settingsGroupIntakes": "Mes prises de médicaments",
+  "settingsGroupTracking": "Mon suivi",
+  "settingsGroupApp": "L’application",
+  "display": "Affichage",
+  "largeTextOn": "Grand texte\u00a0: activé",
+  "largeTextOff": "Grand texte\u00a0: désactivé",
+  "myPharmacy": "Ma pharmacie",
+  "noPharmacy": "Ajoutez-la dans Équipe médicale référente (type Pharmacie)",
+  "tierPlanned": "Heure prévue",
+  "lateState": "En retard",
+  "tierMissed": "Prise de médicaments oubliée",
+  "lateNoted": "Le retard est noté dans votre historique.",
+  "lateRepeat": "Si les retards se répètent, vous pouvez en parler à votre équipe médicale référente.",
+  "lateCount": "{count, plural, =1{C’est votre 1er retard en 7 jours.} other{C’est votre {count}e retard en 7 jours.}}",
+  "@lateCount": {"placeholders": {"count": {"type": "int"}}},
+  "veryLateReport": "Signalez ce retard à votre équipe médicale référente lors de votre prochain rendez-vous de suivi.",
+  "veryLateReportOn": "Signalez ce retard à votre équipe médicale référente lors de votre prochain rendez-vous de suivi ({date}).",
+  "@veryLateReportOn": {"placeholders": {"date": {"type": "String"}}},
+  "veryLateRepeated": "{count}e retard important en 7 jours\u00a0: prévenez votre équipe rapidement.",
+  "@veryLateRepeated": {"placeholders": {"count": {"type": "int"}}},
+  "forgottenAfterValidated": "Validée après {time}, au-delà de la moitié du temps avant la prise de médicaments suivante.",
+  "@forgottenAfterValidated": {"placeholders": {"time": {"type": "String"}}},
+  "missedAdvice": "En cas de doute, appelez votre équipe. Ne doublez pas la dose et ne décalez pas la prise de médicaments suivante sans son avis.",
+  "followProtocol": "Suivez les consignes de votre équipe en cas d’oubli\u00a0:",
+  "protocolNotYet": "Vous n’avez pas encore enregistré les consignes de votre équipe.",
+  "protocolEnter": "Enregistrer les consignes",
+  "callTeam": "Appeler l’équipe",
+  "aboutBrief": "Néovie en bref",
+  "aboutBriefDoes": "Vous aide à suivre vos prises de médicaments, vos rendez-vous et vos résultats.",
+  "aboutBriefNoDose": "Ne donne jamais de conseil de dose.",
+  "aboutData": "Vos données",
+  "aboutDataText": "Elles restent sur votre téléphone, chiffrées. Rien n’est envoyé.",
+  "aboutBackup": "Sauvegarder mes données",
+  "aboutSources": "Sources",
+  "aboutSourcesText": "Données issues de la base de données publique des médicaments (base-donnees-publique.\u200bmedicaments.\u200bgouv.fr), mise à jour du {date}. Cette mention ne vaut pas caution de l’ANSM, de la HAS ou de l’UNCAM.",
+  "@aboutSourcesText": {"placeholders": {"date": {"type": "String"}}},
+  "aboutPrivacy": "Confidentialité",
+  "aboutPrivacyText": "Néovie ne collecte aucune donnée. Tout ce que vous saisissez reste sur votre téléphone, dans une base chiffrée. Aucun compte, aucun serveur, aucune publicité, aucun suivi.\n\nLes photos et documents lus pour remplir l’application sont analysés sur le téléphone ; rien n’est envoyé. Une sauvegarde n’est créée que si vous la demandez, à l’endroit que vous choisissez, protégée par votre mot de passe.\n\nLes notifications n’affichent jamais le nom d’un médicament.\n\nSupprimer l’application efface toutes ses données du téléphone. Vos sauvegardes restent là où vous les avez mises.",
+  "aboutLegal": "Mentions légales",
+  "aboutLegalText": "Néovie est une application de suivi personnel. Elle n’est pas un dispositif médical, ne pose pas de diagnostic et ne donne jamais de conseil de dose. Suivez toujours les consignes de votre équipe médicale référente.\n\nÉditeur\u00a0: Clebam\nContact\u00a0: https://github.com/Clebam/neovie\n\nHébergeur de la page de présentation\u00a0: GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis.",
+  "aboutLicences": "Licences des logiciels libres",
+  "aboutVersion": "Version {version} (build {build}) · {commit}",
+  "@aboutVersion": {"placeholders": {"version": {"type": "String"}, "build": {"type": "String"}, "commit": {"type": "String"}}},
+  "pillTab": "Pilulier",
+  "pillPrepareTitle": "Préparer mon pilulier de la semaine",
+  "pillPrepareTitleShort": "Préparer mon pilulier",
+  "pillWeek": "Semaine du {start} au {end}",
+  "@pillWeek": {"placeholders": {"start": {"type": "String"}, "end": {"type": "String"}}},
+  "pillChangesOn": "{drug} change le {date}",
+  "@pillChangesOn": {"placeholders": {"drug": {"type": "String"}, "date": {"type": "String"}}},
+  "pillCurrent": "Pilulier en cours",
+  "pillCurrentWeek": "du {start} au {end}, préparé le {prepared}",
+  "@pillCurrentWeek": {"placeholders": {"start": {"type": "String"}, "end": {"type": "String"}, "prepared": {"type": "String"}}},
+  "pillLastCell": "dernière case : {day} {slot}",
+  "@pillLastCell": {"placeholders": {"day": {"type": "String"}, "slot": {"type": "String"}}},
+  "pillToCheck": "Vérifiez votre pilulier",
+  "pillToCheckChanged": "{count, plural, =1{{drugs} a été modifié} other{{drugs} ont été modifiés}} depuis sa préparation.",
+  "@pillToCheckChanged": {"placeholders": {"count": {"type": "int"}, "drugs": {"type": "String"}}},
+  "pillToCheckAdded": "{count, plural, =1{{drugs} a été ajouté} other{{drugs} ont été ajoutés}} depuis sa préparation.",
+  "@pillToCheckAdded": {"placeholders": {"count": {"type": "int"}, "drugs": {"type": "String"}}},
+  "pillToCheckStopped": "{count, plural, =1{{drugs} a été arrêté} other{{drugs} ont été arrêtés}} depuis sa préparation.",
+  "@pillToCheckStopped": {"placeholders": {"count": {"type": "int"}, "drugs": {"type": "String"}}},
+  "pillToCheckDone": "C’est vérifié",
+  "pillFromToday": "À partir d’aujourd’hui : les jours passés ne sont pas comptés.",
+  "pillReminder": "Rappel en fin de pilulier",
+  "pillReminderDetail": "Une notification pour préparer le suivant",
+  "pillReminderNeedsOne": "Disponible après la préparation d’un premier pilulier",
+  "pillReminderWhen": "Quand",
+  "pillReminderWhenValue": "Le jour de la dernière case, à {time}",
+  "@pillReminderWhenValue": {"placeholders": {"time": {"type": "String"}}},
+  "pillFormatUnset": "Format : à choisir à la première préparation",
+  "pillFormatValue": "Format · 7 jours, {slots}",
+  "@pillFormatValue": {"placeholders": {"slots": {"type": "String"}}},
+  "pillFormatTwo": "Matin et Soir",
+  "pillFormatFour": "Matin, Midi, Soir et Coucher",
+  "pillFormatTitle": "Format du pilulier",
+  "pillFormatQuestion": "Combien de cases par jour ?",
+  "pillDirectionQuestion": "Dans quel sens ?",
+  "pillDaysAcross": "Les jours en colonnes (L M M J V S D en haut)",
+  "pillDaysDown": "Les jours en lignes",
+  "pillDayLetters": "L M M J V S D",
+  "pillSlotMorning": "Matin",
+  "pillSlotMorningShort": "Mat.",
+  "pillSlotNoon": "Midi",
+  "pillSlotEvening": "Soir",
+  "pillSlotNight": "Coucher",
+  "pillSlotNightShort": "Couch.",
+  "pillTipCalm": "Préparez au calme, avec votre ordonnance sous les yeux.",
+  "pillTipBlister": "Avant de sortir un médicament de sa plaquette à l’avance, vérifiez avec votre pharmacien que c’est possible. Selon votre pilulier, une plaquette découpée à la bonne taille peut y entrer.",
+  "pillTipDrawings": "Les dessins des médicaments ne correspondent pas forcément à leur forme ou à leur couleur réelles.",
+  "pillToTakeOut": "À sortir pour la semaine",
+  "pillNothing": "Aucun médicament à mettre dans le pilulier cette semaine.",
+  "pillStockShort": "stock : {stock}, il en manque {missing}",
+  "@pillStockShort": {"placeholders": {"stock": {"type": "int"}, "missing": {"type": "String"}}},
+  "pillOutside": "Hors pilulier (liquide, injection ou sachet) : {drugs}",
+  "@pillOutside": {"placeholders": {"drugs": {"type": "String"}}},
+  "pillWrongParts": "Attention : pour {drugs}, les boîtes enregistrées ne donnent pas la dose prévue (une boîte a peut-être été supprimée). Vérifiez la répartition dans Traitement › Planning avant de préparer le pilulier.",
+  "@pillWrongParts": {"placeholders": {"drugs": {"type": "String"}}},
+  "pillNoParts": "Attention : {drugs} n’est pas dans le pilulier, Néovie ne sait pas quelles boîtes utiliser pour la dose. Ajoutez sa boîte ou vérifiez la répartition dans Traitement › Planning.",
+  "@pillNoParts": {"placeholders": {"drugs": {"type": "String"}}},
+  "pillLineWrongParts": "Les boîtes ne donnent que {total} : vérifiez la répartition.",
+  "@pillLineWrongParts": {"placeholders": {"total": {"type": "String"}}},
+  "pillStart": "{count, plural, =1{Commencer (1 médicament)} other{Commencer ({count} médicaments)}}",
+  "@pillStart": {"placeholders": {"count": {"type": "int"}}},
+  "pillAlreadyDone": "Déjà fait",
+  "pillDrugOf": "Médicament {index} sur {count}",
+  "@pillDrugOf": {"placeholders": {"index": {"type": "int"}, "count": {"type": "int"}}},
+  "pillPerCell": "{count} {unit} de {strength} par case",
+  "@pillPerCell": {"placeholders": {"count": {"type": "String"}, "unit": {"type": "String"}, "strength": {"type": "String"}}},
+  "pillCellRead": "{cell} : {units}",
+  "@pillCellRead": {"placeholders": {"cell": {"type": "String"}, "units": {"type": "String"}}},
+  "pillCellReadPlaced": "{cell} : {placed} déjà dans la case",
+  "@pillCellReadPlaced": {"placeholders": {"cell": {"type": "String"}, "placed": {"type": "String"}}},
+  "pillCellReadBoth": "{cell} : {placed} déjà dans la case, {units} à ajouter",
+  "@pillCellReadBoth": {"placeholders": {"cell": {"type": "String"}, "placed": {"type": "String"}, "units": {"type": "String"}}},
+  "pillCellReadChecked": "{cell}, vérifiée",
+  "@pillCellReadChecked": {"placeholders": {"cell": {"type": "String"}}},
+  "pillPerCellVaries": "Le nombre change selon la case : suivez les dessins.",
+  "pillAlreadyIn": "déjà dans la case ({strengths})",
+  "@pillAlreadyIn": {"placeholders": {"strengths": {"type": "String"}}},
+  "pillToAdd": "à ajouter ({strength})",
+  "@pillToAdd": {"placeholders": {"strength": {"type": "String"}}},
+  "pillBoxDoneNextBox": "{strength} fait · Dosage suivant",
+  "@pillBoxDoneNextBox": {"placeholders": {"strength": {"type": "String"}}},
+  "pillBoxDoneNextDrug": "{strength} fait · Médicament suivant",
+  "@pillBoxDoneNextDrug": {"placeholders": {"strength": {"type": "String"}}},
+  "pillBoxDoneCheck": "{strength} fait · vérifier le pilulier",
+  "@pillBoxDoneCheck": {"placeholders": {"strength": {"type": "String"}}},
+  "pillCheckTitle": "Vérifier mon pilulier",
+  "pillCellsOf": "{done, plural, one{{done} case} other{{done} cases}} sur {count}",
+  "@pillCellsOf": {"placeholders": {"done": {"type": "int"}, "count": {"type": "int"}}},
+  "pillChanges": "change",
+  "pillInsteadOf": "au lieu de {dose}",
+  "@pillInsteadOf": {"placeholders": {"dose": {"type": "String"}}},
+  "pillInsteadOfStep": "au lieu de {dose} (palier du {date})",
+  "@pillInsteadOfStep": {"placeholders": {"dose": {"type": "String"}, "date": {"type": "String"}}},
+  "pillCellChecked": "Case vérifiée · suivante",
+  "pillDone": "Case vérifiée · terminer",
+  "pillAllChecked": "Tout est vérifié · terminer",
+  "pillPrepared": "Pilulier préparé : {week}",
+  "@pillPrepared": {"placeholders": {"week": {"type": "String"}}},
+  "pillNotifTitle": "Votre pilulier se termine",
+  "pillNotifBody": "Ouvrez Néovie pour préparer la semaine suivante.",
+  "pillNotifPrepare": "Préparer",
+  "pillNotifLater": "Plus tard",
+  "pillChannel": "Pilulier",
+  "instructionsTitle": "Consignes de votre équipe",
+  "instructionsEmpty": "Recopiez ou importez les consignes remises par votre équipe médicale référente. Elles s’affichent quand une prise de médicaments est en retard important ou oubliée.",
+  "instructionsType": "Saisir",
+  "instructionsModify": "Modifier",
+  "instructionsImport": "Importer",
+  "instructionsImportTitle": "Importer les consignes",
+  "instructionsCheckRead": "Voici le texte lu sur le document. Relisez-le et corrigez-le si besoin avant de l’enregistrer.",
+  "pdfUnreadable": "Ce PDF ne s’ouvre pas\u00a0: il est abîmé ou protégé par un mot de passe. Vous pouvez photographier le document à la place.",
+  "backupTooLarge": "Ce fichier est trop gros pour être une sauvegarde Néovie.",
+  "noPhoneApp": "Aucune appli Téléphone n’a pu s’ouvrir. Numéro à composer\u00a0: {phone}",
+  "@noPhoneApp": { "placeholders": { "phone": { "type": "String" } } },
+  "noEmailApp": "Aucune appli d’e-mail n’a pu s’ouvrir. Adresse\u00a0: {email}",
+  "@noEmailApp": { "placeholders": { "email": { "type": "String" } } },
+  "drugGone": "Ce médicament a été supprimé.",
+  "intakeGone": "Cette prise de médicaments a été supprimée.",
+  "importAccessFailed": "Néovie n’a pas pu ouvrir l’appareil photo ou le fichier. Vérifiez ses autorisations dans les réglages du téléphone, ou saisissez les consignes.",
+  "documentAccessFailed": "Néovie n’a pas pu ouvrir l’appareil photo ou le fichier. Vérifiez ses autorisations dans les réglages du téléphone.",
+  "instructionsNothingRead": "Aucun texte n’a pu être lu sur ce document. Vous pouvez saisir les consignes.",
+  "instructionsTooLong": "{count} caractères sur {max}. Gardez seulement les consignes utiles.",
+  "@instructionsTooLong": {
+    "placeholders": {
+      "count": {"type": "int", "format": "decimalPattern"},
+      "max": {"type": "int", "format": "decimalPattern"}
+    }
+  },
+  "documentMorePages": "Seules les {count} premières pages du document ont été lues.",
+  "@documentMorePages": {"placeholders": {"count": {"type": "int"}}},
+  "importTakePhoto": "Prendre une photo",
+  "importTakePhotoDetail": "de la feuille papier",
+  "importPickImage": "Choisir une image",
+  "importPickImageDetail": "photo déjà prise",
+  "importPickPdf": "Choisir un PDF",
+  "importPickPdfDetail": "reçu par e-mail ou scanné",
+  "readOnPhone": "Le texte est lu sur le téléphone, rien n’est envoyé.",
+  "delaysTitle": "Délais",
+  "delaysToValidate": "À valider",
+  "delaysValidatedOn": "Validés le {date}",
+  "@delaysValidatedOn": {"placeholders": {"date": {"type": "String"}}},
+  "delaysChangedOn": "Modifiés le {date}",
+  "@delaysChangedOn": {"placeholders": {"date": {"type": "String"}}},
+  "delaysCheckWithTeam": "Ces délais sont des valeurs de départ. Vérifiez-les avec votre équipe médicale, qui peut vous en indiquer d’autres, puis validez-les ou modifiez-les avec le crayon.",
+  "delaysConfirm": "Valider ces délais",
+  "delaysHelp": "Que font ces délais\u202f?",
+  "delaysHelpNote": "Ces délais changent seulement l’affichage et les messages de Néovie, jamais votre traitement.",
+  "delaysReset": "Revenir aux seuils standards",
+  "missedAfterLabel": "Oubliée après",
+  "missedAfterValue": "la moitié du temps jusqu’à la suivante (12\u00a0h au plus)",
+  "levelsExampleTitle": "Voir un exemple et le rôle de chaque niveau",
+  "roleLate": "Noté dans votre historique. Si les retards se répètent, vous pouvez en parler à votre équipe.",
+  "roleVeryLate": "Les consignes de votre équipe sont rappelées. À signaler lors de votre prochain rendez-vous de suivi.",
+  "roleMissed": "Les consignes de votre équipe sont rappelées. Ne la prenez pas sans l’avis de votre équipe.",
+  "lateAfter": "«\u00a0En retard\u00a0» après",
+  "veryLateAfter": "«\u00a0Retard important\u00a0» après",
+  "largeText": "Grand texte",
+  "largeTextDetail": "Agrandit les textes et les boutons de l’application",
+  "preview": "Aperçu",
+  "previewIntake": "08:00 · Matin",
+  "previewDrug": "Médicament 5\u00a0mg",
+  "previewDetail": "soit 1\u00a0gélule de 5\u00a0mg",
+  "textSize": "Taille du texte",
+  "phoneSizeAdds": "Le réglage du téléphone s’ajoute à celui-ci",
+  "largeTextAskTitle": "Agrandir le texte\u202f?",
+  "largeTextAskText": "Le texte de votre téléphone est déjà agrandi. Voulez-vous aussi agrandir celui de l’application\u202f? Vous pourrez changer cela dans Réglages > Affichage.",
+  "openingHoursRange": "lun.–ven. {opens}–{closes}",
+  "@openingHoursRange": {
+    "placeholders": {
+      "opens": {
+        "type": "String"
+      },
+      "closes": {
+        "type": "String"
+      }
+    }
+  },
+  "openingAlways": "24\u00a0h/24, 7\u00a0j/7",
+  "@openingAlways": {
+    "description": "Opening hours shown when the team is reachable at any time."
+  },
+  "lateDelaysSummary": "En retard après {late}, retard important après {veryLate}",
+  "@lateDelaysSummary": {
+    "placeholders": {
+      "late": {
+        "type": "String"
+      },
+      "veryLate": {
+        "type": "String"
+      }
+    }
+  },
+  "exampleIntake": "Exemple\u00a0: prise de médicaments de {time}",
+  "@exampleIntake": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "rhythmWeekdays": "Certains jours de la semaine",
+  "rhythmEveryDay": "Tous les jours",
+  "@rhythmEveryDay": {
+    "description": "Rhythm choice: every day (shortcut, all weekdays)."
+  },
+  "rhythmDays": "Tous les … jours",
+  "rhythmMonths": "Tous les … mois",
+  "rhythmParity": "Les jours pairs ou impairs du mois",
+  "rhythmOddDays": "Les jours impairs (1, 3, 5…)",
+  "rhythmEvenDays": "Les jours pairs (2, 4, 6…)",
+  "parityHint": "Le 31 et le 1er sont deux jours impairs de suite. Deux médicaments pris l’un les jours pairs, l’autre les jours impairs ne tombent jamais le même jour.",
+  "everyNDays": "{count, plural, =1{Tous les jours} =2{Un jour sur deux} other{Tous les {count} jours}}",
+  "@everyNDays": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "everyNMonths": "{count, plural, =1{Tous les mois, le {day}} other{Tous les {count} mois, le {day}}}",
+  "@everyNMonths": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "day": {
+        "type": "int"
+      }
+    }
+  },
+  "daysWord": "{count, plural, =1{jour} other{jours}}",
+  "@daysWord": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "monthsWord": "mois",
+  "firstDay": "Premier jour",
+  "fromDate": "à partir du {date}",
+  "@fromDate": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "monthDayHint": "Le même jour chaque mois (le dernier jour du mois s’il est plus court).",
+  "untilWhen": "Jusqu’à quand ?",
+  "noEndDate": "Sans date de fin",
+  "endOnChoice": "Jusqu’à une date",
+  "lastDay": "Dernier jour",
+  "lastDayHelp": "Pour un traitement de durée limitée. Après ce jour, ce médicament n’est plus à prendre et ses rappels s’arrêtent.",
+  "endBeforeStart": "Le dernier jour est avant le premier jour.",
+  "endInPast": "Ce jour est déjà passé.",
+  "chooseDate": "Choisir la date",
+  "rhythmTitle": "Rythme",
+  "@rhythmTitle": {
+    "description": "Title of the rhythm screen"
+  },
+  "rhythmTitleOf": "Rythme {elision, select, yes{d’} other{de }}{name}",
+  "@rhythmTitleOf": {"placeholders": {"elision": {"type": "String"}, "name": {"type": "String"}}},
+  "rhythmLine": "Rythme\u00a0: {rhythm}",
+  "@rhythmLine": {"placeholders": {"rhythm": {"type": "String"}}},
+  "validate": "Valider",
+  "@validate": {
+    "description": "Button that confirms a choice"
+  },
+  "intakeEnded": "Terminé le {date}",
+  "@intakeEnded": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "taperTitle": "Plan dégressif",
+  "taperEntry": "Dose qui change par paliers",
+  "taperEntryHelp": "Par exemple une dose qui baisse chaque semaine, selon votre ordonnance.",
+  "taperEdit": "Modifier le plan",
+  "taperIntro": "Notez les paliers de votre ordonnance.",
+  "taperBefore": "Avant le premier palier, la dose reste {dose}.",
+  "@taperBefore": {
+    "placeholders": {
+      "dose": {
+        "type": "String"
+      }
+    }
+  },
+  "taperFirstDay": "Premier jour du plan",
+  "taperStep": "Palier {n}",
+  "@taperStep": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "taperDuring": "Pendant",
+  "taperFromOn": "à partir du {date}",
+  "@taperFromOn": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "taperStepWithDose": "Palier {n} · {dose}",
+  "@taperStepWithDose": {"placeholders": {"n": {"type": "int"}, "dose": {"type": "String"}}},
+  "taperSince": "depuis le {date}",
+  "@taperSince": {"placeholders": {"date": {"type": "String"}}},
+  "taperUntil": "jusqu’au {date}",
+  "@taperUntil": {"placeholders": {"date": {"type": "String"}}},
+  "taperAddStep": "Ajouter un palier",
+  "taperRemoveStep": "Retirer ce palier",
+  "taperAfter": "Après le dernier palier",
+  "taperKeep": "Garder la dernière dose",
+  "taperStop": "Arrêter ce médicament",
+  "taperStopOn": "Arrêt le {date}",
+  "@taperStopOn": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "taperDelete": "Supprimer le plan",
+  "taperDone": "Valider le plan",
+  "taperDoseMissing": "Indiquez la dose de chaque palier.",
+  "taperStepLine": "dès le {date} : {dose}",
+  "@taperStepLine": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      },
+      "dose": {
+        "type": "String"
+      }
+    }
+  },
+  "taperStopLine": "dès le {date} : arrêt",
+  "@taperStopLine": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "taperBadge": "Plan dégressif",
+  "taperCurrent": "Palier {n} sur {total}",
+  "@taperCurrent": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "asNeededSection": "Si besoin",
+  "fixedTimesSection": "À heures fixes",
+  "stoppedSection": "Arrêtés ({count})",
+  "@stoppedSection": {"placeholders": {"count": {"type": "int"}}},
+  "stoppedTag": "Arrêté",
+  "planNext": "Planifier le suivant",
+  "planNextDateHint": "Date proposée d’après les rendez-vous précédents\u00a0: vérifiez-la avec votre convocation.",
+  "clearStopped": "Vider la liste",
+  "clearStoppedTitle": "Vider la liste des médicaments arrêtés\u202f?",
+  "clearStoppedText": "Ils n’apparaîtront plus ici, et on ne peut pas revenir en arrière. Les prises de médicaments déjà notées restent dans l’historique.",
+  "clearStoppedConfirm": "Vider",
+  "resumeDrug": "Reprendre ce médicament",
+  "resumeDrugDetail": "Il revient dans la liste\u202f; vous choisirez ensuite ses horaires.",
+  "asNeededTaken": "J’en ai pris",
+  "asNeededLogTitle": "Prise {elision, select, yes{d’} other{de }}{drug}",
+  "@asNeededLogTitle": {
+    "placeholders": {"elision": {"type": "String"}, 
+      "drug": {
+        "type": "String"
+      }
+    }
+  },
+  "asNeededNone": "Aucune prise de médicaments ce jour.",
+  "asNeededDoseAt": "{dose} à {time}",
+  "@asNeededDoseAt": {
+    "placeholders": {
+      "dose": {
+        "type": "String"
+      },
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "asNeededDayList": "Ce jour : {list}",
+  "@asNeededDayList": {
+    "placeholders": {
+      "list": {
+        "type": "String"
+      }
+    }
+  },
+  "asNeededNoteHint": "Ex. : 1 comprimé, 3 par jour au maximum",
+  "asNeededTime": "Pris à",
+  "asNeededSaved": "{drug} : pris à {time}, c’est noté.",
+  "@asNeededSaved": {
+    "placeholders": {
+      "drug": {
+        "type": "String"
+      },
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "asNeededDeleteTitle": "Supprimer cette prise de médicaments ?",
+  "asNeededRecent": "Pris récemment",
+  "asNeededRecentNone": "Aucune prise de médicaments notée.",
+  "asNeededDayDate": "{date}, {time}",
+  "@asNeededDayDate": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      },
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "howTaken": "Comment le prenez-vous ?",
+  "takenScheduled": "À heures fixes",
+  "takenScheduledDetail": "Vous l’ajouterez ensuite à vos prises de médicaments, avec des rappels.",
+  "takenAsNeeded": "Seulement si besoin",
+  "takenAsNeededDetail": "Pas de rappel. Vous notez chaque prise de ce médicament sur l’écran du jour.",
+  "whichBox": "Quelle boîte ?",
+  "howMany": "Combien ?",
+  "stockCovers": "Le stock suffit jusqu’à la fin du traitement, le {date}.",
+  "@stockCovers": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "splitQuestion": "Les comprimés {elision, select, yes{d’} other{de }}{drug} peuvent-ils être coupés en deux ?",
+  "@splitQuestion": {
+    "placeholders": {"elision": {"type": "String"}, 
+      "drug": {
+        "type": "String"
+      }
+    }
+  },
+  "splitHelp": "Vérifiez sur votre ordonnance ou demandez à votre pharmacien. Avec «\u00a0Non\u00a0», chaque dose est faite de comprimés entiers.",
+  "endedIntakes": "Prises de médicaments terminées",
+  "endedIntakesCount": "{count, plural, =1{1 prise de médicaments terminée depuis plus d’un mois} other{{count} prises de médicaments terminées depuis plus d’un mois}}",
+  "@endedIntakesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "splitScored": "D’après la base des médicaments, ces comprimés sont sécables. Vérifiez sur votre ordonnance ou demandez à votre pharmacien.",
+  "instructionQuestion": "Consigne spécifique ?",
+  "instructionInfo": "À titre informatif : Néovie l’affiche telle quelle, sans la vérifier ni rien calculer.",
+  "instructionLabel": "Consigne (facultative)",
+  "instructionLabelShort": "Consigne",
+  "instructionHint": "Ex. : pendant le repas",
+  "notifLastBody": "Dernier rappel programmé : ouvrez Néovie pour la valider et programmer les suivants.",
+  "edit": "Modifier",
+  "notSet": "Non renseigné",
+  "clear": "Effacer",
+  "drugIntakesTitle": "Quand prenez-vous {drug}\u202f?",
+  "@drugIntakesTitle": {"placeholders": {"drug": {"type": "String"}}},
+  "drugIntakesHelp": "Cochez vos prises de médicaments et indiquez la dose prescrite\u00a0: Néovie calcule combien en prendre dans chaque boîte.",
+  "drugIntakesHelpNoBox": "Cochez vos prises de médicaments et indiquez la dose prescrite.",
+  "proposedDoseEach": "Dose proposée\u00a0: {form, select, tablet{un comprimé} gelcap{une gélule} capsule{une capsule} sachet{un sachet} other{une unité}} de chaque dosage. Corrigez-la selon votre ordonnance et relisez bien.",
+  "@proposedDoseEach": {"placeholders": {"form": {"type": "String"}}},
+  "proposedDoseOne": "Dose proposée\u00a0: {form, select, tablet{un comprimé} gelcap{une gélule} capsule{une capsule} sachet{un sachet} other{une unité}}. Corrigez-la selon votre ordonnance et relisez bien.",
+  "@proposedDoseOne": {"placeholders": {"form": {"type": "String"}}},
+  "differentRhythm": "Rythme différent selon la prise de médicaments",
+  "sameRhythm": "Même rythme pour toutes les prises de médicaments",
+  "addIntakeTime": "Ajouter une prise de médicaments",
+  "noIntakeYet": "Pas encore de prise de médicaments\u00a0: ajoutez-en une.",
+  "noBreakdownFound": "Néovie ne trouve pas comment faire cette dose avec vos boîtes. Vérifiez-la.",
+  "countDoseHint": "Pas de dosage en mg sur la boîte\u00a0: la dose se compte en {form, select, tablet{comprimés} gelcap{gélules} capsule{capsules} sachet{sachets} other{unités}}.",
+  "@countDoseHint": {"placeholders": {"form": {"type": "String"}}},
+  "later": "Plus tard",
+  "hide": "Masquer",
+  "navAppointments": "Rendez-vous",
+  "flStart": "Démarrer avec Néovie",
+  "flSkipPresentation": "Passer la présentation",
+  "flSkipSetup": "Passer la configuration",
+  "flSkipHandsOn": "Passer la prise en main",
+  "flSetupNeovie": "Configurer Néovie",
+  "flLetsGo": "C’est parti",
+  "flShowHow": "Voir comment",
+  "flP1Title": "Tout d’abord, qu’est-ce que Néovie\u00a0?",
+  "flP1Text": "Un carnet de suivi pour la vie après une greffe.\nIl vous accompagne au quotidien, sur votre téléphone.\nPensé pour les patients, avec ce qui compte pour vous.",
+  "flP2Title": "Des rappels pour ne plus oublier",
+  "flP2Text": "Néovie vous prévient à l’heure de chaque prise de médicaments.\nTant que vous ne l’avez pas validée, le rappel revient.\nNotification discrète ou alarme\u00a0: vous choisissez.",
+  "flP3Title": "Votre traitement du jour, d’un coup d’œil",
+  "flP3Text": "Chaque prise de médicaments, avec ce qu’il faut prendre.\nUn geste pour dire «\u00a0Pris\u00a0».\nNéovie garde la trace, utile pour en parler avec votre équipe médicale.",
+  "flP4Title": "Votre traitement en quelques secondes",
+  "flP4Text": "Scannez la boîte ou photographiez l’ordonnance.\nOu saisissez-le à la main.\nNéovie calcule combien en prendre dans chaque boîte pour la dose prescrite.",
+  "flP5Title": "Plus de panne de médicaments",
+  "flP5Text": "Néovie suit votre stock de boîtes.\nIl vous prévient quand il est temps d’aller à la pharmacie.\nDe retour de la pharmacie, un geste met votre stock à jour.",
+  "flP6Title": "Vos résultats et vos rendez-vous au même endroit",
+  "flP6Text": "Les mesures qui comptent pour votre greffe\u00a0: créatinine, tension, poids…\nVos rendez-vous et prises de sang, avec leurs rappels.\nVous activez seulement ce dont vous avez besoin.",
+  "flP7Title": "Vos données restent chez vous",
+  "flP7Text": "Tout est chiffré sur votre téléphone. Rien n’est envoyé.\nVos sauvegardes sont protégées par un mot de passe.\nNéovie ne donne pas de conseil médical\u00a0: votre équipe médicale reste votre interlocuteur.",
+  "flT1Title": "Maintenant, préparons Néovie pour vous",
+  "flT1Text": "Quelques questions, environ 2 minutes.\nTout reste modifiable ensuite.",
+  "flTimesTitle": "Vos horaires de prises de médicaments",
+  "flTimesDetail": "Néovie prépare 4 prises de médicaments. Touchez un horaire pour le changer.",
+  "flTimesNote": "Si aucun médicament n’y est lié, la prise de médicaments n’apparaît pas dans «\u00a0Aujourd’hui\u00a0».",
+  "flRemindersText": "Pour vous prévenir à l’heure exacte de chaque prise de médicaments, Néovie a besoin de deux autorisations d’Android.\nTouchez «\u00a0Activer les rappels\u00a0»\u00a0: Android vous les demande l’une après l’autre.\nLes notifications ne montrent jamais le nom de vos médicaments.",
+  "flT2Title": "Prise en main",
+  "flT2Text": "Néovie est configuré.\nVoyons maintenant comment ajouter votre traitement, puis à vous de jouer.",
+  "flStepsTitle": "Ajouter votre traitement, en 3 étapes",
+  "flStepsDetail": "Le plus simple : avoir l’ordonnance sous la main.",
+  "flStep1": "1. Photographier l’ordonnance",
+  "flStep1Detail": "Néovie lit les médicaments, les doses et la durée.",
+  "flStep2": "2. Vérifier et compter vos boîtes",
+  "flStep2Detail": "Vous validez chaque ligne, puis votre stock.",
+  "flStep3": "3. Cocher quand vous les prenez",
+  "flStep3Detail": "Néovie vous le rappelle à l’heure.",
+  "flStepsNote": "Pas d’ordonnance sous la main ? Vous pourrez aussi scanner une boîte ou saisir à la main.",
+  "discoveryMode": "Mode découverte",
+  "discoveryNothingSaved": "Exemple : essayez les boutons, rien n’est enregistré.",
+  "flSampleDoctor": "Dr Exemple – ordonnance du 01/12",
+  "flSampleLine1": "Exemplium 5 mg : 1 gélule matin et soir",
+  "flSampleLine2": "Démoprax 500 mg : 2 comprimés matin et soir",
+  "flSampleDuration": "QSP 3 mois",
+  "flSampleDrug1": "Exemplium 5 mg",
+  "flSampleDose1": "1 gélule matin et soir",
+  "flSampleDrug2": "Démoprax 500 mg",
+  "flSampleDose2": "2 comprimés matin et soir",
+  "flPhotoTitle": "1. Photographiez l’ordonnance",
+  "flPhotoButton": "Prendre la photo",
+  "flPhotoExplain": "Dans l’appli, ce bouton prend la photo. Vous pouvez aussi choisir une photo déjà prise ou un PDF.",
+  "flPhotoText": "Posez l’ordonnance à plat, bien éclairée.\nToute la page dans le cadre, sans reflet.",
+  "flReadTitle": "2. Néovie lit l’ordonnance",
+  "flReadText": "La lecture se fait sur votre téléphone. Rien n’est envoyé.\nLa photo est effacée après la lecture.\nNéovie repère chaque médicament, son dosage, les moments où le prendre et la durée (« QSP 3 mois »).",
+  "flCheckTitle": "3. Vérifiez chaque ligne",
+  "flCheckExplain": "Dans l’appli, « Valider » confirme cette ligne. Vous pouvez aussi corriger le texte lu avant de valider.",
+  "flCheckExplainFlag": "Quand un nombre ou une unité mérite un second regard, Néovie l’indique ici. Relisez avec l’ordonnance, corrigez si besoin, puis validez.",
+  "flCheckText": "L’ordonnance reste affichée à côté de ce que Néovie a lu.\nSeules les lignes que vous validez sont enregistrées.",
+  "flBoxesTitle": "4. Vos boîtes",
+  "flBoxesLess": "Une boîte de moins",
+  "flBoxesMore": "Une boîte de plus",
+  "flBoxesProposed": "Proposé d’après « QSP 3 mois »",
+  "flBoxesExplainMore": "Dans l’appli, ce bouton ajoute une boîte à votre stock.",
+  "flBoxesExplainLess": "Dans l’appli, ce bouton retire une boîte de votre stock.",
+  "flBoxesExplainScan": "Dans l’appli, ce bouton lit le code carré de la boîte : le nom et le dosage se remplissent seuls.",
+  "flBoxesText": "Néovie propose un nombre de boîtes d’après la durée de l’ordonnance.\nCorrigez-le selon les boîtes que vous avez.\nUne boîte d’un autre dosage ? Scannez-la.",
+  "flTickTitle": "5. Cochez quand vous les prenez",
+  "flTickTaken": "Validée à 08:00",
+  "flTickExplain": "Dans l’appli, ce bouton note l’heure de la prise de médicaments.",
+  "flTickText": "À l’heure prévue, Néovie vous le rappelle.\nTouchez «\u00a0J’ai pris mes médicaments\u00a0» quand c’est fait.",
+  "flFirstTitle": "À vous\u00a0: ajoutons votre premier médicament",
+  "flFirstDetail": "Prenez une boîte ou votre ordonnance.",
+  "flWayScan": "Scanner une boîte",
+  "flWayScanDetail": "Un médicament à la fois",
+  "flWayPrescription": "Photographier l’ordonnance",
+  "flWayPrescriptionDetail": "Plusieurs médicaments d’un coup",
+  "flWayManual": "Saisir à la main",
+  "flDayAdded": "{count, plural, =1{{drugs} est ajouté.} other{{drugs} sont ajoutés.}}",
+  "@flDayAdded": {"placeholders": {"count": {"type": "int"}, "drugs": {"type": "String"}}},
+  "flDayTitle": "Vérifiez votre traitement",
+  "flDayDetail": "Relisez-le avant que les rappels démarrent. Touchez une carte pour corriger.",
+  "flDayHidden": "{names} n’apparaissent pas\u00a0: aucun médicament n’y est lié.",
+  "@flDayHidden": {"placeholders": {"names": {"type": "String"}}},
+  "flDayHiddenOne": "{name} n’apparaît pas\u00a0: aucun médicament n’y est lié.",
+  "@flDayHiddenOne": {"placeholders": {"name": {"type": "String"}}},
+  "flAddAnother": "Ajouter un autre médicament",
+  "flContactsTitle": "Vos contacts utiles",
+  "flContactsDetail": "Pour les appeler en un geste depuis Néovie.",
+  "flContactTeamDetail": "Centre de greffe, jour et nuit",
+  "flContactPharmacyDetail": "Pour vérifier qu’un médicament est en stock",
+  "flContactsNote": "Médecin traitant, personne à prévenir et infos d’urgence\u00a0: à compléter quand vous voulez dans Réglages > Mon suivi.",
+  "flAdd": "Ajouter",
+  "onboardingNext": "Suivant",
+  "onboardingSkip": "Passer",
+  "onboardingWelcomeText": "Néovie vous aide à suivre votre traitement après votre greffe, jour après jour.",
+  "onboardingProgress": "Étape {current} sur {total}",
+  "@onboardingProgress": {"placeholders": {"current": {"type": "int"}, "total": {"type": "int"}}},
+  "modulesTitle": "Ce que vous voulez utiliser",
+  "modulesDetail": "Vous pourrez changer d’avis à tout moment dans Réglages > Modules.",
+  "moduleIntakes": "Prises de médicaments",
+  "moduleIntakesDetail": "Vos médicaments et leurs rappels. Toujours actif.",
+  "moduleTracking": "Suivi",
+  "moduleTrackingDetail": "Résultats d’analyses et constantes (poids, tension…).",
+  "moduleAppointments": "Rendez-vous",
+  "moduleAppointmentsDetail": "Consultations et prises de sang, avec leurs rappels.",
+  "moduleBoxes": "Boîtes et renouvellement",
+  "moduleBoxesDetail": "Stock de vos boîtes et rappel avant d’aller à la pharmacie.",
+  "modulesOffNote": "Désactiver un module masque ses écrans et ses rappels. Vos données sont gardées.",
+  "onboardingRemindersTitle": "Rappels de prises de médicaments",
+  "onboardingEnableReminders": "Activer les rappels",
+  "stepTreatment": "Mon traitement",
+  "stepTreatmentDetail": "Ajoutez un premier médicament, puis ses horaires.",
+  "stepTeam": "Équipe médicale référente",
+  "stepTeamDetail": "Pour l’appeler en un geste en cas de besoin.",
+  "stepPharmacy": "Ma pharmacie",
+  "stepPharmacyDetail": "Pour l’appeler en cas de besoin, par exemple pour vérifier qu’un médicament est en stock.",
+  "stepEmergency": "En cas d’urgence",
+  "stepEmergencyDetail": "Greffe, allergies, personne à prévenir.",
+  "stepDone": "Fait",
+  "addIntakeNow": "Ajouter un horaire",
+  "noIntakeTag": "Pas encore d’horaire · Ajouter",
+  "drugsWithoutIntakeTitle": "{count, plural, =1{1 médicament sans horaire} other{{count} médicaments sans horaire}}",
+  "@drugsWithoutIntakeTitle": {"placeholders": {"count": {"type": "int"}}},
+  "drugsWithoutIntakeText": "Sans horaire\u00a0: pas de rappel, ni de ligne sur cet écran.",
+  "toCompleteTitle": "À compléter",
+  "settingsModules": "Modules",
+  "replayIntro": "Relancer le premier lancement",
+  "emergencyTitle": "En cas d’urgence",
+  "emergencyTransplanted": "Greffe",
+  "emergencyTransplantedOrgan": "Greffe de {organs}",
+  "@emergencyTransplantedOrgan": {"placeholders": {"organs": {"type": "String"}}},
+  "emergencySince": "depuis le {date}",
+  "@emergencySince": {"placeholders": {"date": {"type": "String"}}},
+  "emergencyEmpty": "Rien n’est encore renseigné. Le traitement et l’équipe médicale référente sont repris automatiquement.",
+  "emergencyFill": "Remplir",
+  "emergencyTreatment": "Traitement actuel",
+  "emergencyNoTreatment": "Aucune prise de médicaments programmée",
+  "emergencyAllergies": "Allergies et intolérances",
+  "emergencyAllergiesHint": "Exemple : pénicilline",
+  "emergencyBloodGroup": "Groupe sanguin",
+  "emergencyInstructions": "Consignes de mon centre",
+  "emergencyInstructionsHint": "Recopiez ce que votre centre de greffe vous a remis",
+  "emergencyContact": "Personne à prévenir",
+  "emergencyContactName": "Personne à prévenir (nom)",
+  "emergencyContactPhone": "Téléphone de la personne à prévenir",
+  "emergencyUpdated": "Mis à jour le {date}",
+  "@emergencyUpdated": {"placeholders": {"date": {"type": "String"}}},
+  "emergencyOpenAndroid": "Ouvrir Android",
+  "emergencyAndroidPath": "Dans Android : Paramètres > Sécurité et urgence > Informations médicales (le chemin varie selon le téléphone).",
+  "emergencyTeamLine": "Équipe médicale référente : {phone}",
+  "@emergencyTeamLine": {"placeholders": {"phone": {"type": "String"}}},
+  "emergencyEditHint": "Tout est facultatif. Le traitement et l’équipe médicale référente sont repris de l’application.",
+  "emergencyTransplantDate": "Date de la greffe",
+  "emergencyCentre": "Centre de greffe",
+  "emergencyCentreHint": "Hôpital et service",
+  "settingsAdvice": "Conseils pratiques",
+  "@settingsAdvice": {
+    "description": "Settings row and title of the practical tips sheet."
+  },
+  "adviceSummary": "Imprévus, pharmacie, voyage",
+  "@adviceSummary": {
+    "description": "Summary under the practical tips row."
+  },
+  "adviceIntro": "Quelques habitudes simples pour ne jamais manquer une prise de médicaments.",
+  "@adviceIntro": {
+    "description": "Intro of the practical tips sheet."
+  },
+  "adviceDailyTitle": "Au quotidien",
+  "@adviceDailyTitle": {
+    "description": "Practical tips section title."
+  },
+  "adviceDailyTips": "Prenez vos médicaments à heure fixe.\nAssociez chaque prise de médicaments à un geste habituel, comme le petit-déjeuner.\nGardez quelques doses sur vous, dans leur boîte d’origine.\nRangez vos médicaments au sec et au frais.\nUn pilulier aide une fois le traitement stable.\nDemandez conseil avant tout autre médicament ou complément.\nVoyez avec votre équipe médicale les aliments déconseillés, voire interdits, avec vos médicaments.\nLavez-vous souvent les mains.",
+  "@adviceDailyTips": {
+    "description": "Practical tips of the section, one per line."
+  },
+  "advicePharmacyTitle": "Pharmacie et ordonnance",
+  "@advicePharmacyTitle": {
+    "description": "Practical tips section title."
+  },
+  "advicePharmacyTips": "Renouvelez quelques jours avant la fin du stock.\nChoisissez une pharmacie habituelle et présentez-lui votre traitement.\nGardez une photo de votre ordonnance en cours.\nDemandez la nouvelle ordonnance avant qu’elle expire.\nUne boîte manque\u202f? Appelez la pharmacie le jour même.",
+  "@advicePharmacyTips": {
+    "description": "Practical tips of the section, one per line."
+  },
+  "adviceTravelTitle": "En voyage",
+  "@adviceTravelTitle": {
+    "description": "Practical tips section title."
+  },
+  "adviceTravelTips": "Emportez le double de médicaments nécessaires.\nEn avion, gardez-les en cabine, répartis dans deux sacs.\nEmportez l’ordonnance et la liste de vos médicaments.\nRepérez un centre de greffe près de votre destination.\nDécalage horaire\u00a0: demandez à votre équipe comment décaler vos prises de médicaments.\nVérifiez que votre assurance couvre les soins et le rapatriement.\nParlez de votre voyage à votre équipe avant de partir.",
+  "@adviceTravelTips": {
+    "description": "Practical tips of the section, one per line."
+  },
+  "adviceReadyTitle": "Être prêt en cas d’imprévu",
+  "@adviceReadyTitle": {
+    "description": "Practical tips section title."
+  },
+  "adviceFooter": "Ces conseils sont généraux. Les consignes de votre équipe médicale référente passent toujours en premier.",
+  "@adviceFooter": {
+    "description": "Footer of the practical tips sheet."
+  },
+  "scanCountTitle": "Combien de boîtes avez-vous\u202f?",
+  "scanBoxesTitle": "Vos boîtes {elision, select, yes{d’} other{de }}{drug}",
+  "@scanBoxesTitle": {"placeholders": {"elision": {"type": "String"}, "drug": {"type": "String"}}},
+  "scanBoxesHelp": "Vous pouvez scanner d’autres dosages ou continuer.",
+  "scanAnother": "Scanner un autre dosage",
+  "scanOtherDrug": "Cette boîte est un autre médicament ({drug}). Ajoutez-le ensuite, séparément.",
+  "@scanOtherDrug": {"placeholders": {"drug": {"type": "String"}}},
+  "boxOfUnits": "boîte de {size} {units}",
+  "@boxOfUnits": {"placeholders": {"size": {"type": "int"}, "units": {"type": "String"}}},
+  "boxesWord": "{count, plural, =1{boîte} other{boîtes}}",
+  "@boxesWord": {"placeholders": {"count": {"type": "int"}}},
+  "boxesCount": "{count, plural, =1{1 boîte} other{{count} boîtes}}",
+  "@boxesCount": {"placeholders": {"count": {"type": "int"}}},
+  "stockSummary": "{boxes} {elision, select, yes{d’} other{de }}{drug} de {size} {sizeUnits} = {total} {totalUnits} en stock",
+  "@stockSummary": {"placeholders": {"boxes": {"type": "String"}, "elision": {"type": "String"}, "drug": {"type": "String"}, "size": {"type": "int"}, "sizeUnits": {"type": "String"}, "total": {"type": "int"}, "totalUnits": {"type": "String"}}},
+  "proposedDoseNext": "Au prochain écran, Néovie propose {form, select, tablet{un comprimé} gelcap{une gélule} capsule{une capsule} sachet{un sachet} other{une unité}} de chaque dosage\u00a0: à corriger selon votre ordonnance.",
+  "@proposedDoseNext": {"placeholders": {"form": {"type": "String"}}},
+  "scanBox": "Scanner la boîte",
+  "scanBoxShort": "Scanner",
+  "scanTitle": "Scanner une boîte",
+  "scanTorch": "Lampe",
+  "scanHint": "Placez le petit carré noir et blanc ou le code-barres de la boîte dans le cadre.",
+  "scanUnknown": "Ce produit n’est pas dans la base des médicaments (complément alimentaire, parapharmacie…). Associez-le à un produit de votre liste.",
+  "scanGaveUp": "Le code n’a pas pu être lu. Rapprochez-vous, allumez la lampe, ou saisissez le médicament à la main (nom et dosage).",
+  "scanRetry": "Réessayer",
+  "scanTypeInstead": "Saisir à la main",
+  "scanNoCamera": "Néovie n’a pas accès à l’appareil photo. Autorisez-le dans les paramètres d’Android, ou saisissez le médicament à la main (nom et dosage).",
+  "scanCameraError": "L’appareil photo n’a pas pu s’ouvrir. Saisissez le médicament à la main (nom et dosage).",
+  "scanFoundTitle": "Boîte reconnue",
+  "scanExpiry": "Péremption indiquée sur la boîte : {date}",
+  "@scanExpiry": {"placeholders": {"date": {"type": "String"}}},
+  "scanCheck": "Vérifiez que c’est bien la boîte en main.",
+  "scanUse": "Utiliser",
+  "scanMismatchTitle": "Ce n’est pas la même boîte",
+  "scanMismatchText": "La boîte scannée est {scanned}, pas {expected}. Vérifiez sur votre ordonnance ou demandez à votre pharmacien.",
+  "@scanMismatchText": {"placeholders": {"scanned": {"type": "String"}, "expected": {"type": "String"}}},
+  "scanMismatchKeep": "Ajouter quand même",
+  "readPrescription": "Lire une ordonnance",
+  "readLabReport": "Lire un compte rendu d’analyses",
+  "readAppointment": "Scanner une convocation",
+  "reviewNeedTime": "Indiquez l’heure du rendez-vous.",
+  "reviewPastDate": "Date passée\u00a0: corrigez-la avec le document.",
+  "reportProblem": "Signaler un problème",
+  "reportHint": "Que s’est-il passé\u202f? Qu’attendiez-vous\u202f?",
+  "reportAttachScreen": "Joindre une capture de cet écran",
+  "reportSaved": "Signalement enregistré. Envoyez-le depuis Réglages › Signaler un problème.",
+  "reportsSummary": "Décrire un souci et l’envoyer au développeur",
+  "reportsHelp": "Chaque signalement est gardé sur ce téléphone. Envoyez-les quand vous voulez avec le bouton ci-dessous (e-mail, messagerie…). Une capture peut montrer vos données de santé : choisissez à qui vous l’envoyez.",
+  "reportButtonSetting": "Bouton sur tous les écrans",
+  "reportButtonSettingDetail": "Petit bouton à gauche de l’écran pour signaler sur le moment",
+  "reportsCount": "{count, plural, =0{Aucun signalement à envoyer} =1{1 signalement à envoyer} other{{count} signalements à envoyer}}",
+  "@reportsCount": {"placeholders": {"count": {"type": "int"}}},
+  "reportsShare": "Envoyer les signalements",
+  "reportsShareSubject": "Néovie – signalements",
+  "reportsDelete": "Supprimer tous les signalements",
+  "flagRelativeDate": "Date écrite « demain » ou « aujourd’hui » : comptée à partir d’aujourd’hui, vérifiez-la",
+  "flagFarFuture": "Date dans plus de deux ans",
+  "fastingNote": "À jeun (lu sur la convocation)",
+  "readDocumentPrivacy": "La lecture se fait sur votre téléphone. Rien n’est envoyé.",
+  "readTakePhoto": "Prendre une photo",
+  "readPickPhoto": "Choisir une photo",
+  "readPickPdf": "Importer un PDF",
+  "reviewReading": "Lecture du document…",
+  "reviewReadFailed": "Le document n’a pas pu être lu. Essayez une photo plus nette, bien éclairée, document à plat.",
+  "reviewWarning": "Vérifiez chaque valeur avec le document : la lecture automatique peut se tromper.",
+  "reviewHideDocument": "Masquer le document",
+  "reviewShowDocument": "Afficher le document",
+  "reviewSampleDate": "Date du prélèvement",
+  "reviewPrescriptionDate": "Date de l’ordonnance",
+  "reviewNothingFound": "Rien n’a été reconnu. Les lignes lues sont ci-dessous\u202f; vous pouvez saisir les valeurs à la main.",
+  "reviewNothingRead": "Rien n’a été reconnu. Vous pouvez saisir les valeurs à la main.",
+  "reviewUnread": "Lignes non comprises ({count})",
+  "@reviewUnread": {"placeholders": {"count": {"type": "int"}}},
+  "reviewValidateAll": "Tout valider",
+  "reviewValidateAllTitle": "Tout valider ?",
+  "reviewValidateAllText": "Avez-vous comparé chaque valeur au document ?",
+  "reviewValidateAllBlocked": "{count, plural, =1{1 valeur reste à corriger avant de pouvoir la valider.} other{{count} valeurs restent à corriger avant de pouvoir les valider.}}",
+  "@reviewValidateAllBlocked": {"placeholders": {"count": {"type": "int"}}},
+  "reviewSave": "{count, plural, =0{Enregistrer} other{Enregistrer ({count})}}",
+  "@reviewSave": {"placeholders": {"count": {"type": "int"}}},
+  "reviewSaved": "{count, plural, =1{1 élément enregistré} other{{count} éléments enregistrés}}",
+  "@reviewSaved": {"placeholders": {"count": {"type": "int"}}},
+  "reviewAsRead": "Lu : {text}",
+  "@reviewAsRead": {"placeholders": {"text": {"type": "String"}}},
+  "reviewUseHint": "Corriger en {value} ?",
+  "@reviewUseHint": {"placeholders": {"value": {"type": "String"}}},
+  "reviewValidated": "Validé",
+  "reviewValidate": "Valider",
+  "reviewValue": "Valeur",
+  "reviewUnit": "Unité",
+  "reviewDrugName": "Médicament",
+  "reviewStrength": "Dosage de la boîte",
+  "reviewDrugOnly": "Ajouté sans horaire : créez ses prises de médicaments dans Traitement › Planning.",
+  "reviewDuration": "Durée lue : {days} jours (pour information)",
+  "@reviewDuration": {"placeholders": {"days": {"type": "int"}}},
+  "reviewNeedValue": "Saisissez la valeur.",
+  "reviewNeedUnit": "Choisissez l’unité.",
+  "reviewImpossible": "Valeur impossible : corrigez-la avec le document.",
+  "reviewNeedName": "Saisissez le nom.",
+  "momentMorning": "Matin",
+  "momentNoon": "Midi",
+  "momentEvening": "Soir",
+  "momentBedtime": "Coucher",
+  "flagUnknownUnit": "Unité non lue ou inconnue pour cette analyse",
+  "flagImpossible": "Valeur impossible pour cette analyse : virgule perdue ou chiffre en trop ?",
+  "flagConfusable": "Un caractère a pu être mal lu (0/O, 1/l, 5/S)",
+  "flagFutureDate": "date dans le futur",
+  "flagOldDate": "ordonnance de plus d’un an",
+  "flagNotInDatabase": "Médicament absent de la base",
+  "flagApproximateName": "Nom approché : vérifiez l’orthographe",
+  "flagUnknownStrength": "Ce dosage n’existe pas pour ce médicament",
+  "flagFormMismatch": "Forme différente de celle de la base",
+  "flagUnusualDose": "Vérifiez le nombre et l’unité",
+  "flagNotWholeUnits": "La dose ne tombe pas en unités entières (ou en demis pour un comprimé sécable)",
+  "flagTooManyIntakes": "Plus de 6 prises de médicaments par jour",
+  "flagImpossibleTime": "Heure impossible",
+  "flagLongDuration": "Durée de plus d’un an",
+  "flagTimesMissing": "Horaires non indiqués",
+  "flagSomeDaysOnly": "Seulement certains jours",
+  "flagConflict": "Cette ligne de l’ordonnance se contredit : choisissez ce qui correspond à votre ordonnance.",
+  "flagTapering": "La dose change dans le temps (paliers) : vous pourrez saisir les paliers après l’enregistrement.",
+  "reviewChoose": "Propositions :",
+  "reviewNeedChoice": "Choisissez une proposition",
+  "reviewAsNeeded": "Pris si besoin : pas de rappel, vous le notez quand vous le prenez.",
+  "reviewAnnounced": "{announced} médicaments annoncés sur l’ordonnance, {read} lus : vérifiez qu’aucun ne manque.",
+  "@reviewAnnounced": {"placeholders": {"announced": {"type": "int"}, "read": {"type": "int"}}},
+  "taperAskTitle": "Dose par paliers",
+  "taperAskText": "La dose {elision, select, yes{d’} other{de }}{drug} change dans le temps (paliers). Voulez-vous saisir les paliers maintenant ? Néovie ne les lit pas sur l’ordonnance.",
+  "@taperAskText": {"placeholders": {"elision": {"type": "String"}, "drug": {"type": "String"}}},
+  "taperAskEnter": "Saisir les paliers",
+  "prescriptionBoxesTitle": "Vos boîtes",
+  "boxSizeMissing": "À compléter\u00a0: sans ce nombre, cette boîte n’est pas comptée.",
+  "boxSizeMissingTitle": "Unités par boîte à compléter",
+  "boxSizeMissingText": "{boxes}\u00a0: sans le nombre d’unités par boîte, Néovie ne peut pas suivre ce qu’il vous reste.",
+  "@boxSizeMissingText": {"placeholders": {"boxes": {"type": "String"}}},
+  "boxSizeMissingFill": "Compléter",
+  "boxSizeMissingSkip": "Enregistrer sans",
+  "daysAskTitle": "Pour combien de temps\u202f?",
+  "daysAskText": "Néovie n’a pas trouvé la durée sur l’ordonnance (« QSP… »). Elle sert à estimer vos boîtes. Pour combien de temps est-elle faite\u202f?",
+  "daysAskOneMonth": "1 mois",
+  "daysAskThreeMonths": "3 mois",
+  "daysAskSixMonths": "6 mois",
+  "daysAskUnknown": "Je ne sais pas (je compterai mes boîtes)",
+  "prescriptionBoxesCountHelp": "Comptez les boîtes que vous avez chez vous et indiquez-les ci-dessous, ou scannez une boîte.",
+  "prescriptionBoxesHelp": "Néovie propose un nombre de boîtes d’après l’ordonnance ({days} jours de traitement). Corrigez-le selon les boîtes que vous avez, ou scannez une boîte.",
+  "@prescriptionBoxesHelp": {"placeholders": {"days": {"type": "int"}}},
+  "flTreatmentOk": "C’est bon, mon traitement est juste",
+  "planDay": "Jour",
+  "planWeek": "Semaine",
+  "planMonth": "30 jours",
+  "planPreviousPeriod": "Période précédente",
+  "planNextPeriod": "Période suivante",
+  "planRange": "Du {from} au {to}",
+  "@planRange": {"placeholders": {"from": {"type": "String"}, "to": {"type": "String"}}},
+  "planNoFixedTime": "Sans heure fixe",
+  "planAsNeeded": "si besoin",
+  "planNothing": "Aucun médicament à prendre ce jour-là.",
+  "planEveryDay": "tous les jours",
+  "planChangeOn": "{date} → {dose}",
+  "@planChangeOn": {"placeholders": {"date": {"type": "String"}, "dose": {"type": "String"}}},
+  "planDoseDown": "Dose en baisse",
+  "planDoseUp": "Dose en hausse",
+  "historyTitle": "Historique",
+  "historyCalendar": "Calendrier",
+  "historyEvents": "Événements notables",
+  "historyShowAsNeeded": "Afficher les prises de médicaments si besoin",
+  "historyPreviousMonth": "Mois précédent",
+  "historyNextMonth": "Mois suivant",
+  "historyLegendOk": "Tout à l’heure",
+  "historyLegendLate": "Retard ou reporté",
+  "historyLegendMissed": "Oubli ou non validé",
+  "historyMonthSummary": "{ok, plural, =0{Aucun jour} =1{1 jour} other{{ok} jours}} sur {total} sans souci",
+  "@historyMonthSummary": {"placeholders": {"ok": {"type": "int"}, "total": {"type": "int"}}},
+  "historyMissedCount": "{count, plural, =1{1 oubli} other{{count} oublis}}",
+  "@historyMissedCount": {"placeholders": {"count": {"type": "int"}}},
+  "historyLateCount": "{count, plural, =1{1 retard} other{{count} retards}}",
+  "@historyLateCount": {"placeholders": {"count": {"type": "int"}}},
+  "historyNothingDue": "Aucune prise de médicaments prévue ce jour-là.",
+  "historyNoEvent": "Aucun événement notable pour l’instant.",
+  "historyTakenLate": "Validée à {time}, {delay} de retard",
+  "@historyTakenLate": {"placeholders": {"time": {"type": "String"}, "delay": {"type": "String"}}},
+  "historyAsNeeded": "Si besoin · {dose} à {time}",
+  "@historyAsNeeded": {"placeholders": {"dose": {"type": "String"}, "time": {"type": "String"}}},
+  "adviceDailySummary": "Heure fixe, geste habituel, doses sur vous…",
+  "advicePharmacySummary": "Renouveler à temps, pharmacie habituelle…",
+  "adviceTravelSummary": "Le double de médicaments, en cabine…",
+  "adviceReadyDone": "{done} sur {total} faits",
+  "@adviceReadyDone": {"placeholders": {"done": {"type": "int"}, "total": {"type": "int"}}},
+  "adviceReadyEmergency": "Vos infos d’urgence",
+  "adviceReadyNumbers": "Les numéros de votre équipe et de votre pharmacie",
+  "adviceReadyReminders": "Les rappels autorisés sur le téléphone",
+  "adviceReadyBackup": "Une sauvegarde de Néovie",
+  "adviceReadyBackupOn": "Dernière sauvegarde le {date}",
+  "@adviceReadyBackupOn": {"placeholders": {"date": {"type": "String"}}},
+  "adviceReadyRelative": "Dites à un proche où sont vos médicaments.",
+  "adviceDone": "Fait",
+  "adviceFill": "Remplir",
+  "adviceAdd": "Ajouter",
+  "adviceCheck": "Vérifier",
+  "adviceBackup": "Sauvegarder",
+  "emergencyTransplantedOn": "le {date}",
+  "@emergencyTransplantedOn": {"placeholders": {"date": {"type": "String"}}},
+  "emergencyAndroidFill": "Remplir les infos médicales d’Android",
+  "emergencyAndroidWhy": "Les secours les lisent sans déverrouiller le téléphone. Néovie ne peut pas les écrire : copiez chaque champ, puis collez-le dans Android.",
+  "emergencyFieldTreatment": "Traitements médicamenteux",
+  "emergencyFieldAllergies": "Allergies",
+  "emergencyFieldConditions": "Maladies",
+  "emergencyFieldBlood": "Groupe sanguin",
+  "emergencyCopyField": "Copier",
+  "emergencyCopiedOn": "Copié le {date}",
+  "@emergencyCopiedOn": {"placeholders": {"date": {"type": "String"}}},
+  "emergencyToRecopy": "Changé depuis la copie du {date} : à recopier",
+  "@emergencyToRecopy": {"placeholders": {"date": {"type": "String"}}},
+  "emergencyConditionsOptional": "Facultatif : ajoutez-le à ce que vous avez déjà écrit.",
+  "emergencyBloodPick": "{group} (à choisir dans la liste d’Android)",
+  "@emergencyBloodPick": {"placeholders": {"group": {"type": "String"}}},
+  "emergencyLockScreen": "Pour l’écran verrouillé : en bas de l’écran Android, « Modifier le paramètre ». N’y mettez que ce qui aide les secours.",
+  "emergencyAfterHoursLabel": "Nuit et week-end",
+  "emergencyNotFilled": "Non renseigné",
+  "emergencyFieldCopied": "{field} copié",
+  "@emergencyFieldCopied": {"placeholders": {"field": {"type": "String"}}},
+  "flSnipBox5": "2 gélules de 5 mg",
+  "flSnipBox1": "2 gélules de 1 mg",
+  "flSnipScanned": "Exemplium 5 mg · 30 gélules, reconnu",
+  "flSnipRenewTitle": "Boîte à renouveler",
+  "flSnipRenewLine": "Exemplium 5 mg : il reste environ 5 jours",
+  "flSnipCreatinine": "Créatinine",
+  "flSnipAppointment": "Rendez-vous le 14/01/2027 à 09:30",
+  "flSnipEncrypted": "Chiffré sur ce téléphone",
+  "flSnipNothingSent": "Rien n’est envoyé",
+  "flSnipBackupPassword": "Sauvegardes protégées par mot de passe",
+  "flSnipRenewNotif": "Fin du stock estimée\u00a0: 16/12. Pensez à l’ordonnance et à la pharmacie.",
+  "emergencyToCopyAgain": "Infos d’urgence à recopier dans Android",
+  "emergencyCopyAgain": "Recopier",
+  "navTreatment": "Traitement",
+  "treatmentPlanning": "Planning",
+  "planAsNeededLong": "Si besoin",
+  "appointmentInDays": "{count, plural, =0{Aujourd’hui} =1{Demain} other{Dans {count} jours}}",
+  "@appointmentInDays": {"placeholders": {"count": {"type": "int"}}},
+  "pastAppointmentsCount": "Rendez-vous passés ({count})",
+  "@pastAppointmentsCount": {"placeholders": {"count": {"type": "int"}}},
+  "resultsDone": "Résultats traités",
+  "resultsToEnter": "Saisir les résultats",
+  "stepPlaces": "Vos lieux de soins",
+  "stepPlacesDetail": "Hôpital, laboratoire : à choisir en un geste pour un rendez-vous, avec l’itinéraire",
+  "carePlaces": "Mes lieux de soins",
+  "carePlacesDetail": "Hôpital, laboratoire, cabinet : proposés pour vos rendez-vous",
+  "carePlacesEmpty": "Aucun lieu pour l’instant. Les lieux tapés dans un rendez-vous s’ajoutent aussi ici.",
+  "addCarePlace": "Ajouter un lieu",
+  "editCarePlace": "Lieu de soins",
+  "carePlaceName": "Nom (ex. CHU · Hôpital de jour)",
+  "carePlaceAddress": "Adresse (facultatif)",
+  "carePlaceAddressHint": "Pour « Itinéraire » : l’adresse est envoyée à l’appli de cartes seulement quand vous touchez le bouton.",
+  "directions": "Itinéraire",
+  "directionsFailed": "Aucune appli de cartes n’a pu s’ouvrir.",
+  "appointmentSheet": "Rendez-vous",
+  "appointmentGone": "Ce rendez-vous n’existe plus.",
+  "appointmentNote": "Note",
+  "appointmentHasNote": "Avec une note",
+  "intakeOfDay": "Prise de médicaments du {day}",
+  "@intakeOfDay": {"placeholders": {"day": {"type": "String"}}},
+  "intakeOfYesterday": "Prise de médicaments d’hier, {day}",
+  "@intakeOfYesterday": {"placeholders": {"day": {"type": "String"}}},
+  "intakeOfTomorrow": "Prise de médicaments de demain, {day}",
+  "@intakeOfTomorrow": {"placeholders": {"day": {"type": "String"}}},
+  "yesterday": "Hier",
+  "dayBeforeYesterday": "Avant-hier",
+  "tomorrow": "Demain",
+  "dayAfterTomorrow": "Après-demain",
+  "daysAgo": "Il y a {count} jours",
+  "@daysAgo": {"placeholders": {"count": {"type": "int"}}},
+  "relativeInDays": "Dans {count} jours",
+  "@relativeInDays": {"placeholders": {"count": {"type": "int"}}},
+  "appointmentToday": "Rendez-vous aujourd’hui",
+  "pulseOptional": "Pouls (facultatif)",
+  "notifView": "Voir",
+  "reportsSentCount": "{count, plural, =1{1 déjà envoyé} other{{count} déjà envoyés}}",
+  "@reportsSentCount": {"placeholders": {"count": {"type": "int"}}},
+  "reportsShareDetail": "En un seul fichier zip",
+  "reportsSave": "Enregistrer sur le téléphone",
+  "reportsSaveDetail": "Tous les signalements en un fichier zip, dans le dossier de votre choix (par exemple Download)",
+  "reportsSaved": "Fichier enregistré",
+  "reportsResend": "Renvoyer les signalements déjà envoyés",
+  "reportsDeleteSent": "Supprimer les signalements envoyés",
+  "timeWithHome": "{time} ({homeTime}\u00a0{city})",
+  "@timeWithHome": {"placeholders": {"time": {"type": "String"}, "homeTime": {"type": "String"}, "city": {"type": "String"}}},
+  "ofCity": "{form, select, vowel{d’{city}} masculine{du {city}} islands{des {city}} feminine{de la {city}} region{de la {city}} island{de l’{city}} other{de {city}}}",
+  "@ofCity": {"placeholders": {"form": {"type": "String"}, "city": {"type": "String"}}},
+  "atCity": "{form, select, masculine{au {city}} islands{aux {city}} feminine{à la {city}} region{en {city}} island{à l’{city}} other{à {city}}}",
+  "@atCity": {"placeholders": {"form": {"type": "String"}, "city": {"type": "String"}}},
+  "zoneNoticeTitle": "Vous avez changé de fuseau horaire",
+  "zoneNoticeText": "Vos rappels restent à l’heure {ofCity}. Touchez pour choisir.",
+  "@zoneNoticeText": {"placeholders": {"ofCity": {"type": "String"}}},
+  "zoneChannel": "Changement de fuseau horaire",
+  "zoneBanner": "Rappels à l’heure {ofCity}.",
+  "@zoneBanner": {"placeholders": {"ofCity": {"type": "String"}}},
+  "zoneChange": "Changer",
+  "zoneQuestion": "À quelle heure voulez-vous vos rappels\u202f?",
+  "zoneKeep": "Garder l’heure {ofCity}",
+  "@zoneKeep": {"placeholders": {"ofCity": {"type": "String"}}},
+  "zoneLocal": "Prendre l’heure locale",
+  "zoneTimesHere": "{times} ici",
+  "@zoneTimesHere": {"placeholders": {"times": {"type": "String"}}},
+  "zoneAlreadyPast": "{count, plural, =1{La prise de médicaments de {times} est déjà passée.} other{Les prises de médicaments de {times} sont déjà passées.}}",
+  "@zoneAlreadyPast": {"placeholders": {"count": {"type": "int"}, "times": {"type": "String"}}},
+  "lostPhotoTitle": "Votre photo a été retrouvée",
+  "lostPhotoText": "{use, select, prescription{Néovie s’est fermée pendant la photo de votre ordonnance.} labReport{Néovie s’est fermée pendant la photo de votre compte rendu d’analyses.} appointment{Néovie s’est fermée pendant la photo de votre convocation.} other{Néovie s’est fermée pendant la photo des consignes de votre équipe.}}",
+  "@lostPhotoText": {"placeholders": {"use": {"type": "String"}}},
+  "lostPhotoDelete": "Supprimer la photo",
+  "zoneFollowTeam": "Suivez les consignes de votre équipe."
+}

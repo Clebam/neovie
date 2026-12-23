@@ -1,0 +1,61 @@
+name: neovie
+description: "Suivi personnel des traitements, du stock et des rendez-vous"
+publish_to: 'none'
+
+version: 1.0.0-beta.1+3001
+
+environment:
+  sdk: ^3.14.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  material_ui: ^1.1.0
+
+  flutter_localizations:
+    sdk: flutter
+  intl: any
+  drift: ^2.35.4
+  drift_flutter: ^0.3.1
+  path_provider: ^2.1.6
+  flutter_riverpod: ^3.5.0
+  go_router: ^18.2.0
+  flutter_secure_storage: ^11.2.0
+  sqlite3: ^3.9.3
+  flutter_local_notifications: ^23.0.4
+  timezone: ^0.11.2
+  flutter_timezone: ^5.1.1
+  url_launcher: ^6.3.3
+  fl_chart: ^1.3.2
+  share_plus: ^13.3.1
+  file_picker: ^13.5.0
+  workmanager: ^0.10.10
+  mobile_scanner: ^7.5.0
+  google_mlkit_text_recognition: ^1.0.3
+  pdfx: ^2.11.1
+  image_picker: ^1.2.4
+  material_symbols_icons: ^4.2960.0
+  wakelock_plus: ^1.8.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  integration_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+  drift_dev: ^2.35.3
+  build_runner: ^2.17.1
+
+flutter:
+  generate: true
+
+  uses-material-design: true
+  assets:
+    - assets/drugs.json
+    - assets/brand/wordmark.png
+
+hooks:
+  user_defines:
+    sqlite3:
+      source: sqlite3mc
